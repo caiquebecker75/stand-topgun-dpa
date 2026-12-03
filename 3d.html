@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Lactalis DPA x 75 LAB: cenografia da ativação MIX + DPA (R02), com key visual, renders e modelo 3D navegável.">
+<meta name="description" content="Lactalis DPA x 75 LAB: cenografia da ativação MIX + DPA (R03, KV oficial), com key visual, renders e modelo 3D navegável.">
 <meta name="theme-color" content="#070b12">
 <style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body>
-<title>MIX + DPA · 3D · R02</title>
+<title>MIX + DPA · 3D · R03</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Condensed:wght@500;700;800&family=Anton&display=swap">
@@ -24,8 +24,8 @@
   --line:#243243;
   --fg:#e8edf2;
   --muted:#93a3b5;
-  --amber:#e8752a;
-  --green:#7ac143;
+  --amber:#de6d27;
+  --green:#88c551;
   --amber-ink:#1a1206;
   --red:#e2493b;
   --f-display:"Saira Condensed","Arial Narrow","Roboto Condensed",sans-serif;
@@ -50,8 +50,8 @@ button{font:inherit;color:inherit}
 .eyebrow{margin:0 0 4px;font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
 .brand h1{margin:0;font-family:var(--f-display);font-weight:800;font-size:clamp(30px,4.2vw,48px);line-height:.95;letter-spacing:.01em;font-style:italic;text-wrap:balance}
 .brand h1{white-space:nowrap;display:flex;align-items:baseline;gap:.15em}
-.brand h1 .tg{font-family:"Anton",var(--f-display);font-style:normal;color:var(--fg);font-weight:400;letter-spacing:.01em;padding:0;font-size:.92em;line-height:1;text-decoration:none}
-.brand h1 .mais{color:var(--green)!important;font-family:"Anton",var(--f-display);font-weight:400!important}
+.brand h1 .tg{font-family:"MachineKV","Anton",var(--f-display);font-style:normal;color:var(--fg);font-weight:400;letter-spacing:.01em;padding:0;font-size:.92em;line-height:1;text-decoration:none}
+.brand h1 .mais{color:var(--green)!important;font-family:"MachineKV","Anton",var(--f-display);font-weight:400!important}
 .brand h1 span:not(.tg){color:var(--amber);font-style:normal;font-weight:500;padding:0 .1em}
 .brand .sub{margin:6px 0 0;font-size:14px;color:var(--fg)}
 .brand .hint{margin:6px 0 0;font-family:var(--f-mono);font-size:11px;color:var(--muted)}
@@ -165,7 +165,7 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
   <div id="loading"><div><b>MIX + DPA</b>Montando o stand…</div></div>
 
   <header class="brand">
-    <p class="eyebrow"><a href="./">← Apresentação</a> · 75 LAB · Cenografia · R02</p>
+    <p class="eyebrow"><a href="./">← Apresentação</a> · 75 LAB · Cenografia · R03</p>
     <h1><span class="tg">MIX</span><span class="mais">+</span><span class="tg">DPA</span></h1>
     <p class="sub">Ativação gamificada · 12 m² (4 × 3 m) · 5 cabines</p>
     <p class="hint">Arraste para girar · role para zoom · clique nos números · "Passear" para andar com as setas</p>
@@ -220,7 +220,7 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
         <dt>Internet</dt><dd>Wi-Fi 10 a 20 Mbps</dd>
         <dt>Tablado</dt><dd>5 cm + rampas nas laterais</dd>
       </dl>
-      <p class="note">* Estimativas para orçamento: capacidade com partidas de 90 s; carga somando TVs, mini PCs, backlight, letreiro e fitas LED. A fila na lateral usa até 2 m além dos 4 m do espaço, na direção do túnel e do bistrô: confirmar com a Oggi. Telas de jogo e ranking mostram conteúdo ilustrativo; o game está sendo desenvolvido à parte. Marca MIX + DPA montada sobre o desenho do KV da Convenção de Vendas 2027 e logo Lactalis DPA tirado do KV: substituir pelos arquivos oficiais. Modelos 3D de terceiros: capacete "Fighter pilot helmet with attached oxygen mask", de Chenzoss (Sketchfab, CC BY 4.0); tubulação e extintor do Poly Haven (CC0).</p>
+      <p class="note">* Estimativas para orçamento: capacidade com partidas de 90 s; carga somando TVs, mini PCs, backlight, letreiro e fitas LED. A fila na lateral usa até 2 m além dos 4 m do espaço, na direção do túnel e do bistrô: confirmar com a Oggi. Telas de jogo e ranking mostram conteúdo ilustrativo; o game está sendo desenvolvido à parte. R03 com o KV oficial da Convenção de Vendas 2027 (KV_FINAL.ai e vertical.ai): foto, HUD, cores, fonte Machine, asas, divisa e logo Lactalis DPA dos arquivos da Lactalis; MIX montado com as letras da própria fonte do KV. Modelos 3D de terceiros: capacete "Fighter pilot helmet with attached oxygen mask", de Chenzoss (Sketchfab, CC BY 4.0); tubulação e extintor do Poly Haven (CC0).</p>
     </section>
   </aside>
 
@@ -268,7 +268,7 @@ RectAreaLightUniformsLib.init();
 
 const $ = s => document.querySelector(s);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FD = '"Saira Condensed","Arial Narrow",sans-serif';
+const FD = '"MachineKV","Saira Condensed","Arial Narrow",sans-serif';   // R03: Machine do KV (letras que faltam caem na Saira)
 const FM = '"IBM Plex Mono",ui-monospace,monospace';
 const FTG = '"TopGun","Saira Condensed",sans-serif';
 
@@ -452,12 +452,8 @@ function hazard(ctx, x, y, w, h, a = 1){
 
 /* parede de fundo: 4,00 × 2,88 m (do tablado ao arremate), céu do KV */
 function drawBackWall(ctx, w, h){
-  ctx.fillStyle = '#123a7a'; ctx.fillRect(0, 0, w, h);
-  if (KV.parede) cover(ctx, KV.parede, 0, 0, w, h, 0.5, 0.5);
-  const g = ctx.createLinearGradient(0, 0, 0, h * 0.4); g.addColorStop(0, 'rgba(4,14,40,0.92)'); g.addColorStop(0.6, 'rgba(4,14,40,0.6)'); g.addColorStop(1, 'rgba(4,14,40,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h * 0.4);
-  cruzes(ctx, w, h, 160, 'rgba(122,193,67,0.35)');
-  const px = w / 4.0, X = x => (x + 2.0) * px, Y = y => h - y * px;      // metros da parede (x do centro, y do pé do tecido)
-  ctx.strokeStyle = 'rgba(122,193,67,0.45)'; ctx.lineWidth = 3; ctx.strokeRect(X(-1.96), Y(2.84), X(1.96) - X(-1.96), Y(0.04) - Y(2.84));
+  ctx.fillStyle = '#003978'; ctx.fillRect(0, 0, w, h);
+  if (KV.parede) ctx.drawImage(KV.parede, 0, 0, w, h);     // arte final R03 (artes_kv.py): caixas de luz, emenda e testeira
 }
 
 /* aleta (estabilizador vertical): CAB_D × FIN_H */
@@ -471,8 +467,8 @@ function drawFin(ctx, w, h){
   const ex = 0.30 * sx, ey = 0, dx = w - ex, dy = (FIN_H - 0.85) * sy;
   const L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L, nx = -uy, ny = ux;
   const band = (off, wid, col) => { ctx.strokeStyle = col; ctx.lineWidth = wid; ctx.beginPath(); ctx.moveTo(ex + nx * off * -1 - ux * 400, ey - ny * off - uy * 400); ctx.lineTo(ex + nx * off * -1 + ux * 1600, ey - ny * off + uy * 1600); ctx.stroke(); };
-  band(-60, 48, '#7ac143'); band(-100, 16, '#eef0f2'); band(-128, 16, '#7ac143');
-  ctx.fillStyle = 'rgba(232,117,42,0.9)';
+  band(-60, 48, '#88c551'); band(-100, 16, '#eef0f2'); band(-128, 16, '#88c551');
+  ctx.fillStyle = 'rgba(222,109,39,0.9)';
   for (let i = 0; i < 3; i++) { const y = h - 220 + i * 46; ctx.beginPath(); ctx.moveTo(40, y); ctx.lineTo(80, y + 20); ctx.lineTo(40, y + 40); ctx.lineTo(52, y + 20); ctx.fill(); }
 }
 
@@ -496,16 +492,16 @@ function drawFloor(ctx, w, h){
     hazard(ctx, x0, z1, x1 - x0, 40, 0.95);
   });
   // corredor interno: setas da esquerda (entrada) para a direita (saída)
-  for (let i = 0; i < 7; i++) seta(ctx, PX(-1.5 + i * 0.5), PZ(-0.05), Math.PI / 2, 0.9, 'rgba(232,117,42,0.95)');
+  for (let i = 0; i < 7; i++) seta(ctx, PX(-1.5 + i * 0.5), PZ(-0.05), Math.PI / 2, 0.9, 'rgba(222,109,39,0.95)');
   // marca no convés
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.globalAlpha = 0.92; drawMarca(ctx, 'mix', PX(0.12), PZ(0.78), 1350); ctx.globalAlpha = 1;
   // ENTRADA (lado esquerdo) e SAÍDA (lado direito)
-  ctx.font = `800 70px ${FD}`; ctx.fillStyle = '#7ac143';
+  ctx.font = `800 70px ${FD}`; ctx.fillStyle = '#88c551';
   ctx.save(); ctx.translate(PX(-1.72), PZ(0.12)); ctx.rotate(-Math.PI / 2); ctx.fillText('ENTRADA', 0, 0); ctx.restore();
-  ctx.fillStyle = '#e8752a';
+  ctx.fillStyle = '#de6d27';
   ctx.save(); ctx.translate(PX(1.78), PZ(0.42)); ctx.rotate(Math.PI / 2); ctx.fillText('SAÍDA', 0, 0); ctx.restore();
-  seta(ctx, PX(1.5), PZ(0.42), Math.PI / 2, 1.5, '#e8752a');
+  seta(ctx, PX(1.5), PZ(0.42), Math.PI / 2, 1.5, '#de6d27');
   // faixas de convoo na frente (fechada)
   ctx.strokeStyle = 'rgba(242,190,40,0.9)'; ctx.lineWidth = 8;
   ctx.beginPath(); ctx.moveTo(PX(-1.45), PZ(1.30)); ctx.lineTo(PX(1.95), PZ(1.30)); ctx.stroke();
@@ -524,7 +520,7 @@ function drawInstaFloor(ctx, w, h){
   ctx.beginPath(); ctx.arc(fx, fz, 150, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
   ctx.fillStyle = 'rgba(255,255,255,0.88)';
   [-34, 34].forEach(dx => { ctx.beginPath(); ctx.ellipse(fx + dx, fz - 8, 20, 48, 0, 0, Math.PI * 2); ctx.fill(); });
-  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `800 46px ${FD}`; ctx.fillStyle = '#e8752a'; ctx.fillText('FIQUE AQUI', fx, fz + 105);
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = `800 46px ${FD}`; ctx.fillStyle = '#de6d27'; ctx.fillText('FIQUE AQUI', fx, fz + 105);
   hazard(ctx, 0, h - 26, w, 26, 0.9);
 }
 function drawInstaBackdrop(ctx, w, h){
@@ -532,21 +528,22 @@ function drawInstaBackdrop(ctx, w, h){
   if (KV.foto) cover(ctx, KV.foto, 0, 0, w, h, 0.5, 0.6);
   const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(4,14,40,0.93)'); g.addColorStop(0.42, 'rgba(4,14,40,0.62)'); g.addColorStop(0.7, 'rgba(5,16,40,0)'); g.addColorStop(1, 'rgba(5,16,40,0.45)');
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-  cruzes(ctx, w, h, 125, 'rgba(122,193,67,0.3)');
-  hudCantos(ctx, 30, 30, w - 30, h - 30, 70, 'rgba(122,193,67,0.8)', 5);
-  ctx.textAlign = 'center'; ctx.font = `700 30px ${FD}`; ctx.fillStyle = '#7ac143'; ctx.fillText('#ESQUADRAOACELERADPA', w / 2, h - 60);
+  cruzes(ctx, w, h, 125, 'rgba(136,197,81,0.3)');
+  hudCantos(ctx, 30, 30, w - 30, h - 30, 70, 'rgba(136,197,81,0.8)', 5);
+  ctx.textAlign = 'center'; ctx.font = `700 30px ${FD}`; ctx.fillStyle = '#88c551'; ctx.fillText('#ESQUADRAOACELERADPA', w / 2, h - 60);
 }
 function drawBelt(ctx, w, h){
-  ctx.fillStyle = '#0b2350'; ctx.fillRect(0, 0, w, h);
-  ctx.fillStyle = '#7ac143'; ctx.fillRect(0, 6, w, 4); ctx.fillRect(0, h - 10, w, 4);
+  ctx.fillStyle = '#003978'; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = '#88c551'; ctx.fillRect(0, 6, w, 4); ctx.fillRect(0, h - 10, w, 4);
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-  const partes = [['MIX ', '#ffffff'], ['+ ', '#7ac143'], ['DPA   ', '#ffffff'], ['POTÊNCIA PARA VOAR MAIS ALTO   ·   ', '#e8752a']];
+  const partes = [['MIX ', '#ffffff'], ['+ ', '#88c551'], ['DPA   ', '#ffffff'], ['POTÊNCIA PARA VOAR MAIS ALTO   ·   ', '#de6d27']];
   ctx.font = `800 54px ${FD}`; const larg = partes.reduce((a, [t]) => a + ctx.measureText(t).width, 0);
   for (let x = 20; x < w; x += larg) { let xx = x; partes.forEach(([t, c]) => { ctx.fillStyle = c; ctx.fillText(t, xx, h / 2 + 2); xx += ctx.measureText(t).width; }); }
 }
 function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '5 CABINES · 90 s POR MISSÃO', l3 = 'cadastre-se no balcão antes de entrar'){
-  ctx.fillStyle = '#0b2350'; ctx.fillRect(0, 0, w, h);
-  ctx.fillStyle = '#e8752a'; ctx.fillRect(0, 0, w, 120);
+  if (KV.fila) { cover(ctx, KV.fila, 0, 0, w, h); return; }          // arte final R03 (A3)
+  ctx.fillStyle = '#003978'; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = '#de6d27'; ctx.fillRect(0, 0, w, 120);
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   fitFont(ctx, l1, 800, 84, FD, w - 60); ctx.fillStyle = '#120c04'; ctx.fillText(l1, w / 2, 64);
   drawMarca(ctx, 'mix', w / 2, 452, w * 0.7);
@@ -557,8 +554,8 @@ function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '5 CABINES · 9
 
 /* telas */
 function drawTotemLabel(ctx, w, h, n){
-  ctx.fillStyle = '#07090c'; ctx.fillRect(0, 0, w, h);
-  ctx.fillStyle = '#e8752a'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.fillStyle = '#003978'; ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = '#de6d27'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.font = `800 46px ${FD}`; ctx.fillText(`CABINE 0${n}`, w / 2, h / 2 + 2);
   ctx.fillRect(16, h / 2 - 2, 90, 4); ctx.fillRect(w - 106, h / 2 - 2, 90, 4);
 }
@@ -566,22 +563,22 @@ const PILOTS = [['FALCÃO', 9820, '01:12'], ['TROVÃO', 9410, '01:18'], ['ÁGUIA
 let ledDots;
 function drawRanking(ctx, w, h, t){
   ctx.fillStyle = '#03060a'; ctx.fillRect(0, 0, w, h);
-  ctx.fillStyle = '#e8752a'; ctx.fillRect(0, 0, w, 78);
+  ctx.fillStyle = '#de6d27'; ctx.fillRect(0, 0, w, 78);
   ctx.fillStyle = '#120c04'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   ctx.font = `800 54px ${FD}`; ctx.fillText('RANKING DO DIA', 26, 42);
   ctx.textAlign = 'right'; ctx.font = `600 22px ${FM}`; ctx.fillText('TOP PILOTOS · AO VIVO', w - 26, 42);
   const hi = Math.floor(t * 0.6) % PILOTS.length;
   PILOTS.forEach(([n, s, tm], i) => {
     const y = 96 + i * 56;
-    if (i === hi) { ctx.fillStyle = 'rgba(232,117,42,0.18)'; ctx.fillRect(14, y, w - 28, 50); }
-    ctx.fillStyle = i === 0 ? '#e8752a' : '#5c6b7c'; ctx.font = `800 40px ${FD}`; ctx.textAlign = 'left'; ctx.fillText(String(i + 1).padStart(2, '0'), 30, y + 27);
+    if (i === hi) { ctx.fillStyle = 'rgba(222,109,39,0.18)'; ctx.fillRect(14, y, w - 28, 50); }
+    ctx.fillStyle = i === 0 ? '#de6d27' : '#5c6b7c'; ctx.font = `800 40px ${FD}`; ctx.textAlign = 'left'; ctx.fillText(String(i + 1).padStart(2, '0'), 30, y + 27);
     ctx.fillStyle = '#eef2f6'; ctx.font = `700 40px ${FD}`; ctx.fillText(n, 110, y + 27);
     ctx.textAlign = 'right'; ctx.font = `600 30px ${FM}`; ctx.fillStyle = '#9fb0c2'; ctx.fillText(tm, w - 250, y + 27);
     ctx.fillStyle = '#eef2f6'; ctx.fillText(String(s).replace(/\B(?=(\d{3})+(?!\d))/g, '.'), w - 30, y + 27);
   });
   ctx.fillStyle = '#0d141c'; ctx.fillRect(0, h - 52, w, 52);
   ctx.save(); ctx.beginPath(); ctx.rect(0, h - 52, w, 52); ctx.clip();
-  ctx.font = `600 24px ${FM}`; ctx.fillStyle = '#e8752a'; ctx.textAlign = 'left';
+  ctx.font = `600 24px ${FM}`; ctx.fillStyle = '#de6d27'; ctx.textAlign = 'left';
   const msg = 'PRÓXIMA DECOLAGEM: CABINE 02   ·   CADASTRE-SE NO BALCÃO   ·   DADOS DE EXEMPLO   ·   ';
   const mw = ctx.measureText(msg).width, off = -((t * 90) % mw);
   ctx.fillText(msg + msg + msg, off, h - 25); ctx.restore();
@@ -590,9 +587,9 @@ function drawRanking(ctx, w, h, t){
 }
 function drawScreen(ctx, w, h, t, n){
   const img = KV.tela;
-  const bank = Math.sin(t * 0.6 + n) * 0.05, zoom = 1.06 + Math.sin(t * 0.3 + n) * 0.03;
+  const bank = 0, zoom = 1;
   ctx.save(); ctx.translate(w / 2, h / 2); ctx.rotate(bank); ctx.scale(zoom, zoom);
-  if (img) { const r = Math.max(w / img.width, h / img.height) * 1.08; ctx.drawImage(img, -img.width * r / 2, -img.height * r / 2, img.width * r, img.height * r); }
+  if (img) { const r = Math.max(w / img.width, h / img.height); ctx.drawImage(img, -img.width * r / 2, -img.height * r / 2, img.width * r, img.height * r); }
   else { const g = ctx.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, '#0b1a38'); g.addColorStop(0.55, '#b24c40'); g.addColorStop(0.62, '#ffb454'); g.addColorStop(1, '#07090e'); ctx.fillStyle = g; ctx.fillRect(-w, -h, w * 2, h * 2); }
   ctx.restore();
   const hud = 'rgba(156,247,207,0.92)';
@@ -607,44 +604,36 @@ function drawScreen(ctx, w, h, t, n){
   ctx.fillText(String(420 + Math.round(Math.sin(t * 1.3 + n) * 40)), 72, cy);
   ctx.fillText(String(12400 + Math.round(Math.sin(t * 0.8 + n) * 600)).slice(0, 5), w - 72, cy);
   ctx.fillStyle = 'rgba(4,7,11,0.78)'; ctx.fillRect(0, 0, w, 84);
-  ctx.textAlign = 'left'; ctx.font = `800 46px ${FD}`; ctx.fillStyle = '#e8752a'; ctx.fillText(`CABINE 0${n}`, 26, 44);
+  ctx.textAlign = 'left'; ctx.font = `800 46px ${FD}`; ctx.fillStyle = '#de6d27'; ctx.fillText(`CABINE 0${n}`, 26, 44);
   drawMarca(ctx, 'mix', w - 24 - 110, 44, 220);
   const a = 0.55 + 0.45 * Math.sin(t * 3.2);
   ctx.fillStyle = 'rgba(4,7,11,0.78)'; ctx.fillRect(40, h - 220, w - 80, 120);
-  ctx.strokeStyle = `rgba(232,117,42,${a})`; ctx.lineWidth = 4; ctx.strokeRect(40, h - 220, w - 80, 120);
+  ctx.strokeStyle = `rgba(222,109,39,${a})`; ctx.lineWidth = 4; ctx.strokeRect(40, h - 220, w - 80, 120);
   ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; fitFont(ctx, 'TOQUE PARA DECOLAR', 800, 58, FD, w - 120); ctx.fillText('TOQUE PARA DECOLAR', w / 2, h - 160);
   ctx.font = `400 15px ${FM}`; ctx.fillStyle = 'rgba(232,237,242,0.65)'; ctx.fillText('tela ilustrativa · game em desenvolvimento', w / 2, h - 50);
 }
 function drawBalcao(ctx, w, h){
-  if (KV.balcao) {
-    cover(ctx, KV.balcao, 0, 0, w, h);
-    const g2 = ctx.createLinearGradient(0, h * 0.35, 0, h); g2.addColorStop(0, 'rgba(5,8,14,0)'); g2.addColorStop(1, 'rgba(5,8,14,0.85)'); ctx.fillStyle = g2; ctx.fillRect(0, 0, w, h);
-    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    drawMarca(ctx, 'mix', w * 0.72, h * 0.46, w * 0.5, 3);
-    ctx.fillStyle = '#0b2350'; ctx.fillRect(0, h * 0.8, w, h * 0.2);
-    fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.085, FD, w * 0.9); ctx.fillStyle = '#e8752a'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.9);
-    return;
-  }
+  if (KV.balcao) { ctx.drawImage(KV.balcao, 0, 0, w, h); return; }     // arte final R03 (820 x 620)
   const g = ctx.createLinearGradient(0, 0, 0, h);
   g.addColorStop(0, '#0b1530'); g.addColorStop(0.62, '#7e3448'); g.addColorStop(0.86, '#ef7d3a'); g.addColorStop(1, '#ffc35c');
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
   drawMarca(ctx, 'mix', w / 2, h * 0.4, w * 0.7);
   ctx.fillStyle = '#0b1119'; ctx.fillRect(0, h * 0.72, w, h * 0.13);
-  fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.08, FD, w * 0.9); ctx.fillStyle = '#e8752a'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.785);
+  fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.08, FD, w * 0.9); ctx.fillStyle = '#de6d27'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.785);
 }
 
 /* ---------- artes do KV (ChatGPT) ---------- */
 const loadImg = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; });
-await Promise.all(['parede', 'tela', 'foto', 'balcao', 'piso'].map(async k => { KV[k] = await loadImg(`arte/${k}.jpg?v=r02`); }));
-const MARCA = await fetch('marca/acelera.json?v=r02').then(r => r.json()).catch(() => null);
-KV.lactalis = await loadImg('marca/lactalis-dpa-branco.png?v=r02');
-/* marca: 'mix' (MIX + DPA, R02), 'kv' (Esquadrão Acelera +DPA) ou 'linha' (ACELERA +DPA); centro (cx, cy), largura W; borda = contorno marinho em px */
+await Promise.all(['parede', 'tela', 'balcao', 'piso', 'fila'].map(async k => { KV[k] = await loadImg(`arte/${k}.jpg?v=r03`); }));
+const MARCA = await fetch('marca/acelera.json?v=r03').then(r => r.json()).catch(() => null);
+KV.lactalis = await loadImg('marca/lactalis-dpa-branco.png?v=r03');
+/* marca: 'mix' (MIX + DPA, R03 no desenho oficial), 'kv' (Esquadrão Acelera +DPA) ou 'linha' (ACELERA +DPA); centro (cx, cy), largura W; borda = contorno marinho em px */
 function drawMarca(ctx, nome, cx, cy, W, borda = 0){
   if (!MARCA) return 0;
   const d = MARCA[nome], [x0, y0, x1, y1] = d.caixa, k = W / (x1 - x0);
   ctx.save(); ctx.translate(cx - (x0 + x1) / 2 * k, cy + (y0 + y1) / 2 * k); ctx.scale(k, -k);
   const ps = d.pecas.map(p => { const P = new Path2D(); p.aneis.forEach(g => g.forEach(r => { r.forEach(([x, y], i) => i ? P.lineTo(x, y) : P.moveTo(x, y)); P.closePath(); })); return [p.cor, P]; });
-  if (borda) { ctx.lineJoin = 'round'; ctx.lineWidth = 2 * borda / k; ctx.strokeStyle = '#0a2a5e'; ps.forEach(([, P]) => ctx.stroke(P)); }
+  if (borda) { ctx.lineJoin = 'round'; ctx.lineWidth = 2 * borda / k; ctx.strokeStyle = '#003978'; ps.forEach(([, P]) => ctx.stroke(P)); }
   ps.forEach(([c, P]) => { ctx.fillStyle = c; ctx.fill(P, 'evenodd'); });
   ctx.restore();
   return (y1 - y0) * k;
@@ -707,7 +696,7 @@ for (const sx of [-1, 1]) {   // rampas de alumínio nas duas laterais (entrada 
 tag(floorMesh, 7);
 
 /* parede de fundo */
-const backT = canvasTex(2048, 1475, drawBackWall);
+const backT = canvasTex(4096, 2949, drawBackWall);
 const backMat = std('BACKLIGHT_back', { map: backT.tex, emissiveMap: backT.tex, emissive: 0xffffff, emissiveIntensity: 0.9, roughness: 0.9 });
 const backWall = add(new THREE.Mesh(new THREE.BoxGeometry(4, HMAX - 0.05, 0.1), M.wallOut));
 backWall.position.set(0, (HMAX - 0.05) / 2, BZ - 0.05);
@@ -1002,7 +991,7 @@ const trofeu = new THREE.Group(); balcao.add(trofeu);
 {
   const tx = 0.22, ty = FL + BAL.H, tz = 0.0;     // coordenadas locais do balcão (lado da frente do espaço)
   const base = add(new THREE.Mesh(new RoundedBoxGeometry(0.36, 0.06, 0.34, 2, 0.008), M.black), trofeu); base.position.set(tx, ty + 0.03, tz);
-  const plT = canvasTex(512, 96, (c, w, h) => { c.fillStyle = '#0b2350'; c.fillRect(0, 0, w, h); c.fillStyle = '#e8752a'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `800 52px ${FD}`; c.fillText('TROFÉU DO CAMPEÃO', w / 2, h / 2 + 2); });
+  const plT = canvasTex(512, 96, (c, w, h) => { c.fillStyle = '#003978'; c.fillRect(0, 0, w, h); c.fillStyle = '#de6d27'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `800 52px ${FD}`; c.fillText('TROFÉU DO CAMPEÃO', w / 2, h / 2 + 2); });
   const pl = add(new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.05), std('PAINT_plate', { map: plT.tex, roughness: 0.4 })), trofeu, false, false); pl.position.set(tx, ty + 0.03, tz + 0.171);
   const post = add(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.045, 0.07, 20), D.steel), trofeu); post.position.set(tx, ty + 0.095, tz);
   const hlm = makeHelmet(); trofeu.add(hlm);
@@ -1026,7 +1015,7 @@ const trofeu = new THREE.Group(); balcao.add(trofeu);
 /* letreiro letra-caixa + neon flex (modelado no Blender) */
 const letreiro = new THREE.Group(); root.add(letreiro);
 try {
-  const g = await new GLTFLoader().loadAsync('letreiro.glb?v=r02');
+  const g = await new GLTFLoader().loadAsync('letreiro.glb?v=r03');
   g.scene.traverse(o => {
     if (!o.isMesh) return;
     const n = (o.material.name || '').split('.')[0];
@@ -1036,6 +1025,7 @@ try {
     if (n.startsWith('WING_') && n !== 'WING_plate') { o.material.emissiveIntensity = 0.25; }
     if (n === 'LETTER_side') { o.material.envMapIntensity = 1.4; }
     if (n === 'ACRYLIC_clear') { o.material = new THREE.MeshPhysicalMaterial({ name: n, color: 0xffffff, roughness: 0.05, transmission: 1, transparent: true, opacity: 0.25 }); }
+    if (n === 'ACRYLIC_navy') { o.material = new THREE.MeshPhysicalMaterial({ name: n, color: 0x003978, roughness: 0.45 }); }
   });
   letreiro.add(g.scene);
   tag(letreiro, 9);
@@ -1158,7 +1148,7 @@ const ITEMS = [
     view: { pos: [-2.9, 1.5, 1.9], tgt: [BAL.x, 1.2, BAL.z + 0.2], fov: 40 } },
   { id: 5, name: 'Balcão de recepção', tag: 'na lateral, junto da entrada', anchor: [BAL.x - 0.1, 1.3, BAL.z - 0.35],
     desc: 'Balcão saiu da frente e foi para a lateral esquerda, ao lado da entrada. O promotor recebe quem chega da fila, cadastra no tablet, orienta e indica a cabine livre. Os brindes ficam no nicho interno.',
-    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado com a marca MIX + DPA'], ['Tampo', 'Branco, com tablet, produtos e o troféu'], ['Nicho interno', 'Prateleira para brindes']],
+    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado: piloto do KV, marca MIX + DPA e CADASTRE-SE E DECOLE'], ['Tampo', 'Branco, com tablet, produtos e o troféu'], ['Nicho interno', 'Prateleira para brindes']],
     mat: 'MDF 18 mm com laca grafite, frente em acrílico leitoso 3 mm com adesivo e LED interno, tampo em MDF laqueado branco. Produtos no modelo são ilustrativos.',
     view: { pos: [-3.6, 1.5, 2.2], tgt: [BAL.x, 0.9, BAL.z], fov: 45 } },
   { id: 6, name: 'Fila na lateral', tag: 'unifila do lado esquerdo', anchor: [-2.93, 1.5, 0.15],
@@ -1172,14 +1162,14 @@ const ITEMS = [
     mat: 'Tablado em MDF 25 mm com sarrafo e adesivo de piso laminado fosco antiderrapante. Rampas em chapa de alumínio xadrez.',
     view: { pos: [0.01, 6.6, 1.0], tgt: [0, 0, 0.05], fov: 42 } },
   { id: 8, name: 'Parede backlight', tag: 'KV no fundo, com neon', anchor: [1.5, 1.95, -1.3],
-    desc: 'Parede de fundo em tecido tensionado iluminado por trás, com o céu e a esquadrilha do KV da Convenção. Na faixa acima das cabines, neon flex "Esquadrão" (laranja) e "Potência para voar mais alto" (branco), e a moldura verde do ranking.',
-    specs: [['Parede de fundo', '4,00 × 2,98 m'], ['Laterais', 'Abertas (entrada e saída)'], ['Sistema', 'Perfil de alumínio 100 mm com LED interno']],
+    desc: 'Parede de fundo em tecido tensionado iluminado por trás com a foto oficial do KV da Convenção (piloto e esquadrilha) e o HUD do KV. Testeira azul-marinho do KV vertical segurando o letreiro. Neon flex "Esquadrão" (laranja) e "Potência para voar mais alto" (branco) na tipografia do KV, e a moldura verde do ranking.',
+    specs: [['Parede de fundo', '4,00 × 2,98 m'], ['Laterais', 'Abertas (entrada e saída)'], ['Sistema', 'Perfil de alumínio 100 mm com LED interno'], ['Arte', 'Foto do KV oficial em alta (62 dpi no tamanho final)']],
     mat: 'Tecido SEG impresso em sublimação, perfil de alumínio para backlight, módulos de LED 6500 K. Neon flex 12 V em acrílico cristal afastado 2 cm do tecido.',
     view: { pos: [-0.6, 1.7, 2.6], tgt: [0.4, 1.8, -1.0], fov: 52 } },
   { id: 9, name: 'Letreiro MIX + DPA', tag: 'letra-caixa com as asas do KV', anchor: [0.0, 2.8, -1.2],
-    desc: 'O nome da ativação no topo da parede: MIX + DPA em letra-caixa iluminada por dentro, com contorno em neon flex verde e as asas do KV em branco e verde. Fica na face da parede, abaixo do teto de 3,00 m.',
-    specs: [['Altura das letras', '0,27 m'], ['Profundidade da caixa', '12 cm'], ['Largura total', '2,28 m com as asas'], ['Topo', '2,97 m (limite 3,00 m)'], ['Neon flex', 'Verde, contorno das letras']],
-    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde. Trocar pelo vetor oficial da marca antes de cortar.',
+    desc: 'O nome da ativação no topo da parede: MIX + DPA no desenho oficial do KV (letras da fonte Machine, sinal + e DPA do vetor da Lactalis), em letra-caixa iluminada por dentro com contorno em neon flex verde. Asas oficiais em branco e verde e a divisa laranja com estrela embaixo. Fica na face da testeira, abaixo do teto de 3,00 m.',
+    specs: [['Altura das letras', '0,27 m'], ['Profundidade da caixa', '12 cm'], ['Largura total', '2,23 m com as asas'], ['Topo', '2,98 m (limite 3,00 m)'], ['Neon flex', 'Verde, contorno das letras'], ['Divisa', 'Laranja com estrela branca, em placa própria']],
+    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde, divisa com adesivo laranja. Corte pelo vetor oficial do KV. Neons da parede (ESQUADRÃO e POTÊNCIA PARA VOAR MAIS ALTO) em placa de acrílico com verso azul-marinho.',
     view: { pos: [0.7, 1.6, 2.4], tgt: [0, 2.6, -1.3], fov: 46 } },
   { id: 10, name: 'Fechamento da frente', tag: 'pedestais com fita', anchor: [0.3, 1.3, 1.4],
     desc: 'A frente fica fechada com pedestais cromados e fita impressa, para o público ver o jogo sem entrar pela frente. O fluxo é sempre da esquerda para a direita.',
@@ -1427,12 +1417,12 @@ const gal = $('#gallery'), gImg = $('#gImg'), gCap = $('#gCap'), gThumbs = $('#g
 let gi = 0;
 RENDERS.forEach(([k, n], i) => {
   const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', n);
-  b.innerHTML = `<img src="renders/${k}.jpg?v=r02" alt="" loading="lazy">`;
+  b.innerHTML = `<img src="renders/${k}.jpg?v=r03" alt="" loading="lazy">`;
   b.onclick = () => showRender(i); gThumbs.appendChild(b);
 });
 function showRender(i){
   gi = (i + RENDERS.length) % RENDERS.length; const [k, n, d] = RENDERS[gi];
-  gImg.src = `renders/${k}.jpg?v=r02`; gImg.alt = n;
+  gImg.src = `renders/${k}.jpg?v=r03`; gImg.alt = n;
   gCap.innerHTML = `<b>${n}</b>${d}`;
   [...gThumbs.children].forEach((b, j) => b.classList.toggle('on', j === gi));
 }
