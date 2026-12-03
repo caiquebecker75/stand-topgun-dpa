@@ -540,7 +540,7 @@ function drawBelt(ctx, w, h){
   ctx.font = `800 54px ${FD}`; const larg = partes.reduce((a, [t]) => a + ctx.measureText(t).width, 0);
   for (let x = 20; x < w; x += larg) { let xx = x; partes.forEach(([t, c]) => { ctx.fillStyle = c; ctx.fillText(t, xx, h / 2 + 2); xx += ctx.measureText(t).width; }); }
 }
-function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '5 CABINES · 90 s POR MISSÃO', l3 = 'cadastre-se no balcão antes de entrar'){
+function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '5 CABINES · 90 s POR MISSÃO', l3 = 'credenciamento no balcão antes de entrar'){
   if (KV.fila) { cover(ctx, KV.fila, 0, 0, w, h); return; }          // arte final R03 (A3)
   ctx.fillStyle = '#003978'; ctx.fillRect(0, 0, w, h);
   ctx.fillStyle = '#de6d27'; ctx.fillRect(0, 0, w, 120);
@@ -579,7 +579,7 @@ function drawRanking(ctx, w, h, t){
   ctx.fillStyle = '#0d141c'; ctx.fillRect(0, h - 52, w, 52);
   ctx.save(); ctx.beginPath(); ctx.rect(0, h - 52, w, 52); ctx.clip();
   ctx.font = `600 24px ${FM}`; ctx.fillStyle = '#de6d27'; ctx.textAlign = 'left';
-  const msg = 'PRÓXIMA DECOLAGEM: CABINE 02   ·   CADASTRE-SE NO BALCÃO   ·   DADOS DE EXEMPLO   ·   ';
+  const msg = 'PRÓXIMA DECOLAGEM: CABINE 02   ·   CREDENCIAMENTO NO BALCÃO   ·   DADOS DE EXEMPLO   ·   ';
   const mw = ctx.measureText(msg).width, off = -((t * 90) % mw);
   ctx.fillText(msg + msg + msg, off, h - 25); ctx.restore();
   if (!ledDots) { const p = document.createElement('canvas'); p.width = p.height = 4; const c = p.getContext('2d'); c.fillStyle = 'rgba(0,0,0,0.38)'; c.fillRect(3, 0, 1, 4); c.fillRect(0, 3, 4, 1); ledDots = ctx.createPattern(p, 'repeat'); }
@@ -619,7 +619,7 @@ function drawBalcao(ctx, w, h){
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
   drawMarca(ctx, 'mix', w / 2, h * 0.4, w * 0.7);
   ctx.fillStyle = '#0b1119'; ctx.fillRect(0, h * 0.72, w, h * 0.13);
-  fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.08, FD, w * 0.9); ctx.fillStyle = '#de6d27'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.785);
+  fitFont(ctx, 'CREDENCIAMENTO DE PILOTOS', 700, h * 0.08, FD, w * 0.9); ctx.fillStyle = '#de6d27'; ctx.fillText('CREDENCIAMENTO DE PILOTOS', w / 2, h * 0.785);
 }
 
 /* ---------- artes do KV (ChatGPT) ---------- */
@@ -834,7 +834,7 @@ function posts(g, pts, links, y0 = 0){
 const QZ = [-0.22, 0.52];   // corredor da fila: 0,74 m livre, alinhado com a entrada
 posts(fila, [[-2.18, QZ[0]], [-2.93, QZ[0]], [-3.68, QZ[0]], [-2.18, QZ[1]], [-2.93, QZ[1]], [-3.68, QZ[1]]], [[0, 1], [1, 2], [3, 4], [4, 5]]);
 {
-  const signT = canvasTex(800, 560, (c, w, h) => drawQueueSign(c, w, h, 'FILA DE DECOLAGEM', '5 CABINES · 90 s POR MISSÃO', 'cadastro no balcão, na entrada'));
+  const signT = canvasTex(800, 560, (c, w, h) => drawQueueSign(c, w, h, 'FILA DE DECOLAGEM', '5 CABINES · 90 s POR MISSÃO', 'credenciamento no balcão, na entrada'));
   const SX = -3.95, SZ = 0.95;
   const pole = add(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.15, 16), chromeQ), fila); pole.position.set(SX, 0.575, SZ);
   const sb = add(new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.16, 0.025, 32), M.black), fila); sb.position.set(SX, 0.0125, SZ);
@@ -1147,8 +1147,8 @@ const ITEMS = [
     mat: 'Case em acrílico cristal colado com quinas polidas, base em MDF laca preta, plaqueta impressa UV.',
     view: { pos: [-2.9, 1.5, 1.9], tgt: [BAL.x, 1.2, BAL.z + 0.2], fov: 40 } },
   { id: 5, name: 'Balcão de recepção', tag: 'na lateral, junto da entrada', anchor: [BAL.x - 0.1, 1.3, BAL.z - 0.35],
-    desc: 'Balcão saiu da frente e foi para a lateral esquerda, ao lado da entrada. O promotor recebe quem chega da fila, cadastra no tablet, orienta e indica a cabine livre. Os brindes ficam no nicho interno.',
-    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado: piloto do KV, marca MIX + DPA e CADASTRE-SE E DECOLE'], ['Tampo', 'Branco, com tablet, produtos e o troféu'], ['Nicho interno', 'Prateleira para brindes']],
+    desc: 'Balcão saiu da frente e foi para a lateral esquerda, ao lado da entrada. O promotor recebe quem chega da fila, faz o credenciamento no tablet, orienta e indica a cabine livre. Os brindes ficam no nicho interno.',
+    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado: piloto do KV, marca MIX + DPA e CREDENCIAMENTO DE PILOTOS'], ['Tampo', 'Branco, com tablet, produtos e o troféu'], ['Nicho interno', 'Prateleira para brindes']],
     mat: 'MDF 18 mm com laca grafite, frente em acrílico leitoso 3 mm com adesivo e LED interno, tampo em MDF laqueado branco. Produtos no modelo são ilustrativos.',
     view: { pos: [-3.6, 1.5, 2.2], tgt: [BAL.x, 0.9, BAL.z], fov: 45 } },
   { id: 6, name: 'Fila na lateral', tag: 'unifila do lado esquerdo', anchor: [-2.93, 1.5, 0.15],
@@ -1162,14 +1162,14 @@ const ITEMS = [
     mat: 'Tablado em MDF 25 mm com sarrafo e adesivo de piso laminado fosco antiderrapante. Rampas em chapa de alumínio xadrez.',
     view: { pos: [0.01, 6.6, 1.0], tgt: [0, 0, 0.05], fov: 42 } },
   { id: 8, name: 'Parede backlight', tag: 'KV no fundo, com neon', anchor: [1.5, 1.95, -1.3],
-    desc: 'Parede de fundo em tecido tensionado iluminado por trás com a foto oficial do KV da Convenção (piloto e esquadrilha) e o HUD do KV. Testeira azul-marinho do KV vertical segurando o letreiro. Neon flex "Esquadrão" (laranja) e "Potência para voar mais alto" (branco) na tipografia do KV, e a moldura verde do ranking.',
+    desc: 'Parede de fundo em tecido tensionado iluminado por trás com a foto oficial do KV da Convenção (piloto e esquadrilha) e o HUD do KV. Testeira azul-marinho do KV vertical segurando o letreiro. Neon flex "Potencialize suas vendas" (laranja) e "Seu mix está pronto para voar mais alto?" (branco) na tipografia do KV, e a moldura verde do ranking.',
     specs: [['Parede de fundo', '4,00 × 2,98 m'], ['Laterais', 'Abertas (entrada e saída)'], ['Sistema', 'Perfil de alumínio 100 mm com LED interno'], ['Arte', 'Foto do KV oficial em alta (62 dpi no tamanho final)']],
     mat: 'Tecido SEG impresso em sublimação, perfil de alumínio para backlight, módulos de LED 6500 K. Neon flex 12 V em acrílico cristal afastado 2 cm do tecido.',
     view: { pos: [-0.6, 1.7, 2.6], tgt: [0.4, 1.8, -1.0], fov: 52 } },
   { id: 9, name: 'Letreiro MIX + DPA', tag: 'letra-caixa com as asas do KV', anchor: [0.0, 2.8, -1.2],
     desc: 'O nome da ativação no topo da parede: MIX + DPA no desenho oficial do KV (letras da fonte Machine, sinal + e DPA do vetor da Lactalis), em letra-caixa iluminada por dentro com contorno em neon flex verde. Asas oficiais em branco e verde e a divisa laranja com estrela embaixo. Fica na face da testeira, abaixo do teto de 3,00 m.',
     specs: [['Altura das letras', '0,27 m'], ['Profundidade da caixa', '12 cm'], ['Largura total', '2,23 m com as asas'], ['Topo', '2,98 m (limite 3,00 m)'], ['Neon flex', 'Verde, contorno das letras'], ['Divisa', 'Laranja com estrela branca, em placa própria']],
-    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde, divisa com adesivo laranja. Corte pelo vetor oficial do KV. Neons da parede (ESQUADRÃO e POTÊNCIA PARA VOAR MAIS ALTO) em placa de acrílico com verso azul-marinho.',
+    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde, divisa com adesivo laranja. Corte pelo vetor oficial do KV. Neons da parede (POTENCIALIZE SUAS VENDAS e SEU MIX ESTÁ PRONTO PARA VOAR MAIS ALTO?) em placa de acrílico com verso azul-marinho.',
     view: { pos: [0.7, 1.6, 2.4], tgt: [0, 2.6, -1.3], fov: 46 } },
   { id: 10, name: 'Fechamento da frente', tag: 'pedestais com fita', anchor: [0.3, 1.3, 1.4],
     desc: 'A frente fica fechada com pedestais cromados e fita impressa, para o público ver o jogo sem entrar pela frente. O fluxo é sempre da esquerda para a direita.',
@@ -1409,7 +1409,7 @@ const RENDERS = [
   ['frontal', 'Frontal', 'O espaço de 4 × 3 m encostado na parede do salão, abaixo do teto de 3,00 m da caixa do ar.'],
   ['entrada', 'Entrada e fila', 'Unifila na lateral esquerda chegando no balcão de recepção, com o troféu no case de acrílico.'],
   ['cabine', 'Dentro da cabine', 'O que o jogador vê: TV 32" vertical touch no formato de terminal, com carenagem dos dois lados.'],
-  ['balcao', 'Balcão e troféu', 'Cadastro no tablet e o capacete do campeão exposto no case de acrílico.'],
+  ['balcao', 'Balcão e troféu', 'Credenciamento no tablet e o capacete do campeão exposto no case de acrílico.'],
   ['letreiro', 'Letreiro e ranking', 'MIX + DPA em letra-caixa com as asas do KV, tubulação de hangar e o ranking na TV 50".'],
   ['aerea', 'Aérea', 'Implantação: entrada pela esquerda, cinco cabines, saída pela direita e frente fechada.'],
 ];

@@ -347,7 +347,7 @@ footer .mono b{color:var(--fg);font-weight:600}
     <ul>
       <li><img data-lb="kv:2" tabindex="0" role="button" aria-label="Ampliar a arte da parede de fundo" src="arte/parede.jpg?v=r03" alt="Arte da parede: foto do KV com o piloto ao centro e a esquadrilha, HUD do KV e testeira azul-marinho" loading="lazy" width="4096" height="2949"><span class="mono"><b>Parede e testeira</b><span>4,00 × 2,93 m</span></span></li>
       <li><img data-lb="kv:3" tabindex="0" role="button" aria-label="Ampliar a arte da tela das cabines" src="arte/tela.jpg?v=r03" alt="Tela de espera das cabines: foto do KV na moldura do KV vertical" loading="lazy" width="1080" height="1920"><span class="mono"><b>Tela das cabines</b><span>32" vertical</span></span></li>
-      <li><img data-lb="kv:4" tabindex="0" role="button" aria-label="Ampliar a arte do balcão" src="arte/balcao.jpg?v=r03" alt="Frente do balcão: piloto do KV, marca MIX + DPA e Cadastre-se e decole" loading="lazy" width="1640" height="1240"><span class="mono"><b>Frente do balcão</b><span>0,82 × 0,62 m</span></span></li>
+      <li><img data-lb="kv:4" tabindex="0" role="button" aria-label="Ampliar a arte do balcão" src="arte/balcao.jpg?v=r03" alt="Frente do balcão: piloto do KV, marca MIX + DPA e Credenciamento de pilotos" loading="lazy" width="1640" height="1240"><span class="mono"><b>Frente do balcão</b><span>0,82 × 0,62 m</span></span></li>
       <li><img data-lb="kv:5" tabindex="0" role="button" aria-label="Ampliar a placa da fila" src="arte/fila.jpg?v=r03" alt="Placa Fila de decolagem em azul-marinho com a marca MIX + DPA" loading="lazy" width="1200" height="849"><span class="mono"><b>Placa da fila</b><span>A3</span></span></li>
       <li><img data-lb="kv:6" tabindex="0" role="button" aria-label="Ampliar a arte do piso" src="arte/piso.jpg?v=r03" alt="Arte do piso: convés visto de cima com faixas gastas" loading="lazy" width="1586" height="992"><span class="mono"><b>Piso de convés</b><span>4,00 × 2,90 m</span></span></li>
     </ul>
@@ -575,7 +575,7 @@ const RENDERS = [
   ['frontal', 'Frontal', 'O espaço de 4 × 3 m encostado na parede do salão, abaixo do teto de 3,00 m da caixa do ar.'],
   ['entrada', 'Entrada e fila', 'Unifila na lateral esquerda chegando no balcão de recepção, com o troféu no case de acrílico.'],
   ['cabine', 'Dentro da cabine', 'O que o jogador vê: TV 32" vertical touch no formato de terminal, com carenagem dos dois lados.'],
-  ['balcao', 'Balcão e troféu', 'Cadastro no tablet e o capacete do campeão exposto no case de acrílico.'],
+  ['balcao', 'Balcão e troféu', 'Credenciamento no tablet e o capacete do campeão exposto no case de acrílico.'],
   ['letreiro', 'Letreiro e ranking', 'MIX + DPA no desenho oficial do KV, com asas e divisa, tubulação de hangar e o ranking na TV 50".'],
   ['aerea', 'Aérea', 'Implantação: entrada pela esquerda, cinco cabines, saída pela direita e frente fechada.'],
 ];
@@ -592,7 +592,7 @@ li2([
   ['Foto oficial na parede', 'Backlight com a foto do KV em alta: o piloto no centro, atrás da cabine 3, e a esquadrilha abrindo para os lados.'],
   ['HUD do KV', 'Moldura laranja e branca, rótulos, grade de cruzes e o radar travado no caça, como no KV.'],
   ['Testeira azul-marinho', 'No azul do KV vertical: o letreiro aparece solto nela, como a assinatura no KV.'],
-  ['Neons na fonte do KV', 'ESQUADRÃO em laranja e POTÊNCIA PARA VOAR MAIS ALTO em branco, no contorno das letras.'],
+  ['Neons na fonte do KV', 'POTENCIALIZE SUAS VENDAS em laranja e SEU MIX ESTÁ PRONTO PARA VOAR MAIS ALTO? em branco, no contorno das letras.'],
   ['Cores e fonte oficiais', 'Verde, laranja e azul-marinho do arquivo, e a fonte Machine do KV no balcão, na fila, nas telas e nas cabines.'],
   ['Artes finais prontas', 'Parede, testeira, balcão, troféu, número das cabines, placa da fila e tela de espera, em PDF 1:1 para a gráfica.'],
   ['Mantidos da R02', 'Espaço de 4 × 3 m, 5 cabines, fluxo pela lateral, balcão com o troféu, ranking, tubulação e piso de convés.'],
@@ -613,7 +613,7 @@ const GROUPS = {
     ['arte/kv.jpg?v=r03', 'KV oficial', 'Convenção de Vendas 2027: Esquadrão Acelera +DPA, potência para voar mais alto (KV_FINAL.ai).'],
     ['arte/parede.jpg?v=r03', 'Parede e testeira', '2 panos de backlight de 1,97 × 2,42 m com a foto e o HUD do KV; testeira de 3,99 × 0,49 m no azul do KV vertical, onde fica o letreiro.'],
     ['arte/tela.jpg?v=r03', 'Tela das cabines', 'TV 32" na vertical: tela de espera na moldura do KV vertical, por baixo do HUD do jogo.'],
-    ['arte/balcao.jpg?v=r03', 'Frente do balcão', '0,82 × 0,62 m, acrílico retroiluminado com o piloto do KV, a marca MIX + DPA e o convite para o cadastro.'],
+    ['arte/balcao.jpg?v=r03', 'Frente do balcão', '0,82 × 0,62 m, acrílico retroiluminado com o piloto do KV, a marca MIX + DPA e o credenciamento de pilotos.'],
     ['arte/fila.jpg?v=r03', 'Placa da fila', 'A3 no azul do KV, com a faixa laranja e a marca.'],
     ['arte/piso.jpg?v=r03', 'Piso de convés', '4,00 × 2,90 m, adesivo de piso com as faixas gastas do porta-aviões.'],
   ] },
