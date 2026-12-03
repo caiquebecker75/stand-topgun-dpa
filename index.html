@@ -9,7 +9,7 @@
 <style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body>
-<title>Stand Esquadrão Acelera +DPA</title>
+<title>MIX + DPA · Lactalis DPA × 75 LAB · R02</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Anton&display=swap">
@@ -244,6 +244,30 @@ footer .mono b{color:var(--fg);font-weight:600}
   .lock{bottom:calc(var(--bar) + 22px)}
   .type div{grid-template-columns:minmax(0,1fr);gap:4px}
 }
+
+/* ---------- cronograma reverso ---------- */
+.crono{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.crono .fase{display:grid;grid-template-columns:150px minmax(0,1fr);border-bottom:1px solid var(--line)}
+.crono .fase > h4{margin:0;padding:18px 14px 18px 0;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;border-right:2px solid var(--fc,var(--line))}
+.crono .fase ol{list-style:none;margin:0;padding:0}
+.crono .ev{display:grid;grid-template-columns:72px 132px minmax(0,1fr);gap:14px;align-items:baseline;padding:13px 0 13px 18px;border-top:1px solid rgba(34,48,63,.6)}
+.crono .ev:first-child{border-top:0}
+.crono .d{font-family:var(--f-display);font-weight:800;font-style:italic;font-size:22px;line-height:1;color:var(--fc,var(--muted));font-variant-numeric:tabular-nums}
+.crono .dt{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;color:var(--fg)}
+.crono .tx{color:var(--muted);font-size:15px;line-height:1.45}
+.crono .tx b{color:var(--fg);font-weight:600}
+.crono .ev.marco{background:linear-gradient(90deg,rgba(232,117,42,.16),rgba(232,117,42,0) 70%);box-shadow:inset 3px 0 0 var(--amber)}
+.crono .ev.marco .d{color:var(--amber);font-size:30px}
+.crono .ev.marco .tx b{color:var(--amber)}
+.crono .ev.marco .dt::after{content:"marco";display:block;margin-top:6px;color:var(--amber);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase}
+.crono-nota{margin:16px 0 0;color:var(--muted);font-size:13.5px}
+@media (max-width:860px){
+  .crono .fase{grid-template-columns:1fr}
+  .crono .fase > h4{border-right:0;border-bottom:2px solid var(--fc,var(--line));padding:14px 0 10px}
+  .crono .ev{grid-template-columns:58px minmax(0,1fr);gap:4px 12px;padding:12px 0 12px 10px}
+  .crono .ev .tx{grid-column:2}
+  .crono .d{font-size:19px}.crono .ev.marco .d{font-size:24px}
+}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   #capa .bgimg{animation:none;transform:none}
@@ -259,6 +283,7 @@ footer .mono b{color:var(--fg);font-weight:600}
     <a href="#capa">Capa</a>
     <a href="#kv">Key visual</a>
     <a href="#projeto">Ativação</a>
+    <a href="#cronograma">Cronograma</a>
     <a href="#mudou">O que mudou</a>
     <a href="r01/">R01</a>
     <a class="go" href="3d.html">Entrar em 3D</a>
@@ -406,6 +431,50 @@ footer .mono b{color:var(--fg);font-weight:600}
   </div>
 </section>
 
+<section class="tela" id="cronograma">
+  <div class="wrap head">
+    <div>
+      <p class="mono">Cronograma reverso · D-0 = montagem</p>
+      <h2>Da aprovação à <em>decolagem</em></h2>
+    </div>
+    <p>Contando para trás a partir da montagem em 11/01, com o visual aprovado nesta sexta, 04/12. São cinco semanas, com o recesso de fim de ano no meio: a produção precisa começar em 14/12 para a pré-montagem completa acontecer em 07/01, ainda na fábrica.</p>
+  </div>
+  <div class="wrap">
+    <ol class="crono">
+      <li class="fase" style="--fc:var(--amber)"><h4>Aprovação</h4><ol>
+        <li class="ev marco"><span class="d">D-38</span><span class="dt">04/12 sex</span><span class="tx"><b>Aprovação do visual R02</b> (Dani, Lactalis) e confirmação dos 2 m laterais da fila (Oggi)</span></li>
+      </ol></li>
+      <li class="fase" style="--fc:#4aa3ff"><h4>Compras</h4><ol>
+        <li class="ev"><span class="d">D-35</span><span class="dt">07/12 seg</span><span class="tx"><b>Executivo R02</b> entregue e enviado para Amanda e Carol (Oggi); pedido de cotações aos fornecedores</span></li>
+        <li class="ev"><span class="d">D-33</span><span class="dt">09/12 qua</span><span class="tx"><b>KV oficial aberto</b> e logo Lactalis DPA recebidos; macacão dos promotores para aprovação; foto e medidas do espaço (Carol)</span></li>
+        <li class="ev"><span class="d">D-31</span><span class="dt">11/12 sex</span><span class="tx"><b>Cotações fechadas</b> e aprovação de orçamento e fornecedores</span></li>
+      </ol></li>
+      <li class="fase" style="--fc:var(--green)"><h4>Produção</h4><ol>
+        <li class="ev"><span class="d">D-28</span><span class="dt">14/12 seg</span><span class="tx"><b>Pedido de compra e início da produção</b> (tablado, lâminas, totens, balcão, parede, letra-caixa); reserva da locação das TVs; manual de montagem do hotel e energia (gerador ou não) confirmados</span></li>
+        <li class="ev"><span class="d">D-26</span><span class="dt">16/12 qua</span><span class="tx"><b>Artes finais aprovadas</b> (parede, piso, balcão, fita, telas e ranking)</span></li>
+        <li class="ev"><span class="d">D-24</span><span class="dt">18/12 sex</span><span class="tx"><b>Game:</b> versão jogável para teste (desenvolvido à parte)</span></li>
+        <li class="ev"><span class="d">D-21<br>a D-19</span><span class="dt">21/12 a 23/12</span><span class="tx"><b>Tubulação</b> pintada e envelhecida pelo artesão; letreiro testado aceso; impressão do tecido backlight e do adesivo de piso</span></li>
+      </ol></li>
+      <li class="fase" style="--fc:#5c6b7c"><h4>Recesso</h4><ol>
+        <li class="ev"><span class="d">D-18<br>a D-8</span><span class="dt">24/12 a 03/01</span><span class="tx"><b>Recesso de fim de ano</b> (confirmar com cada fornecedor)</span></li>
+      </ol></li>
+      <li class="fase" style="--fc:#f2be28"><h4>Finalização</h4><ol>
+        <li class="ev"><span class="d">D-7<br>a D-5</span><span class="dt">04/01 a 06/01</span><span class="tx"><b>Acabamento, elétrica e neons</b>; macacões entregues; game final instalado</span></li>
+        <li class="ev marco"><span class="d">D-4</span><span class="dt">07/01 qui</span><span class="tx"><b>Pré-montagem completa na fábrica</b> e teste do game com as 5 TVs e o ranking (vídeo para a Dani)</span></li>
+        <li class="ev"><span class="d">D-3</span><span class="dt">08/01 sex</span><span class="tx"><b>Ajustes finais</b> e embalagem</span></li>
+        <li class="ev"><span class="d">D-2<br>e D-1</span><span class="dt">09/01 e 10/01</span><span class="tx"><b>Transporte para Mogi das Cruzes</b> (agendar recebimento com o hotel)</span></li>
+      </ol></li>
+      <li class="fase" style="--fc:var(--red)"><h4>Evento</h4><ol>
+        <li class="ev marco"><span class="d">D-0</span><span class="dt">11/01 seg</span><span class="tx"><b>Montagem no Club Med Lake Paradise</b></span></li>
+        <li class="ev"><span class="d">D+1</span><span class="dt">12/01 ter</span><span class="tx"><b>Ativações cobertas</b>; teste com a internet do hotel (10 a 20 Mbps)</span></li>
+        <li class="ev"><span class="d">D+2</span><span class="dt">13/01 qua</span><span class="tx"><b>Ativação</b>, das 12h à meia-noite</span></li>
+        <li class="ev"><span class="d">D+3</span><span class="dt">14/01 qui</span><span class="tx"><b>Ativação</b>, das 9h30 às 14h, e desmontagem</span></li>
+      </ol></li>
+    </ol>
+    <p class="crono-nota">Cronograma de referência: datas dos fornecedores a confirmar nas cotações.</p>
+  </div>
+</section>
+
 <section class="tela" id="mudou">
   <div class="wrap head">
     <div>
@@ -423,14 +492,6 @@ footer .mono b{color:var(--fg);font-weight:600}
       <div>
         <h3>A confirmar</h3>
         <ol class="els" id="pend"></ol>
-        <h3 style="margin-top:28px">Agenda</h3>
-        <dl class="spec">
-          <dt>Montagem</dt><dd>11/01</dd>
-          <dt>Ativações cobertas</dt><dd>12/01</dd>
-          <dt>Ativação</dt><dd>13/01, das 12h à meia-noite</dd>
-          <dt>Ativação</dt><dd>14/01, das 9h30 às 14h</dd>
-          <dt>Público</dt><dd>cerca de 420 pessoas</dd>
-        </dl>
       </div>
     </div>
   </div>
