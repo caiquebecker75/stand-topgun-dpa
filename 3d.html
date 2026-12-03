@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Lactalis DPA x 75 LAB: cenografia do stand Esquadrão Acelera +DPA, com key visual, renders e modelo 3D navegável.">
+<meta name="description" content="Lactalis DPA x 75 LAB: cenografia da ativação MIX + DPA (R02), com key visual, renders e modelo 3D navegável.">
 <meta name="theme-color" content="#070b12">
 <style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body>
-<title>Stand Esquadrão Acelera +DPA · 3D</title>
+<title>MIX + DPA · 3D · R02</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Condensed:wght@500;700;800&family=Anton&display=swap">
@@ -162,12 +162,12 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
 
 <div id="app">
   <div id="stage"></div>
-  <div id="loading"><div><b>ESQUADRÃO ACELERA +DPA</b>Montando o stand…</div></div>
+  <div id="loading"><div><b>MIX + DPA</b>Montando o stand…</div></div>
 
   <header class="brand">
-    <p class="eyebrow"><a href="./">← Apresentação</a> · 75 LAB · Cenografia</p>
-    <h1><span class="tg">ACELERA</span><span class="mais">+</span><span class="tg">DPA</span></h1>
-    <p class="sub">Stand gamificado · 10 m² + instagramável de 5 m²</p>
+    <p class="eyebrow"><a href="./">← Apresentação</a> · 75 LAB · Cenografia · R02</p>
+    <h1><span class="tg">MIX</span><span class="mais">+</span><span class="tg">DPA</span></h1>
+    <p class="sub">Ativação gamificada · 12 m² (4 × 3 m) · 5 cabines</p>
     <p class="hint">Arraste para girar · role para zoom · clique nos números · "Passear" para andar com as setas</p>
   </header>
 
@@ -176,8 +176,8 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
     <button data-view="frontal">Frontal</button>
     <button data-view="aerea">Aérea</button>
     <button data-view="planta">Planta</button>
-    <button data-view="cab2">Na cabine</button>
-    <button data-view="foto">Instagramável</button>
+    <button data-view="cab3">Na cabine</button>
+    <button data-view="entrada">Entrada e fila</button>
     <button id="walkBtn" class="walk" type="button">Passear</button>
     <button id="openGallery" class="render" type="button">Renders realistas</button>
   </nav>
@@ -186,7 +186,7 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
 
   <aside id="panel" aria-label="Detalhes do stand">
     <section class="psec">
-      <h2>Elementos do stand</h2>
+      <h2>Elementos da ativação</h2>
       <ul class="items" id="itemList"></ul>
     </section>
     <section class="psec">
@@ -205,21 +205,22 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
     <section class="psec">
       <h2>Ficha técnica</h2>
       <dl class="spec">
-        <dt>Stand</dt><dd>10,00 m² (4,00 × 2,50 m)</dd>
-        <dt>Instagramável</dt><dd>+5,00 m² (2,00 × 2,50 m)</dd>
-        <dt>Fila</dt><dd>no corredor, à frente</dd>
-        <dt>Altura máxima</dt><dd>4,00 m (letreiro)</dd>
-        <dt>Parede de fundo</dt><dd>3,50 m</dd>
-        <dt>Laterais</dt><dd>sem paredes (4 lâminas)</dd>
-        <dt>Cabines</dt><dd>3 × (1,28 × 1,20 m)</dd>
-        <dt>Telas de jogo</dt><dd>3 TVs 50" touch verticais</dd>
-        <dt>Ranking</dt><dd>LED P2.5 1,92 × 0,96 m</dd>
-        <dt>Jogadores ao mesmo tempo</dt><dd>3</dd>
-        <dt>Capacidade*</dt><dd>~120 partidas/h</dd>
-        <dt>Carga elétrica*</dt><dd>~3,5 kW (pedir 5 kVA)</dd>
-        <dt>Tablado</dt><dd>5 cm + rampa</dd>
+        <dt>Área</dt><dd>12,00 m² (4,00 × 3,00 m)</dd>
+        <dt>Altura máxima</dt><dd>2,98 m (teto 3,00 m na caixa do ar)</dd>
+        <dt>Parede de fundo</dt><dd>4,00 × 2,98 m, backlight</dd>
+        <dt>Fluxo</dt><dd>entra pela esquerda, sai pela direita</dd>
+        <dt>Frente</dt><dd>fechada com pedestais e fita</dd>
+        <dt>Fila</dt><dd>unifila na lateral esquerda*</dd>
+        <dt>Cabines</dt><dd>5 × (0,75 × 1,10 m)</dd>
+        <dt>Telas de jogo</dt><dd>5 TVs 32" touch verticais</dd>
+        <dt>Ranking</dt><dd>TV 50" horizontal</dd>
+        <dt>Jogadores ao mesmo tempo</dt><dd>5</dd>
+        <dt>Capacidade*</dt><dd>~200 partidas/h</dd>
+        <dt>Carga elétrica*</dt><dd>~2,5 kW (pedir 4 kVA)</dd>
+        <dt>Internet</dt><dd>Wi-Fi 10 a 20 Mbps</dd>
+        <dt>Tablado</dt><dd>5 cm + rampas nas laterais</dd>
       </dl>
-      <p class="note">* Estimativas para orçamento: capacidade com partidas de 90 s; carga somando TVs, mini PCs, painel LED, backlights e fitas LED. Telas de jogo e ranking mostram conteúdo ilustrativo; o game está sendo desenvolvido à parte. Marca Esquadrão Acelera +DPA redesenhada em vetor a partir do KV da Convenção de Vendas 2027, e logo Lactalis DPA tirado do KV: substituir pelos arquivos oficiais. Modelos 3D de terceiros: capacete "Fighter pilot helmet with attached oxygen mask", de Chenzoss, e caça "Boeing F/A-18E/F Super Hornet", de andertan (Sketchfab, CC BY 4.0); tubulação, quadro de força, escada, extintores, caixote e galão do Poly Haven (CC0).</p>
+      <p class="note">* Estimativas para orçamento: capacidade com partidas de 90 s; carga somando TVs, mini PCs, backlight, letreiro e fitas LED. A fila na lateral usa até 2 m além dos 4 m do espaço, na direção do túnel e do bistrô: confirmar com a Oggi. Telas de jogo e ranking mostram conteúdo ilustrativo; o game está sendo desenvolvido à parte. Marca MIX + DPA montada sobre o desenho do KV da Convenção de Vendas 2027 e logo Lactalis DPA tirado do KV: substituir pelos arquivos oficiais. Modelos 3D de terceiros: capacete "Fighter pilot helmet with attached oxygen mask", de Chenzoss (Sketchfab, CC BY 4.0); tubulação e extintor do Poly Haven (CC0).</p>
     </section>
   </aside>
 
@@ -233,7 +234,7 @@ dl.spec dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
   </div>
 
   <section id="gallery" hidden aria-label="Renders realistas">
-    <div class="gh"><h2>ESQUADRÃO ACELERA +DPA · Renders</h2><p>Cycles · ray tracing · 1920 × 1080</p><button class="btn" id="closeGallery" type="button">Voltar ao 3D</button></div>
+    <div class="gh"><h2>MIX + DPA · Renders</h2><p>Cycles · ray tracing · 1920 × 1080</p><button class="btn" id="closeGallery" type="button">Voltar ao 3D</button></div>
     <figure><img id="gImg" alt=""><figcaption id="gCap"></figcaption><button class="nav prev" id="gPrev" type="button" aria-label="Render anterior">‹</button><button class="nav next" id="gNext" type="button" aria-label="Próximo render">›</button></figure>
     <div class="thumbs" id="gThumbs"></div>
   </section>
@@ -271,17 +272,21 @@ const FD = '"Saira Condensed","Arial Narrow",sans-serif';
 const FM = '"IBM Plex Mono",ui-monospace,monospace';
 const FTG = '"TopGun","Saira Condensed",sans-serif';
 
-/* ---------- medidas do stand (metros) ---------- */
+/* ---------- medidas do stand (metros) · R02: espaço 4,00 × 3,00 m, teto 3,00 m ---------- */
 const FL = 0.05;          // tablado
-const BZ = -1.15;         // face frontal da parede de fundo
-const FZ = 1.25;          // frente do stand
+const BZ = -1.40;         // face frontal da parede de fundo (parede de 10 cm até -1,50)
+const FZ = 1.50;          // frente do espaço
 const XI = 2.0;           // sem paredes laterais: lâminas nas bordas
+const HMAX = 2.98;        // topo de tudo (teto de 3,00 m sob a caixa do ar-condicionado)
 const FIN_T = 0.04;
-const CAB_W = (2*XI - 4*FIN_T)/3;               // 1,28
-const FIN_X = [-XI + FIN_T/2, -XI + FIN_T*1.5 + CAB_W, XI - FIN_T*1.5 - CAB_W, XI - FIN_T/2];
-const CAB_X = [-XI + FIN_T + CAB_W/2, 0, XI - FIN_T - CAB_W/2];
-const CAB_D = 1.20;
-const TVY = FL + 1.42;   // centro da TV vertical
+const NCAB = 5;
+const CAB_W = (2*XI - (NCAB + 1)*FIN_T)/NCAB;   // 0,752
+const FIN_X = Array.from({ length: NCAB + 1 }, (_, i) => -XI + FIN_T/2 + i*(CAB_W + FIN_T));
+const CAB_X = Array.from({ length: NCAB }, (_, i) => -XI + FIN_T + CAB_W/2 + i*(CAB_W + FIN_T));
+const CAB_D = 1.10;
+const FIN_H = 1.70;       // altura da lâmina no fundo (desce a 0,85 m na frente)
+const TVY = FL + 1.20;    // centro da TV 32" vertical
+const RKY = 2.06;         // centro da TV 50" do ranking
 
 /* ---------- fontes antes das texturas ---------- */
 try {
@@ -445,73 +450,68 @@ function hazard(ctx, x, y, w, h, a = 1){
 }
 
 
-/* parede de fundo: 3,84 × 3,45 m, céu ao pôr do sol */
+/* parede de fundo: 4,00 × 2,88 m (do tablado ao arremate), céu do KV */
 function drawBackWall(ctx, w, h){
   ctx.fillStyle = '#123a7a'; ctx.fillRect(0, 0, w, h);
   if (KV.parede) cover(ctx, KV.parede, 0, 0, w, h, 0.5, 0.5);
-  const g = ctx.createLinearGradient(0, 0, 0, h * 0.42); g.addColorStop(0, 'rgba(4,14,40,0.9)'); g.addColorStop(0.55, 'rgba(4,14,40,0.6)'); g.addColorStop(1, 'rgba(4,14,40,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h * 0.42);
+  const g = ctx.createLinearGradient(0, 0, 0, h * 0.4); g.addColorStop(0, 'rgba(4,14,40,0.92)'); g.addColorStop(0.6, 'rgba(4,14,40,0.6)'); g.addColorStop(1, 'rgba(4,14,40,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h * 0.4);
   cruzes(ctx, w, h, 160, 'rgba(122,193,67,0.35)');
-  const px = w / 3.84, X = x => (x + 1.92) * px, Y = y => h - y * px;      // metros da parede (x do centro, y do pé do tecido)
-  ctx.strokeStyle = 'rgba(122,193,67,0.45)'; ctx.lineWidth = 3; ctx.strokeRect(X(-1.88), Y(3.41), X(1.88) - X(-1.88), Y(0.06) - Y(3.41));
-  if (typeof LITE !== 'undefined' && LITE) {
-    drawMarca(ctx, 'kv', X(-1.27), Y(2.67), 1.08 * px, 4);
-    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = '#ffffff';
-    fitFont(ctx, 'CONVENÇÃO DE VENDAS 2027', 800, 0.1 * px, FD, 1.1 * px); ctx.fillText('CONVENÇÃO DE VENDAS 2027', X(1.27), Y(2.84));
-    if (KV.lactalis) { const lh = 0.3 * px, lw = lh * KV.lactalis.width / KV.lactalis.height; ctx.drawImage(KV.lactalis, X(1.27) - lw / 2, Y(2.72), lw, lh); }
-  }
+  const px = w / 4.0, X = x => (x + 2.0) * px, Y = y => h - y * px;      // metros da parede (x do centro, y do pé do tecido)
+  ctx.strokeStyle = 'rgba(122,193,67,0.45)'; ctx.lineWidth = 3; ctx.strokeRect(X(-1.96), Y(2.84), X(1.96) - X(-1.96), Y(0.04) - Y(2.84));
 }
 
-
-/* aleta (estabilizador vertical): 1,20 × 2,40 m, 400 px/m */
+/* aleta (estabilizador vertical): CAB_D × FIN_H */
 function drawFin(ctx, w, h){
+  const sx = w / CAB_D, sy = h / FIN_H;
   ctx.fillStyle = '#2b323b'; ctx.fillRect(0, 0, w, h);
   ctx.strokeStyle = 'rgba(0,0,0,0.35)'; ctx.lineWidth = 2;
   for (let y = 120; y < h; y += 160) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
   ctx.fillStyle = 'rgba(255,255,255,0.12)';
   for (let y = 120; y < h; y += 160) for (let x = 14; x < w; x += 28) ctx.fillRect(x, y - 6, 3, 3);
-  const ex = 0.38 * 400, ey = 0, dx = w - ex, dy = (2.40 - 0.85) * 400;
+  const ex = 0.30 * sx, ey = 0, dx = w - ex, dy = (FIN_H - 0.85) * sy;
   const L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L, nx = -uy, ny = ux;
   const band = (off, wid, col) => { ctx.strokeStyle = col; ctx.lineWidth = wid; ctx.beginPath(); ctx.moveTo(ex + nx * off * -1 - ux * 400, ey - ny * off - uy * 400); ctx.lineTo(ex + nx * off * -1 + ux * 1600, ey - ny * off + uy * 1600); ctx.stroke(); };
-  band(-70, 56, '#7ac143'); band(-118, 20, '#eef0f2'); band(-150, 20, '#7ac143');
+  band(-60, 48, '#7ac143'); band(-100, 16, '#eef0f2'); band(-128, 16, '#7ac143');
   ctx.fillStyle = 'rgba(232,117,42,0.9)';
   for (let i = 0; i < 3; i++) { const y = h - 220 + i * 46; ctx.beginPath(); ctx.moveTo(40, y); ctx.lineTo(80, y + 20); ctx.lineTo(40, y + 40); ctx.lineTo(52, y + 20); ctx.fill(); }
 }
 
-/* piso: 4,00 × 2,50 m, 500 px/m */
+/* piso: 4,00 × 2,90 m (da parede à frente), 500 px/m */
+function seta(ctx, x, y, ang, s, cor){
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(s, s); ctx.fillStyle = cor;
+  ctx.beginPath(); ctx.moveTo(0, -34); ctx.lineTo(34, 8); ctx.lineTo(18, 8); ctx.lineTo(0, -12); ctx.lineTo(-18, 8); ctx.lineTo(-34, 8); ctx.closePath(); ctx.fill(); ctx.restore();
+}
 function drawFloor(ctx, w, h){
   const R = rng(3);
   ctx.fillStyle = '#353a41'; ctx.fillRect(0, 0, w, h);
   if (KV.piso) { ctx.globalAlpha = 0.9; cover(ctx, KV.piso, 0, 0, w, h); ctx.globalAlpha = 1; ctx.fillStyle = 'rgba(20,24,30,0.25)'; ctx.fillRect(0, 0, w, h); }
   for (let i = 0; i < 9000; i++) { ctx.fillStyle = `rgba(${R() > 0.5 ? 255 : 0},${R() > 0.5 ? 255 : 0},${R() > 0.5 ? 255 : 0},0.035)`; ctx.fillRect(R() * w, R() * h, 3, 3); }
-  const PX = x => (x + 2) * 500, PZ = z => (z + 1.25) * 500;
+  const PX = x => (x + 2) * 500, PZ = z => (z - BZ) * 500;
   CAB_X.forEach((cx, i) => {
     const x0 = PX(cx - CAB_W / 2), x1 = PX(cx + CAB_W / 2), z0 = PZ(BZ), z1 = PZ(BZ + CAB_D);
     ctx.fillStyle = KV.piso ? 'rgba(10,12,16,0.35)' : '#3e454d'; ctx.fillRect(x0, z0, x1 - x0, z1 - z0);
-    ctx.strokeStyle = '#f2be28'; ctx.lineWidth = 8; ctx.strokeRect(x0 + 10, z0 + 10, x1 - x0 - 20, z1 - z0 - 20);
+    ctx.strokeStyle = '#f2be28'; ctx.lineWidth = 7; ctx.strokeRect(x0 + 9, z0 + 9, x1 - x0 - 18, z1 - z0 - 18);
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.font = `800 170px ${FD}`; ctx.fillStyle = 'rgba(255,255,255,0.55)'; ctx.fillText('0' + (i + 1), (x0 + x1) / 2, z1 - 120);
-    hazard(ctx, x0, z1, x1 - x0, 50, 0.95);
+    ctx.font = `800 130px ${FD}`; ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.fillText('0' + (i + 1), (x0 + x1) / 2, z1 - 95);
+    hazard(ctx, x0, z1, x1 - x0, 40, 0.95);
   });
-  // convoo: linhas angulares
-  ctx.strokeStyle = 'rgba(255,255,255,0.75)'; ctx.lineWidth = 10; ctx.setLineDash([60, 40]);
-  ctx.beginPath(); ctx.moveTo(PX(-0.5), PZ(0.2)); ctx.lineTo(PX(-0.5), PZ(0.3)); ctx.stroke();
-  ctx.setLineDash([]);
-  ctx.strokeStyle = 'rgba(242,190,40,0.9)'; ctx.lineWidth = 8;
-  ctx.beginPath(); ctx.moveTo(PX(-1.95), PZ(1.15)); ctx.lineTo(PX(1.95), PZ(1.15)); ctx.stroke();
-  // letreiro de convoo
+  // corredor interno: setas da esquerda (entrada) para a direita (saída)
+  for (let i = 0; i < 7; i++) seta(ctx, PX(-1.5 + i * 0.5), PZ(-0.05), Math.PI / 2, 0.9, 'rgba(232,117,42,0.95)');
+  // marca no convés
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  ctx.globalAlpha = 0.9; drawMarca(ctx, 'linha', PX(0.0), PZ(0.96), 1150); ctx.globalAlpha = 1;
-  // setas de fila
-  ctx.fillStyle = 'rgba(232,117,42,0.95)';
-  for (let i = 0; i < 3; i++) { const x = PX(0.0), y = PZ(0.66 - i * 0.16); ctx.beginPath(); ctx.moveTo(x, y - 34); ctx.lineTo(x + 34, y + 8); ctx.lineTo(x + 18, y + 8); ctx.lineTo(x, y - 12); ctx.lineTo(x - 18, y + 8); ctx.lineTo(x - 34, y + 8); ctx.fill(); }
-  // ponto de foto
-  const fx = PX(-1.22), fz = PZ(1.08);
-  ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 8; ctx.setLineDash([26, 18]);
-  ctx.beginPath(); ctx.arc(fx, fz, 105, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
-  ctx.fillStyle = 'rgba(255,255,255,0.85)';
-  [[-30, 0], [30, 0]].forEach(([dx]) => { ctx.beginPath(); ctx.ellipse(fx + dx, fz - 6, 18, 42, 0, 0, Math.PI * 2); ctx.fill(); });
-  ctx.font = `700 34px ${FD}`; ctx.fillStyle = '#e8752a'; ctx.fillText('FOTO', fx, fz + 70);
+  ctx.globalAlpha = 0.92; drawMarca(ctx, 'mix', PX(0.12), PZ(0.78), 1350); ctx.globalAlpha = 1;
+  // ENTRADA (lado esquerdo) e SAÍDA (lado direito)
+  ctx.font = `800 70px ${FD}`; ctx.fillStyle = '#7ac143';
+  ctx.save(); ctx.translate(PX(-1.72), PZ(0.12)); ctx.rotate(-Math.PI / 2); ctx.fillText('ENTRADA', 0, 0); ctx.restore();
+  ctx.fillStyle = '#e8752a';
+  ctx.save(); ctx.translate(PX(1.78), PZ(0.42)); ctx.rotate(Math.PI / 2); ctx.fillText('SAÍDA', 0, 0); ctx.restore();
+  seta(ctx, PX(1.5), PZ(0.42), Math.PI / 2, 1.5, '#e8752a');
+  // faixas de convoo na frente (fechada)
+  ctx.strokeStyle = 'rgba(242,190,40,0.9)'; ctx.lineWidth = 8;
+  ctx.beginPath(); ctx.moveTo(PX(-1.45), PZ(1.30)); ctx.lineTo(PX(1.95), PZ(1.30)); ctx.stroke();
   hazard(ctx, 0, h - 26, w, 26, 0.9);
+  hazard(ctx, 0, PZ(-0.30), 22, PZ(1.50) - PZ(-0.30), 0.9);
+  hazard(ctx, w - 22, PZ(-0.30), 22, PZ(1.50) - PZ(-0.30), 0.9);
 }
 
 /* painel de foto: 0,90 × 2,156 m (1000 px/m) */
@@ -540,16 +540,16 @@ function drawBelt(ctx, w, h){
   ctx.fillStyle = '#0b2350'; ctx.fillRect(0, 0, w, h);
   ctx.fillStyle = '#7ac143'; ctx.fillRect(0, 6, w, 4); ctx.fillRect(0, h - 10, w, 4);
   ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
-  const partes = [['ACELERA ', '#ffffff'], ['+', '#7ac143'], ['DPA   ', '#ffffff'], ['POTÊNCIA PARA VOAR MAIS ALTO   ·   ', '#e8752a']];
+  const partes = [['MIX ', '#ffffff'], ['+ ', '#7ac143'], ['DPA   ', '#ffffff'], ['POTÊNCIA PARA VOAR MAIS ALTO   ·   ', '#e8752a']];
   ctx.font = `800 54px ${FD}`; const larg = partes.reduce((a, [t]) => a + ctx.measureText(t).width, 0);
   for (let x = 20; x < w; x += larg) { let xx = x; partes.forEach(([t, c]) => { ctx.fillStyle = c; ctx.fillText(t, xx, h / 2 + 2); xx += ctx.measureText(t).width; }); }
 }
-function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '3 CABINES · 90 s POR MISSÃO', l3 = 'cadastre-se no balcão antes de entrar'){
+function drawQueueSign(ctx, w, h, l1 = 'FILA DE DECOLAGEM', l2 = '5 CABINES · 90 s POR MISSÃO', l3 = 'cadastre-se no balcão antes de entrar'){
   ctx.fillStyle = '#0b2350'; ctx.fillRect(0, 0, w, h);
   ctx.fillStyle = '#e8752a'; ctx.fillRect(0, 0, w, 120);
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   fitFont(ctx, l1, 800, 84, FD, w - 60); ctx.fillStyle = '#120c04'; ctx.fillText(l1, w / 2, 64);
-  drawMarca(ctx, 'linha', w / 2, 452, w * 0.78);
+  drawMarca(ctx, 'mix', w / 2, 452, w * 0.7);
   fitFont(ctx, l2, 700, 64, FD, w - 60); ctx.fillStyle = '#e8edf2'; ctx.fillText(l2, w / 2, 230);
   ctx.font = `600 34px ${FM}`; ctx.fillStyle = '#93a3b5'; ctx.fillText(l3, w / 2, 330);
 
@@ -608,7 +608,7 @@ function drawScreen(ctx, w, h, t, n){
   ctx.fillText(String(12400 + Math.round(Math.sin(t * 0.8 + n) * 600)).slice(0, 5), w - 72, cy);
   ctx.fillStyle = 'rgba(4,7,11,0.78)'; ctx.fillRect(0, 0, w, 84);
   ctx.textAlign = 'left'; ctx.font = `800 46px ${FD}`; ctx.fillStyle = '#e8752a'; ctx.fillText(`CABINE 0${n}`, 26, 44);
-  drawMarca(ctx, 'linha', w - 24 - 125, 44, 250);
+  drawMarca(ctx, 'mix', w - 24 - 110, 44, 220);
   const a = 0.55 + 0.45 * Math.sin(t * 3.2);
   ctx.fillStyle = 'rgba(4,7,11,0.78)'; ctx.fillRect(40, h - 220, w - 80, 120);
   ctx.strokeStyle = `rgba(232,117,42,${a})`; ctx.lineWidth = 4; ctx.strokeRect(40, h - 220, w - 80, 120);
@@ -620,7 +620,7 @@ function drawBalcao(ctx, w, h){
     cover(ctx, KV.balcao, 0, 0, w, h);
     const g2 = ctx.createLinearGradient(0, h * 0.35, 0, h); g2.addColorStop(0, 'rgba(5,8,14,0)'); g2.addColorStop(1, 'rgba(5,8,14,0.85)'); ctx.fillStyle = g2; ctx.fillRect(0, 0, w, h);
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    drawMarca(ctx, 'kv', w * 0.77, h * 0.5, w * 0.4, 3);
+    drawMarca(ctx, 'mix', w * 0.72, h * 0.46, w * 0.5, 3);
     ctx.fillStyle = '#0b2350'; ctx.fillRect(0, h * 0.8, w, h * 0.2);
     fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.085, FD, w * 0.9); ctx.fillStyle = '#e8752a'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.9);
     return;
@@ -628,17 +628,17 @@ function drawBalcao(ctx, w, h){
   const g = ctx.createLinearGradient(0, 0, 0, h);
   g.addColorStop(0, '#0b1530'); g.addColorStop(0.62, '#7e3448'); g.addColorStop(0.86, '#ef7d3a'); g.addColorStop(1, '#ffc35c');
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
-  drawMarca(ctx, 'kv', w / 2, h * 0.4, w * 0.6);
+  drawMarca(ctx, 'mix', w / 2, h * 0.4, w * 0.7);
   ctx.fillStyle = '#0b1119'; ctx.fillRect(0, h * 0.72, w, h * 0.13);
   fitFont(ctx, 'CADASTRE-SE E DECOLE', 700, h * 0.08, FD, w * 0.9); ctx.fillStyle = '#e8752a'; ctx.fillText('CADASTRE-SE E DECOLE', w / 2, h * 0.785);
 }
 
 /* ---------- artes do KV (ChatGPT) ---------- */
 const loadImg = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = src; });
-await Promise.all(['parede', 'tela', 'foto', 'balcao', 'piso'].map(async k => { KV[k] = await loadImg(`arte/${k}.jpg?v=r01`); }));
-const MARCA = await fetch('marca/acelera.json?v=r01').then(r => r.json()).catch(() => null);
-KV.lactalis = await loadImg('marca/lactalis-dpa-branco.png?v=r01');
-/* marca Esquadrão ACELERA +DPA: nome 'kv' (completa) ou 'linha' (letreiro); centro (cx, cy), largura W; borda = contorno marinho em px */
+await Promise.all(['parede', 'tela', 'foto', 'balcao', 'piso'].map(async k => { KV[k] = await loadImg(`arte/${k}.jpg?v=r02`); }));
+const MARCA = await fetch('marca/acelera.json?v=r02').then(r => r.json()).catch(() => null);
+KV.lactalis = await loadImg('marca/lactalis-dpa-branco.png?v=r02');
+/* marca: 'mix' (MIX + DPA, R02), 'kv' (Esquadrão Acelera +DPA) ou 'linha' (ACELERA +DPA); centro (cx, cy), largura W; borda = contorno marinho em px */
 function drawMarca(ctx, nome, cx, cy, W, borda = 0){
   if (!MARCA) return 0;
   const d = MARCA[nome], [x0, y0, x1, y1] = d.caixa, k = W / (x1 - x0);
@@ -683,249 +683,180 @@ aisle.rotation.x = -Math.PI / 2; aisle.position.set(0, 0.004, 3.3);
 
 const neighbors = new THREE.Group(); root.add(neighbors);
 
+/* parede do salão com a caixa do ar-condicionado ("dente") que limita o teto a 3,00 m */
+const venue = new THREE.Group(); root.add(venue);
+{
+  const vw = add(new THREE.Mesh(new THREE.BoxGeometry(14, 4.2, 0.2), std('VENUE_wall', { color: 0xd9d4cb, roughness: 0.85 })), venue, false, true);
+  vw.position.set(0, 2.1, -1.62);
+  const ac = add(new THREE.Mesh(new THREE.BoxGeometry(6.0, 1.2, 0.7), std('VENUE_soffit', { color: 0xe4e0d8, roughness: 0.8 })), venue, true, true);
+  ac.position.set(0, 3.6, -1.17);
+  const grille = add(new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.02, 0.3), M.alu), venue, false, false); grille.position.set(-1.6, 2.995, -1.0);
+  const grille2 = grille.clone(); grille2.position.x = 1.6; venue.add(grille2);
+}
+
 /* tablado + piso */
-const tablado = add(new THREE.Mesh(new THREE.BoxGeometry(4, FL, 2.5), M.graphite));
-tablado.position.set(0, FL / 2, 0);
-const floorT = canvasTex(2000, 1250, drawFloor);
-const floorMesh = add(new THREE.Mesh(new THREE.PlaneGeometry(4, 2.5), std('FLOOR_vinyl', { map: floorT.tex, roughness: 0.48, metalness: 0.02, normalMap: rep(orangePeel, 8, 5), normalScale: new THREE.Vector2(0.15, 0.15) })), root, false, true);
-floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, FL + 0.001, 0);
-const ramp = add(new THREE.Mesh(new THREE.BoxGeometry(4, 0.012, 0.16), M.alu));
-ramp.position.set(0, 0.026, FZ + 0.08); ramp.rotation.x = 0.28;
+const tablado = add(new THREE.Mesh(new THREE.BoxGeometry(4, FL, 2.9), M.graphite));
+tablado.position.set(0, FL / 2, (BZ + FZ) / 2);
+const floorT = canvasTex(2000, 1450, drawFloor);
+const floorMesh = add(new THREE.Mesh(new THREE.PlaneGeometry(4, 2.9), std('FLOOR_vinyl', { map: floorT.tex, roughness: 0.48, metalness: 0.02, normalMap: rep(orangePeel, 8, 6), normalScale: new THREE.Vector2(0.15, 0.15) })), root, false, true);
+floorMesh.rotation.x = -Math.PI / 2; floorMesh.position.set(0, FL + 0.001, (BZ + FZ) / 2);
+for (const sx of [-1, 1]) {   // rampas de alumínio nas duas laterais (entrada e saída)
+  const ramp = add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.012, 1.8), M.alu));
+  ramp.position.set(sx * (XI + 0.08), 0.026, 0.6); ramp.rotation.z = -sx * 0.28;
+}
 tag(floorMesh, 7);
 
 /* parede de fundo */
-const backT = canvasTex(2048, 1840, drawBackWall);
+const backT = canvasTex(2048, 1475, drawBackWall);
 const backMat = std('BACKLIGHT_back', { map: backT.tex, emissiveMap: backT.tex, emissive: 0xffffff, emissiveIntensity: 0.9, roughness: 0.9 });
-const backWall = add(new THREE.Mesh(new THREE.BoxGeometry(4, 3.5, 0.1), M.wallOut));
-backWall.position.set(0, 1.75, BZ - 0.05);
-const backFace = add(new THREE.Mesh(new THREE.PlaneGeometry(2 * XI, 3.45), backMat), root, false, true);
-backFace.position.set(0, FL + 3.45 / 2, BZ + 0.001);
+const backWall = add(new THREE.Mesh(new THREE.BoxGeometry(4, HMAX - 0.05, 0.1), M.wallOut));
+backWall.position.set(0, (HMAX - 0.05) / 2, BZ - 0.05);
+const backFace = add(new THREE.Mesh(new THREE.PlaneGeometry(2 * XI, 2.88), backMat), root, false, true);
+backFace.position.set(0, FL + 2.88 / 2, BZ + 0.001);
 tag(backFace, 8);
-const trimTop = add(new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.05, 0.14), M.alu)); trimTop.position.set(0, 3.5, BZ - 0.05);
+const trimTop = add(new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.05, 0.14), M.alu)); trimTop.position.set(0, HMAX - 0.025, BZ - 0.05);
 
 const sideMats = [];
 
-/* aletas */
-const finT = canvasTex(480, 960, drawFin);
-finT.tex.repeat.set(1 / CAB_D, 1 / 2.4); finT.tex.offset.set(-BZ / CAB_D, -FL / 2.4);
+/* aletas (carenagem de privacidade entre as cabines) */
+const finT = canvasTex(480, 740, drawFin);
+finT.tex.repeat.set(1 / CAB_D, 1 / FIN_H); finT.tex.offset.set(-BZ / CAB_D, -FL / FIN_H);
 const finCapMat = std('PAINT_fin', { map: finT.tex, roughness: 0.42, metalness: 0.25, normalMap: rep(orangePeel, 3, 3), normalScale: new THREE.Vector2(0.2, 0.2) });
-const finShape = new THREE.Shape();
-finShape.moveTo(BZ, FL); finShape.lineTo(BZ, FL + 2.4); finShape.lineTo(BZ + 0.38, FL + 2.4); finShape.lineTo(BZ + CAB_D, FL + 0.85); finShape.lineTo(BZ + CAB_D, FL); finShape.closePath();
-const finGeo = new THREE.ExtrudeGeometry(finShape, { depth: FIN_T, bevelEnabled: false });
-finGeo.translate(0, 0, -FIN_T / 2); finGeo.rotateY(-Math.PI / 2);
+function finGeo(z0){   // z0: recuo no fundo (as lâminas das pontas deixam a perna da tubulação passar atrás)
+  const sh = new THREE.Shape();
+  sh.moveTo(BZ + z0, FL); sh.lineTo(BZ + z0, FL + FIN_H); sh.lineTo(BZ + 0.30, FL + FIN_H); sh.lineTo(BZ + CAB_D, FL + 0.85); sh.lineTo(BZ + CAB_D, FL); sh.closePath();
+  const g = new THREE.ExtrudeGeometry(sh, { depth: FIN_T, bevelEnabled: false });
+  g.translate(0, 0, -FIN_T / 2); g.rotateY(-Math.PI / 2); return g;
+}
+const finGeoIn = finGeo(0), finGeoEdge = finGeo(0.16);
 const ledAmber = ledMat(0xffa13a, 2.4);
-FIN_X.forEach(fx => {
-  const f = add(new THREE.Mesh(finGeo, [finCapMat, M.gunmetal])); f.position.x = fx; tag(f, 1);
-  const dz = CAB_D - 0.38, dy = 0.85 - 2.4, L = Math.hypot(dz, dy);
+FIN_X.forEach((fx, i) => {
+  const edge = i === 0 || i === FIN_X.length - 1;
+  const f = add(new THREE.Mesh(edge ? finGeoEdge : finGeoIn, [finCapMat, M.gunmetal])); f.position.x = fx; tag(f, 1);
+  const dz = CAB_D - 0.30, dy = 0.85 - FIN_H, L = Math.hypot(dz, dy);
   const tubeG = new THREE.CylinderGeometry(0.009, 0.009, L, 12); tubeG.rotateX(Math.PI / 2);
   const led = add(new THREE.Mesh(tubeG, ledAmber), root, false, false);
   const n = new THREE.Vector2(-dy, dz).normalize();
-  led.position.set(fx, FL + (2.4 + 0.85) / 2 + n.x * 0.008, BZ + (0.38 + CAB_D) / 2 + n.y * 0.008);
+  led.position.set(fx, FL + (FIN_H + 0.85) / 2 + n.x * 0.008, BZ + (0.30 + CAB_D) / 2 + n.y * 0.008);
   led.rotation.x = Math.atan2(-dy, dz);
-  // spot no topo da aleta
-  const sp = add(new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.06, 0.14, 16), M.black));
-  sp.position.set(fx, FL + 2.47, BZ + 0.25); sp.rotation.x = 0.9;
 });
 
-/* totens */
+/* totens: TV 32" vertical, uma pessoa por cabine (formato de terminal) */
 const screens = [];
 function buildTotem(cx, n){
   const g = new THREE.Group(); root.add(g);
-  const bodyW = 0.80, bodyH = 2.20, bodyD = 0.30, zF = BZ + bodyD;
+  const bodyW = 0.60, bodyH = 1.63, bodyD = 0.25, zF = BZ + bodyD;
   const body = add(new THREE.Mesh(new RoundedBoxGeometry(bodyW, bodyH, bodyD, 3, 0.02), M.gunmetal), g);
   body.position.set(cx, FL + bodyH / 2, BZ + bodyD / 2);
   for (const s of [-1, 1]) {
-    const ch = add(new THREE.Mesh(new THREE.BoxGeometry(0.045, 1.24, 0.2), M.graphite), g);
-    ch.position.set(cx + s * (bodyW / 2 - 0.0225), TVY + 0.02, zF + 0.1);
+    const ch = add(new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.84, 0.16), M.graphite), g);
+    ch.position.set(cx + s * (bodyW / 2 - 0.02), TVY + 0.01, zF + 0.08);
   }
-  const hood = add(new THREE.Mesh(new THREE.BoxGeometry(bodyW, 0.035, 0.24), M.graphite), g);
-  hood.position.set(cx, TVY + 0.64, zF + 0.11); hood.rotation.x = 0.22;
-  const bez = add(new THREE.Mesh(new THREE.BoxGeometry(0.655, 1.125, 0.045), M.black), g);
-  bez.position.set(cx, TVY, zF + 0.0225);
+  const hood = add(new THREE.Mesh(new THREE.BoxGeometry(bodyW, 0.03, 0.2), M.graphite), g);
+  hood.position.set(cx, TVY + 0.425, zF + 0.09); hood.rotation.x = 0.22;
+  const bez = add(new THREE.Mesh(new THREE.BoxGeometry(0.425, 0.735, 0.04), M.black), g);
+  bez.position.set(cx, TVY, zF + 0.02);
   const T = canvasTex(576, 1024, (c, w, h) => drawScreen(c, w, h, 0, n));
   const scrMat = new THREE.MeshBasicMaterial({ map: T.tex, toneMapped: false }); scrMat.name = 'SCREEN_' + n;
-  const scr = add(new THREE.Mesh(new THREE.PlaneGeometry(0.616, 1.095), scrMat), g, false, false);
-  scr.position.set(cx, TVY, zF + 0.0462);
+  const scr = add(new THREE.Mesh(new THREE.PlaneGeometry(0.398, 0.708), scrMat), g, false, false);
+  scr.position.set(cx, TVY, zF + 0.0412);
   scr.userData.cabin = n; clickables.push(scr);
   screens.push({ T, n, mat: scrMat });
   const fr = ledMat(0xffa13a, 2.0);
-  [[0.70, 0.012, 0, 0.58], [0.70, 0.012, 0, -0.58], [0.012, 1.17, -0.345, 0], [0.012, 1.17, 0.345, 0]].forEach(([w, h, ox, oy]) => {
+  [[0.47, 0.01, 0, 0.39], [0.47, 0.01, 0, -0.39], [0.01, 0.79, -0.23, 0], [0.01, 0.79, 0.23, 0]].forEach(([w, h, ox, oy]) => {
     const b = add(new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.012), fr), g, false, false); b.position.set(cx + ox, TVY + oy, zF + 0.008);
   });
-  const con = add(new THREE.Mesh(new THREE.BoxGeometry(0.66, 0.03, 0.15), M.graphite), g);
-  con.position.set(cx, FL + 0.82, zF + 0.065); con.rotation.x = 0.35;
+  const con = add(new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.03, 0.14), M.graphite), g);
+  con.position.set(cx, FL + 0.78, zF + 0.06); con.rotation.x = 0.35;
   const kick = add(new THREE.Mesh(new THREE.BoxGeometry(bodyW, 0.08, 0.006), M.alu), g); kick.position.set(cx, FL + 0.04, zF + 0.004);
   const LT = canvasTex(512, 64, (c, w, h) => drawTotemLabel(c, w, h, n));
-  const lab = add(new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.0875), Object.assign(new THREE.MeshBasicMaterial({ map: LT.tex, toneMapped: false }), { name: 'SCREEN_label' })), g, false, false);
-  lab.position.set(cx, FL + 2.12, zF + 0.002);
+  const lab = add(new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.0625), Object.assign(new THREE.MeshBasicMaterial({ map: LT.tex, toneMapped: false }), { name: 'SCREEN_label' })), g, false, false);
+  lab.position.set(cx, FL + 0.58, zF + 0.002);
   tag(g, 2);
   return g;
 }
 CAB_X.forEach((cx, i) => buildTotem(cx, i + 1));
 
-/* painel de ranking */
-const rankT = canvasTex(1024, 512, (c, w, h) => drawRanking(c, w, h, 0));
-const rankCab = add(new THREE.Mesh(new THREE.BoxGeometry(1.98, 1.02, 0.09), M.black));
-rankCab.position.set(0, 2.95, BZ + 0.046);
-const rank = add(new THREE.Mesh(new THREE.PlaneGeometry(1.92, 0.96), Object.assign(new THREE.MeshBasicMaterial({ map: rankT.tex, toneMapped: false }), { name: 'SCREEN_rank' })), root, false, false);
-rank.position.set(0, 2.95, BZ + 0.092);
+/* ranking: TV 50" na horizontal, acima do totem central */
+const rankT = canvasTex(1024, 576, (c, w, h) => drawRanking(c, w, h, 0));
+const rankCab = add(new THREE.Mesh(new THREE.BoxGeometry(1.13, 0.66, 0.06), M.black));
+rankCab.position.set(0, RKY, BZ + 0.03);
+const rank = add(new THREE.Mesh(new THREE.PlaneGeometry(1.107, 0.623), Object.assign(new THREE.MeshBasicMaterial({ map: rankT.tex, toneMapped: false }), { name: 'SCREEN_rank' })), root, false, false);
+rank.position.set(0, RKY, BZ + 0.0605);
 tag(rankCab, 3); tag(rank, 3);
 
-/* balcão do promotor */
+/* balcão de recepção: na lateral esquerda, junto da entrada, virado para quem chega da fila */
 const balcao = new THREE.Group(); root.add(balcao);
+const BAL = { x: -1.75, z: 1.0, W: 0.9, D: 0.42, H: 1.05 };
 {
-  const cx = 1.45, cz = 1.0, W = 0.9, D = 0.42, H = 1.05;
+  const { W, D, H } = BAL;     // montado em coordenadas locais (frente em +z local) e girado para a esquerda
   const body = add(new THREE.Mesh(new RoundedBoxGeometry(W, H - 0.04, D, 3, 0.015), M.graphite), balcao);
-  body.position.set(cx, FL + (H - 0.04) / 2, cz);
+  body.position.set(0, FL + (H - 0.04) / 2, 0);
   const BT = canvasTex(640, 480, drawBalcao);
   const front = add(new THREE.Mesh(new THREE.PlaneGeometry(W - 0.08, 0.62), std('BACKLIGHT_balcao', { map: BT.tex, emissiveMap: BT.tex, emissive: 0xffffff, emissiveIntensity: 0.9, roughness: 0.25 })), balcao, false, false);
-  front.position.set(cx, FL + 0.52, cz + D / 2 + 0.002);
+  front.position.set(0, FL + 0.52, D / 2 + 0.002);
   sideMats.push(front.material);
   const stripe = add(new THREE.Mesh(new THREE.BoxGeometry(W, 0.025, 0.006), ledAmber), balcao, false, false);
-  stripe.position.set(cx, FL + H - 0.11, cz + D / 2 + 0.003);
+  stripe.position.set(0, FL + H - 0.11, D / 2 + 0.003);
   const top = add(new THREE.Mesh(new RoundedBoxGeometry(W + 0.06, 0.04, D + 0.08, 2, 0.01), M.white), balcao);
-  top.position.set(cx, FL + H - 0.02, cz);
+  top.position.set(0, FL + H - 0.02, 0);
   const tab = add(new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.012, 0.18), M.black), balcao);
-  tab.position.set(cx - 0.24, FL + H + 0.02, cz + 0.03); tab.rotation.x = 0.25;
+  tab.position.set(-0.26, FL + H + 0.02, 0.03); tab.rotation.x = 0.25;
   const tabS = add(new THREE.Mesh(new THREE.PlaneGeometry(0.24, 0.16), ledMat(0x4aa3ff, 0.9)), balcao, false, false);
-  tabS.position.set(cx - 0.24, FL + H + 0.027, cz + 0.031); tabS.rotation.x = -Math.PI / 2 + 0.25;
+  tabS.position.set(-0.26, FL + H + 0.027, 0.031); tabS.rotation.x = -Math.PI / 2 + 0.25;
   // produtos ilustrativos
   const cupBody = new THREE.CylinderGeometry(0.045, 0.037, 0.095, 24);
   const lid = new THREE.CylinderGeometry(0.047, 0.047, 0.008, 24);
   const band = new THREE.CylinderGeometry(0.0455, 0.041, 0.05, 24, 1, true);
-  const cols = [0x2f6fd0, 0xe46a9b, 0xf2c232];
+  const cols = [0x2f6fd0, 0xe46a9b];
   cols.forEach((c, i) => {
-    const x = cx + 0.08 + i * 0.1, z = cz + 0.08;
+    const x = -0.06 + i * 0.1, z = 0.1;
     const b = add(new THREE.Mesh(cupBody, M.white), balcao); b.position.set(x, FL + H + 0.048, z);
     const l = add(new THREE.Mesh(lid, new THREE.MeshStandardMaterial({ color: c, roughness: 0.3, metalness: 0.3 })), balcao); l.position.set(x, FL + H + 0.099, z);
     const bd = add(new THREE.Mesh(band, new THREE.MeshStandardMaterial({ color: c, roughness: 0.5, side: THREE.DoubleSide })), balcao); bd.position.set(x, FL + H + 0.045, z);
   });
-  const bottlePts = [[0, 0], [0.032, 0], [0.034, 0.01], [0.034, 0.12], [0.026, 0.15], [0.015, 0.165], [0.015, 0.19], [0, 0.19]].map(([a, b]) => new THREE.Vector2(a, b));
-  const bottleGeo = new THREE.LatheGeometry(bottlePts, 24);
-  cols.forEach((c, i) => {
-    const b = add(new THREE.Mesh(bottleGeo, new THREE.MeshStandardMaterial({ color: 0xf6f3ee, roughness: 0.35 })), balcao); b.position.set(cx + 0.08 + i * 0.1, FL + H, cz - 0.08);
-    const cap = add(new THREE.Mesh(new THREE.CylinderGeometry(0.017, 0.017, 0.02, 16), new THREE.MeshStandardMaterial({ color: c, roughness: 0.4 })), balcao); cap.position.set(cx + 0.08 + i * 0.1, FL + H + 0.2, cz - 0.08);
-  });
-  // nicho de brindes (fundo)
-  const shelf = add(new THREE.Mesh(new THREE.BoxGeometry(W - 0.06, 0.02, D - 0.06), M.white), balcao); shelf.position.set(cx, FL + 0.5, cz - 0.02);
-  for (let i = 0; i < 4; i++) { const bx = add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.12, 0.16), new THREE.MeshStandardMaterial({ color: i % 2 ? 0xf2a23a : 0x1d3b66, roughness: 0.6 })), balcao); bx.position.set(cx - 0.3 + i * 0.2, FL + 0.57, cz - 0.1); }
+  // nicho de brindes (lado do promotor)
+  const shelf = add(new THREE.Mesh(new THREE.BoxGeometry(W - 0.06, 0.02, D - 0.06), M.white), balcao); shelf.position.set(0, FL + 0.5, -0.02);
+  for (let i = 0; i < 4; i++) { const bx = add(new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.12, 0.16), new THREE.MeshStandardMaterial({ color: i % 2 ? 0xf2a23a : 0x1d3b66, roughness: 0.6 })), balcao); bx.position.set(-0.3 + i * 0.2, FL + 0.57, -0.1); }
+  balcao.position.set(BAL.x, 0, BAL.z); balcao.rotation.y = -Math.PI / 2;   // +z local vira -x (frente para a entrada)
   tag(balcao, 5);
 }
 
-/* instagramável: área de 2,00 × 2,50 m na lateral esquerda, fora do stand */
-const IX = -3.0;
-const fotoGroup = new THREE.Group(); root.add(fotoGroup);
-{
-  const tb = add(new THREE.Mesh(new THREE.BoxGeometry(2.0, FL, 2.5), M.graphite), fotoGroup); tb.position.set(IX, FL / 2, 0);
-  const fT = canvasTex(1000, 1250, drawInstaFloor);
-  const fl = add(new THREE.Mesh(new THREE.PlaneGeometry(2.0, 2.5), std('FLOOR_vinyl_insta', { map: fT.tex, roughness: 0.48, metalness: 0.02 })), fotoGroup, false, true);
-  fl.rotation.x = -Math.PI / 2; fl.position.set(IX, FL + 0.001, 0);
-  const rp = add(new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.012, 0.16), M.alu), fotoGroup); rp.position.set(IX, 0.026, FZ + 0.08); rp.rotation.x = 0.28;
-  const bw = add(new THREE.Mesh(new THREE.BoxGeometry(2.0, 3.0, 0.1), M.wallOut), fotoGroup); bw.position.set(IX, 1.5, BZ - 0.05);
-  const bT = canvasTex(1000, 1500, drawInstaBackdrop);
-  const bf = add(new THREE.Mesh(new THREE.PlaneGeometry(1.96, 2.95), std('BACKLIGHT_insta', { map: bT.tex, emissiveMap: bT.tex, emissive: 0xffffff, emissiveIntensity: 0.7, roughness: 0.85 })), fotoGroup, false, true);
-  bf.position.set(IX, FL + 2.95 / 2, BZ + 0.001);
-  sideMats.push(bf.material);
-  const tr = add(new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.05, 0.14), M.alu), fotoGroup); tr.position.set(IX, 3.0, BZ - 0.05);
-  tag(fotoGroup, 6);
-}
-
-/* organizadores de fila (no corredor): um para as cabines, outro para o instagramável */
+/* fila (unifila na lateral esquerda, a confirmar com a Oggi) e fechamento da frente com pedestais */
 const fila = new THREE.Group(); root.add(fila);
+const fecha = new THREE.Group(); root.add(fecha);
 const chromeQ = std('METAL_chrome', { color: 0xdfe3e6, roughness: 0.08, metalness: 1.0 });
 const beltT = canvasTex(2048, 96, drawBelt); beltT.tex.wrapS = THREE.RepeatWrapping;
 const beltMat = std('FABRIC_belt', { map: beltT.tex, roughness: 0.6, side: THREE.DoubleSide });
-function buildQueue(qx, signX, l1, l2, l3){
-  const g = new THREE.Group(); fila.add(g);
-  const posts = [[qx - 0.42, 2.95], [qx - 0.42, 2.2], [qx - 0.42, 1.45], [qx + 0.42, 2.95], [qx + 0.42, 2.2], [qx + 0.42, 1.45]];
-  posts.forEach(([x, z]) => {
-    const base = add(new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.17, 0.025, 40), M.black), g); base.position.set(x, 0.0125, z);
-    const pole = add(new THREE.Mesh(new THREE.CylinderGeometry(0.029, 0.029, 0.88, 24), chromeQ), g); pole.position.set(x, 0.465, z);
-    const head = add(new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.036, 0.11, 24), chromeQ), g); head.position.set(x, 0.93, z);
-    const cap = add(new THREE.Mesh(new THREE.SphereGeometry(0.036, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), chromeQ), g); cap.position.set(x, 0.985, z);
+function posts(g, pts, links, y0 = 0){
+  pts.forEach(([x, z]) => {
+    const base = add(new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.17, 0.025, 40), M.black), g); base.position.set(x, y0 + 0.0125, z);
+    const pole = add(new THREE.Mesh(new THREE.CylinderGeometry(0.029, 0.029, 0.88, 24), chromeQ), g); pole.position.set(x, y0 + 0.465, z);
+    const head = add(new THREE.Mesh(new THREE.CylinderGeometry(0.036, 0.036, 0.11, 24), chromeQ), g); head.position.set(x, y0 + 0.93, z);
+    const cap = add(new THREE.Mesh(new THREE.SphereGeometry(0.036, 20, 10, 0, Math.PI * 2, 0, Math.PI / 2), chromeQ), g); cap.position.set(x, y0 + 0.985, z);
   });
-  [[0, 1], [1, 2], [3, 4], [4, 5]].forEach(([i, j]) => {
-    const [x1, z1] = posts[i], [x2, z2] = posts[j], L = Math.hypot(x2 - x1, z2 - z1) - 0.07;
+  links.forEach(([i, j]) => {
+    const [x1, z1] = pts[i], [x2, z2] = pts[j], L = Math.hypot(x2 - x1, z2 - z1) - 0.07;
     const belt = add(new THREE.Mesh(new THREE.PlaneGeometry(L, 0.05), beltMat.clone()), g, true, false);
-    belt.position.set((x1 + x2) / 2, 0.93, (z1 + z2) / 2); belt.rotation.y = Math.atan2(-(z2 - z1), x2 - x1);
+    belt.position.set((x1 + x2) / 2, y0 + 0.93, (z1 + z2) / 2); belt.rotation.y = Math.atan2(-(z2 - z1), x2 - x1);
     const tx = beltT.tex.clone(); tx.needsUpdate = true; tx.repeat.set(L / 1.2, 1); belt.material.map = tx;
   });
-  const signT = canvasTex(800, 560, (c, w, h) => drawQueueSign(c, w, h, l1, l2, l3));
-  const SZ = 3.05;
-  const pole = add(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.15, 16), chromeQ), g); pole.position.set(signX, 0.575, SZ);
-  const sb = add(new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.16, 0.025, 32), M.black), g); sb.position.set(signX, 0.0125, SZ);
-  const sign = add(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.3, 0.012), M.black), g); sign.position.set(signX, 1.25, SZ); sign.rotation.x = -0.12;
-  const sf = add(new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.28), std('BACKLIGHT_sign', { map: signT.tex, emissiveMap: signT.tex, emissive: 0xffffff, emissiveIntensity: 0.5, roughness: 0.4 })), g, false, false);
-  sf.position.set(signX, 1.25, SZ + 0.007); sf.rotation.x = -0.12;
-  sideMats.push(sf.material);
-  return g;
 }
-tag(buildQueue(0, 0.78, 'FILA DE DECOLAGEM', '3 CABINES · 90 s POR MISSÃO', 'cadastre-se no balcão antes de entrar'), 10);
-tag(buildQueue(-3.0, -2.22, 'FILA DA FOTO', 'VISTA O CAPACETE E POSE', 'use a touca higiênica do case'), 12);
-
-/* réplica do caça: "Boeing F/A-18E/F Super Hornet", de andertan (Sketchfab), CC BY 4.0 */
-let jatoGLB = null;
-try { jatoGLB = (await new GLTFLoader().loadAsync('jato.glb')).scene; } catch (e) { console.warn('caça não carregou', e); }
-const jet = new THREE.Group();
-const jetFlames = [];
+const QZ = [-0.22, 0.52];   // corredor da fila: 0,74 m livre, alinhado com a entrada
+posts(fila, [[-2.18, QZ[0]], [-2.93, QZ[0]], [-3.68, QZ[0]], [-2.18, QZ[1]], [-2.93, QZ[1]], [-3.68, QZ[1]]], [[0, 1], [1, 2], [3, 4], [4, 5]]);
 {
-  if (jatoGLB) {
-    jet.add(jatoGLB);
-    for (const s of [1, -1]) {
-      const glow = new THREE.Mesh(new THREE.CircleGeometry(0.05, 24), ledMat(0xff7a2a, 3)); glow.rotation.y = -Math.PI / 2; glow.position.set(-1.182, -0.135, s * 0.069); jet.add(glow);
-      const fl = new THREE.Mesh(new THREE.ConeGeometry(0.048, 0.5, 20, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff8a3a).multiplyScalar(1.6), transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false, name: 'FLAME' }));
-      fl.rotation.z = Math.PI / 2; fl.position.set(-1.43, -0.135, s * 0.069); jet.add(fl); jetFlames.push(fl);
-    }
-  } else {
-  const paint = std('JET_paint', { color: 0x8b959e, roughness: 0.38, metalness: 0.45, normalMap: rep(orangePeel, 6, 6), normalScale: new THREE.Vector2(0.15, 0.15) });
-  const dark = std('JET_dark', { color: 0x3a4148, roughness: 0.4, metalness: 0.7 });
-  const pts = [[0, -1.3], [0.1, -1.3], [0.13, -1.22], [0.15, -1.0], [0.16, -0.6], [0.16, -0.2], [0.155, 0.2], [0.14, 0.5], [0.12, 0.75], [0.095, 0.95], [0.065, 1.1], [0.035, 1.22], [0, 1.32]].map(([r, y]) => new THREE.Vector2(r, y));
-  const fg = new THREE.LatheGeometry(pts, 36); fg.rotateZ(-Math.PI / 2);
-  const fus = new THREE.Mesh(fg, paint); fus.scale.set(1, 0.75, 1.3); jet.add(fus);
-  const nose = new THREE.Mesh(new THREE.ConeGeometry(0.035, 0.12, 20), dark); nose.rotation.z = -Math.PI / 2; nose.position.set(1.28, 0, 0); jet.add(nose);
-  const can = new THREE.Mesh(new THREE.SphereGeometry(1, 32, 16), new THREE.MeshPhysicalMaterial({ name: 'GLASS_canopy', color: 0x1b2836, roughness: 0.04, metalness: 0.6, clearcoat: 1, clearcoatRoughness: 0.02 }));
-  can.scale.set(0.34, 0.11, 0.1); can.position.set(0.62, 0.09, 0); jet.add(can);
-  const flat = (pts2, depth = 0.022) => { const s = new THREE.Shape(); s.moveTo(...pts2[0]); pts2.slice(1).forEach(p => s.lineTo(...p)); s.closePath(); const g = new THREE.ExtrudeGeometry(s, { depth, bevelEnabled: true, bevelThickness: 0.004, bevelSize: 0.004, bevelSegments: 1 }); g.translate(0, 0, -depth / 2); return g; };
-  const wingG = flat([[0.3, 0.15], [-0.55, 0.15], [-0.62, 0.98], [-0.38, 0.98]]); wingG.rotateX(Math.PI / 2);
-  const lexG = flat([[0.85, 0.08], [0.3, 0.08], [0.3, 0.2]]); lexG.rotateX(Math.PI / 2);
-  const hsG = flat([[-0.85, 0.12], [-1.22, 0.12], [-1.28, 0.5], [-1.12, 0.5]]); hsG.rotateX(Math.PI / 2);
-  for (const s of [1, -1]) {
-    const w = new THREE.Mesh(wingG, paint); w.scale.z = s; w.position.y = -0.02; jet.add(w);
-    const l = new THREE.Mesh(lexG, paint); l.scale.z = s; l.position.y = 0.0; jet.add(l);
-    const h = new THREE.Mesh(hsG, paint); h.scale.z = s; h.position.y = -0.03; jet.add(h);
-    const vt = new THREE.Mesh(flat([[-0.62, 0], [-1.12, 0], [-1.2, 0.42], [-1.0, 0.42]], 0.02), paint);
-    vt.position.set(0, 0.07, s * 0.15); vt.rotation.x = s * 0.35; jet.add(vt);
-    const st = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.05, 0.024), new THREE.MeshStandardMaterial({ color: 0xd8443a, roughness: 0.4 }));
-    st.position.set(-1.07, 0.34, 0); vt.add(st);
-    const st2 = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.02, 0.024), M.white); st2.position.set(-1.09, 0.3, 0); vt.add(st2);
-    const intake = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.15, 0.09), dark); intake.position.set(0.12, -0.05, s * 0.19); jet.add(intake);
-    const noz = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.085, 0.16, 24), dark); noz.rotation.z = Math.PI / 2; noz.position.set(-1.36, -0.01, s * 0.085); jet.add(noz);
-    const glow = new THREE.Mesh(new THREE.CircleGeometry(0.06, 24), ledMat(0xff7a2a, 3)); glow.rotation.y = -Math.PI / 2; glow.position.set(-1.441, -0.01, s * 0.085); jet.add(glow);
-    const fl = new THREE.Mesh(new THREE.ConeGeometry(0.055, 0.5, 20, 1, true), new THREE.MeshBasicMaterial({ color: new THREE.Color(0xff8a3a).multiplyScalar(1.6), transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false, name: 'FLAME' }));
-    fl.rotation.z = Math.PI / 2; fl.position.set(-1.69, -0.01, s * 0.085); jet.add(fl); jetFlames.push(fl);
-    const mis = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.5, 12), M.white); mis.rotation.z = Math.PI / 2; mis.position.set(-0.25, -0.07, s * 0.72); jet.add(mis);
-    const misN = new THREE.Mesh(new THREE.ConeGeometry(0.018, 0.06, 12), M.white); misN.rotation.z = -Math.PI / 2; misN.position.set(0.03, -0.07, s * 0.72); jet.add(misN);
-  }
-  }
-  jet.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
-  jet.scale.setScalar(jatoGLB ? 1 : 0.85);
-  jet.rotation.order = 'YZX';
-  jet.rotation.set(-0.28, -1.2, 0.2);
-  jet.position.set(IX + 0.1, 3.2, 0.05);
-  root.add(jet);
-  jet.updateMatrixWorld(true);
-  const bb = new THREE.Box3().setFromObject(jet);
-  jet.position.y += 3.95 - bb.max.y;
-  jet.updateMatrixWorld(true);
-  // cabos de aço até a estrutura do pavilhão
-  [[0.55, 0.12, 0], [-0.7, 0.12, 0]].forEach(p => {
-    const a = new THREE.Vector3(...p).applyMatrix4(jet.matrixWorld), b = new THREE.Vector3(a.x, 10.2, a.z);
-    const c = add(new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.003, b.y - a.y, 6), M.black), root, false, false);
-    c.position.copy(a).lerp(b, 0.5);
-  });
-  tag(jet, 4);
+  const signT = canvasTex(800, 560, (c, w, h) => drawQueueSign(c, w, h, 'FILA DE DECOLAGEM', '5 CABINES · 90 s POR MISSÃO', 'cadastro no balcão, na entrada'));
+  const SX = -3.95, SZ = 0.95;
+  const pole = add(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.15, 16), chromeQ), fila); pole.position.set(SX, 0.575, SZ);
+  const sb = add(new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.16, 0.025, 32), M.black), fila); sb.position.set(SX, 0.0125, SZ);
+  const sign = add(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.3, 0.012), M.black), fila); sign.position.set(SX, 1.25, SZ); sign.rotation.x = -0.12;
+  const sf = add(new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.28), std('BACKLIGHT_sign', { map: signT.tex, emissiveMap: signT.tex, emissive: 0xffffff, emissiveIntensity: 0.5, roughness: 0.4 })), fila, false, false);
+  sf.position.set(SX, 1.25, SZ + 0.007); sf.rotation.x = -0.12;
+  sideMats.push(sf.material);
 }
-
+tag(fila, 6);
+posts(fecha, [[-1.45, 1.40], [-0.30, 1.40], [0.85, 1.40], [1.95, 1.40]], [[0, 1], [1, 2], [2, 3]], FL);
+tag(fecha, 10);
 
 /* ---------- detalhes cenográficos: tubulação, cabos, caixas e props de convés ---------- */
 const detail = new THREE.Group(); root.add(detail);
@@ -1012,24 +943,15 @@ function hose(pts, r = 0.022){
   [0, 1].forEach(t => { const c = add(new THREE.Mesh(new THREE.CylinderGeometry(r * 1.5, r * 1.5, 0.06, 16), D.steel), detail); c.position.copy(curve.getPointAt(t)); orient(c, curve.getTangentAt(t)); });
 }
 
-const PZ = BZ + 0.075;
-/* mangueiras "umbilicais" do fundo até o lado de cada totem */
-CAB_X.forEach(cx => [-1, 1].forEach(sx => hose([[cx + sx * 0.52, 2.29, BZ + 0.08], [cx + sx * 0.57, 1.95, BZ + 0.13], [cx + sx * 0.5, 1.45, BZ + 0.2], [cx + sx * 0.43, 1.3, BZ + 0.2]])));
-
-/* instagramável: cabos pendurados na tubulação */
-cable([-3.6, 2.74, BZ + 0.09], [-2.45, 2.74, BZ + 0.09], 0.3, 0.016);
-cable([-3.45, 2.74, BZ + 0.11], [-2.7, 2.74, BZ + 0.11], 0.2, 0.012);
-// calços de roda amarelos com corda
-for (const dx of [0, 0.32]) { const ch = new THREE.Shape(); ch.moveTo(-0.12, 0); ch.lineTo(0.12, 0); ch.lineTo(0.04, 0.11); ch.lineTo(-0.04, 0.11); ch.closePath(); const cg = new THREE.ExtrudeGeometry(ch, { depth: 0.22, bevelEnabled: true, bevelSize: 0.008, bevelThickness: 0.008, bevelSegments: 2 }); cg.translate(0, 0, -0.11); const c = add(new THREE.Mesh(cg, D.yellow), detail); c.position.set(-3.45 + dx, FL, 1.0); c.rotation.y = 0.2; }
-cable([-3.45, FL + 0.06, 1.0], [-3.13, FL + 0.06, 1.06], -0.0, 0.008);
-// luzes de borda de convés (frente do stand e do instagramável)
+// luzes de borda de convés (frente e laterais do tablado)
 const edgeLed = ledMat(0xffb24a, 2.6);
-for (let x = -3.8; x <= 1.85; x += 0.475) {
-  const h = add(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.04, 0.03, 16), D.steel), detail); h.position.set(x, FL + 0.015, FZ - 0.05);
-  const l = add(new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.024, 0.012, 16), edgeLed), detail, false, false); l.position.set(x, FL + 0.034, FZ - 0.05);
-}
+const edgeAt = (x, z) => {
+  const h = add(new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.04, 0.03, 16), D.steel), detail); h.position.set(x, FL + 0.015, z);
+  const l = add(new THREE.Mesh(new THREE.CylinderGeometry(0.024, 0.024, 0.012, 16), edgeLed), detail, false, false); l.position.set(x, FL + 0.034, z);
+};
+for (let x = -1.3; x <= 1.85; x += 0.45) edgeAt(x, FZ - 0.05);
 
-/* props escaneados: tubulação modular, quadro de força, eletrodutos, escada, extintores, caixote e galão (Poly Haven, CC0) */
+/* props escaneados: tubulação modular em U invertido e extintor (Poly Haven, CC0) */
 try {
   const g = await new GLTFLoader().loadAsync('props.glb');
   g.scene.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
@@ -1075,31 +997,36 @@ function peelsHelmet(){
 let peelsGLB = null;
 try { peelsGLB = (await new GLTFLoader().loadAsync('capacete_piloto.glb')).scene; peelsGLB.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); } catch (e) { console.warn('capacete não carregou', e); }
 const makeHelmet = () => peelsGLB ? peelsGLB.clone(true) : peelsHelmet();
-/* estação de capacetes: case de voo como mesa + 2 capacetes + dispenser de touca */
-const helmetStation = new THREE.Group(); root.add(helmetStation);
+/* troféu: capacete do campeão, autografado, em case de acrílico sobre o balcão */
+const trofeu = new THREE.Group(); balcao.add(trofeu);
 {
-  const cx = -2.42, cz = 0.85;
-  const caseM = std('PLASTIC_case', { color: 0x15171a, roughness: 0.6 });
-  const body = add(new THREE.Mesh(new RoundedBoxGeometry(0.7, 0.78, 0.46, 3, 0.015), caseM), helmetStation); body.position.set(cx, FL + 0.39, cz);
-  [[1, 1], [1, -1], [-1, 1], [-1, -1]].forEach(([sx, sz]) => [0.02, 0.76].forEach(y => { const c = add(new THREE.Mesh(new RoundedBoxGeometry(0.07, 0.07, 0.07, 2, 0.01), D.steel), helmetStation); c.position.set(cx + sx * 0.33, FL + y, cz + sz * 0.21); }));
-  for (const y of [0.04, 0.39, 0.74]) { const e = add(new THREE.Mesh(new THREE.BoxGeometry(0.72, 0.022, 0.48), D.steel), helmetStation); e.position.set(cx, FL + y, cz); }
-  for (const sx of [-1, 1]) { const lt = add(new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.03, 0.01), D.steel), helmetStation); lt.position.set(cx + sx * 0.2, FL + 0.7, cz + 0.235); }
-  const stT = canvasTex(512, 128, (c, w, h) => { c.fillStyle = 'rgba(0,0,0,0)'; c.clearRect(0, 0, w, h); c.font = `800 74px ${FD}`; c.fillStyle = '#e8edf2'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('FLIGHT DECK · 07', w / 2, h / 2); });
-  const st = add(new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.125), std('PAINT_stencil', { map: stT.tex, transparent: true, roughness: 0.6 })), helmetStation, false, false); st.position.set(cx, FL + 0.56, cz + 0.232);
-  [-0.19, 0.19].forEach((dx, i) => {
-    const post = add(new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.05, 0.2, 20), D.steel), helmetStation); post.position.set(cx + dx, FL + 0.79 + 0.1, cz - 0.02);
-    const hlm = makeHelmet(); hlm.position.set(cx + dx, FL + 0.79 + 0.2 + 0.07, cz - 0.02); hlm.rotation.y = i ? -0.75 : 0.6; helmetStation.add(hlm);
-  });
-  const disp = add(new THREE.Mesh(new RoundedBoxGeometry(0.16, 0.22, 0.1, 2, 0.01), M.white), helmetStation); disp.position.set(cx + 0.3, FL + 0.9, cz - 0.15);
-  const dT = canvasTex(256, 320, (c, w, h) => { c.fillStyle = '#f4f4f2'; c.fillRect(0, 0, w, h); c.fillStyle = '#0b1119'; c.font = `800 46px ${FD}`; c.textAlign = 'center'; c.fillText('TOUCA', w / 2, 120); c.fillText('HIGIÊNICA', w / 2, 175); c.font = `600 24px ${FM}`; c.fillStyle = '#f2a23a'; c.fillText('use antes do capacete', w / 2, 240); });
-  const dl = add(new THREE.Mesh(new THREE.PlaneGeometry(0.14, 0.175), std('PAINT_label_touca', { map: dT.tex, roughness: 0.5 })), helmetStation, false, false); dl.position.set(cx + 0.3, FL + 0.9, cz - 0.099);
-  tag(helmetStation, 6);
+  const tx = 0.22, ty = FL + BAL.H, tz = 0.0;     // coordenadas locais do balcão (lado da frente do espaço)
+  const base = add(new THREE.Mesh(new RoundedBoxGeometry(0.36, 0.06, 0.34, 2, 0.008), M.black), trofeu); base.position.set(tx, ty + 0.03, tz);
+  const plT = canvasTex(512, 96, (c, w, h) => { c.fillStyle = '#0b2350'; c.fillRect(0, 0, w, h); c.fillStyle = '#e8752a'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `800 52px ${FD}`; c.fillText('TROFÉU DO CAMPEÃO', w / 2, h / 2 + 2); });
+  const pl = add(new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.05), std('PAINT_plate', { map: plT.tex, roughness: 0.4 })), trofeu, false, false); pl.position.set(tx, ty + 0.03, tz + 0.171);
+  const post = add(new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.045, 0.07, 20), D.steel), trofeu); post.position.set(tx, ty + 0.095, tz);
+  const hlm = makeHelmet(); trofeu.add(hlm);
+  const bb = new THREE.Box3().setFromObject(hlm), sz = bb.getSize(new THREE.Vector3()), k = 0.27 / Math.max(sz.x, sz.y, sz.z);
+  hlm.scale.multiplyScalar(k); hlm.rotation.y = 0.5; hlm.updateMatrixWorld(true);
+  const bb2 = new THREE.Box3().setFromObject(hlm), c2 = bb2.getCenter(new THREE.Vector3());
+  hlm.position.set(tx - c2.x, ty + 0.13 - bb2.min.y, tz - c2.z);
+  const caseM = new THREE.MeshPhysicalMaterial({ name: 'ACRYLIC_clear', color: 0xffffff, roughness: 0.04, transmission: 1, transparent: true, opacity: 0.22 });
+  const box = add(new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.36, 0.32), caseM), trofeu, false, false); box.position.set(tx, ty + 0.06 + 0.18, tz);
+  // quinas polidas do acrílico (brilham na luz)
+  const edgeM = std('ACRYLIC_edge', { color: 0xe8f4ff, emissive: 0x9fc8ff, emissiveIntensity: 0.35, roughness: 0.1, transparent: true, opacity: 0.85 });
+  const [cw, chh, cd] = [0.34, 0.36, 0.32], cy = ty + 0.06 + chh / 2;
+  for (const a of [-1, 1]) for (const b of [-1, 1]) {
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.005, chh, 0.005), edgeM), trofeu, false, false).position.set(tx + a * cw / 2, cy, tz + b * cd / 2);
+    add(new THREE.Mesh(new THREE.BoxGeometry(cw, 0.005, 0.005), edgeM), trofeu, false, false).position.set(tx, cy + a * chh / 2, tz + b * cd / 2);
+    add(new THREE.Mesh(new THREE.BoxGeometry(0.005, 0.005, cd), edgeM), trofeu, false, false).position.set(tx + a * cw / 2, cy + b * chh / 2, tz);
+  }
+  tag(trofeu, 4);
 }
 
 /* letreiro letra-caixa + neon flex (modelado no Blender) */
 const letreiro = new THREE.Group(); root.add(letreiro);
 try {
-  const g = await new GLTFLoader().loadAsync('letreiro.glb?v=r01');
+  const g = await new GLTFLoader().loadAsync('letreiro.glb?v=r02');
   g.scene.traverse(o => {
     if (!o.isMesh) return;
     const n = (o.material.name || '').split('.')[0];
@@ -1152,28 +1079,25 @@ sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02;
 scene.add(sun);
 const spots = [];
 CAB_X.forEach(cx => {
-  const s = new THREE.SpotLight(0xffe0b8, 7, 5, 0.55, 0.6, 1.6);
-  s.position.set(cx, 2.65, -0.25); s.target.position.set(cx, 0.6, -0.75);
+  const s = new THREE.SpotLight(0xffe0b8, 5, 4.5, 0.5, 0.6, 1.6);
+  s.position.set(cx, 2.9, 0.1); s.target.position.set(cx, 0.8, -0.85);
   s.castShadow = true; s.shadow.mapSize.set(1024, 1024); s.shadow.bias = -0.0006; s.shadow.camera.near = 0.2; s.shadow.camera.far = 5;
   scene.add(s); scene.add(s.target); spots.push(s);
 });
 {
   const s = new THREE.SpotLight(0xffe0b8, 5, 5, 0.6, 0.6, 1.6);
-  s.position.set(0.2, 2.9, 1.9); s.target.position.set(1.4, 0.8, 1.0); scene.add(s); scene.add(s.target); spots.push(s);
-  const s2 = new THREE.SpotLight(0xffe0b8, 5, 5, 0.6, 0.6, 1.6);
-  s2.position.set(0.0, 2.9, 1.6); s2.target.position.set(-1.6, 1.1, 0.8); scene.add(s2); scene.add(s2.target); spots.push(s2);
+  s.position.set(-0.6, 2.95, 1.4); s.target.position.set(-1.75, 0.9, 1.0); scene.add(s); scene.add(s.target); spots.push(s);
+  const s2 = new THREE.SpotLight(0xffe0b8, 4, 5, 0.7, 0.6, 1.6);
+  s2.position.set(0.6, 2.95, 1.6); s2.target.position.set(0.6, 0.0, 0.3); scene.add(s2); scene.add(s2.target); spots.push(s2);
 }
 const screenGlows = [];
-const jetLight = new THREE.PointLight(0xffa050, 1.2, 2.5, 2); scene.add(jetLight);
-jetLight.position.copy(new THREE.Vector3(-1.6, 0, 0).applyMatrix4(jet.matrixWorld));
 const areaLights = [];
 function area(color, inten, w, h, pos, look){ const l = new THREE.RectAreaLight(color, inten, w, h); l.position.set(...pos); l.lookAt(...look); l.userData.base = inten; scene.add(l); areaLights.push(l); return l; }
-area(0xcfe2ff, 2.2, 3.6, 1.4, [0, 2.2, BZ + 0.02], [0, 2.2, 5]);        // céu do fundo (KV de dia)
-area(0x6d7fd6, 1.0, 3.6, 1.0, [0, 3.05, BZ + 0.02], [0, 3.05, 5]);      // topo azul
-area(0xb7c4ff, 2.4, 1.92, 0.96, [0, 2.95, BZ + 0.1], [0, 2.4, 5]);      // painel de ranking
-area(0xff9e6a, 1.2, 1.9, 2.8, [IX, 1.55, BZ + 0.02], [IX, 1.4, 5]); // backdrop do instagramável
-area(0xffb070, 1.6, 0.82, 0.62, [1.45, FL + 0.52, 1.23], [1.45, 0.4, 5]); // frente do balcão
-CAB_X.forEach(cx => area(0xa9d4ff, 3.0, 0.62, 1.1, [cx, TVY, BZ + 0.36], [cx, TVY - 0.2, 3])); // telas
+area(0xcfe2ff, 2.2, 3.8, 1.1, [0, 1.25, BZ + 0.02], [0, 1.25, 5]);        // céu do fundo (KV)
+area(0x6d7fd6, 1.0, 3.8, 0.7, [0, 2.55, BZ + 0.02], [0, 2.55, 5]);      // topo azul
+area(0xb7c4ff, 1.6, 1.1, 0.62, [0, RKY, BZ + 0.07], [0, RKY - 0.4, 5]);  // TV do ranking
+area(0xffb070, 1.6, 0.82, 0.62, [BAL.x - 0.23, FL + 0.52, BAL.z], [-6, 0.4, BAL.z]); // frente do balcão
+CAB_X.forEach(cx => area(0xa9d4ff, 2.4, 0.4, 0.72, [cx, TVY, BZ + 0.31], [cx, TVY - 0.2, 3])); // telas
 
 
 /* cotas */
@@ -1187,98 +1111,86 @@ function dim(a, b, text, tick){
   const el = document.createElement('div'); el.className = 'dim'; el.textContent = text;
   const o = new CSS2DObject(el); o.position.copy(A).lerp(B, 0.5); dims.add(o);
 }
-dim([-2, 0.02, 1.32], [2, 0.02, 1.32], '4,00 m', [0, 0, 1]);
-dim([-4, 0.02, 1.32], [-2, 0.02, 1.32], '2,00 m', [0, 0, 1]);
-dim([2.35, 0.02, -1.25], [2.35, 0.02, 1.25], '2,50 m', [1, 0, 0]);
-dim([-4.3, 0, -1.2], [-4.3, 3.0, -1.2], '3,00 m', [1, 0, 0]);
-dim([2.6, 0, -1.2], [2.6, 3.5, -1.2], '3,50 m', [1, 0, 0]);
-dim([2.3, 0, -0.6], [2.3, 4.0, -0.6], '4,00 m máx.', [1, 0, 0]);
-dim([1.2, 4.0, -0.6], [2.3, 4.0, -0.6], '', [0, 1, 0]);
-dim([-CAB_W / 2, FL + 0.03, 0.12], [CAB_W / 2, FL + 0.03, 0.12], '1,28 m', [0, 0, 1]);
-dim([FIN_X[1] - 0.08, FL + 0.03, BZ], [FIN_X[1] - 0.08, FL + 0.03, BZ + CAB_D], '1,20 m', [1, 0, 0]);
-dim([-0.45, FL, -0.8], [-0.45, TVY, -0.8], 'centro da tela 1,42 m', [1, 0, 0]);
-dim([0.95, 0, 1.32], [0.95, FL + 1.05, 1.32], '1,05 m', [1, 0, 0]);
-dim([-0.6, FL + 2.47, -1.0], [0.6, FL + 2.47, -1.0], '', [0, 1, 0]);
-{
-  const el = document.createElement('div'); el.className = 'dim'; el.textContent = 'LED 1,92 × 0,96 m';
-  const o = new CSS2DObject(el); o.position.set(0, 2.38, -1.0); dims.children.pop(); dims.add(o);
-}
+dim([-2, 0.02, 1.62], [2, 0.02, 1.62], '4,00 m', [0, 0, 1]);
+dim([-4.0, 0.02, 1.62], [-2, 0.02, 1.62], '+2,00 m fila (a confirmar)', [0, 0, 1]);
+dim([2.35, 0.02, -1.5], [2.35, 0.02, 1.5], '3,00 m', [1, 0, 0]);
+dim([2.55, 0, -1.45], [2.55, HMAX, -1.45], '2,98 m', [1, 0, 0]);
+dim([-3.1, 0, -1.45], [-3.1, 3.0, -1.45], 'teto 3,00 m (caixa do ar)', [1, 0, 0]);
+dim([CAB_X[2] - CAB_W / 2, FL + 0.03, -0.12], [CAB_X[2] + CAB_W / 2, FL + 0.03, -0.12], '0,75 m', [0, 0, 1]);
+dim([FIN_X[4] - 0.06, FL + 0.03, BZ], [FIN_X[4] - 0.06, FL + 0.03, BZ + CAB_D], '1,10 m', [1, 0, 0]);
+dim([CAB_X[3], FL, -0.9], [CAB_X[3], TVY, -0.9], 'centro da tela 1,25 m', [1, 0, 0]);
+dim([-2.25, 0, 0.55], [-2.25, FL + 1.05, 0.55], '1,05 m', [0, 0, 1]);
 
-/* fluxo do visitante */
+/* fluxo do visitante: fila na lateral esquerda, cadastro no balcão, cabine, saída pela direita */
 const flow = new THREE.Group(); root.add(flow);
 const flowCurve = new THREE.CatmullRomCurve3([
-  [2.6, 3.6], [1.45, 1.75], [0.6, 3.3], [0.0, 3.1], [0.0, 1.4], [0.0, -0.3], [-0.6, 0.6], [-1.6, 1.5], [-3.0, 0.5], [-2.4, 2.4], [0.0, 4.0], [1.45, 1.8]
+  [-4.6, 2.4], [-4.1, 0.15], [-3.0, 0.15], [-2.2, 0.15], [-1.6, 0.05], [-1.0, -0.15], [-0.4, -0.55], [0.0, -0.75], [0.4, -0.55], [1.0, -0.1], [1.6, 0.35], [2.3, 0.45], [3.0, 1.2], [3.2, 2.6]
 ].map(([x, z]) => new THREE.Vector3(x, FL + 0.012, z)), false, 'catmullrom', 0.4);
 const arrowGeo = (() => { const s = new THREE.Shape(); s.moveTo(0, 0.07); s.lineTo(0.06, -0.04); s.lineTo(0, -0.01); s.lineTo(-0.06, -0.04); s.closePath(); const g = new THREE.ShapeGeometry(s); g.rotateX(-Math.PI / 2); return g; })();
 const arrowMat = ledMat(0xffb24a, 1.8);
-const arrows = Array.from({ length: 38 }, () => { const m = new THREE.Mesh(arrowGeo, arrowMat); flow.add(m); return m; });
-[['1 Cadastro', [1.45, 1.4, 1.7]], ['2 Fila', [0.0, 1.3, 2.2]], ['3 Cabine', [0, 2.15, -0.2]], ['4 Ranking', [0, 2.3, -0.95]], ['5 Foto', [-3.0, 1.9, 0.6]], ['6 Brinde', [1.6, 1.3, 2.1]]].forEach(([t, p]) => {
+const arrows = Array.from({ length: 34 }, () => { const m = new THREE.Mesh(arrowGeo, arrowMat); flow.add(m); return m; });
+[['1 Fila', [-3.3, 1.35, 0.15]], ['2 Balcão', [-2.2, 1.45, 1.0]], ['3 Cabine', [0, 1.9, -0.55]], ['4 Ranking', [0, 2.5, -1.25]], ['5 Saída', [2.5, 1.3, 0.5]]].forEach(([t, p]) => {
   const el = document.createElement('div'); el.className = 'flowlb'; el.textContent = t;
   const o = new CSS2DObject(el); o.position.set(...p); flow.add(o);
 });
 
 /* ---------- itens e marcadores ---------- */
 const ITEMS = [
-  { id: 1, name: 'Cabines de jogo', tag: '3 cabines semiabertas', anchor: [-0.66, 2.62, -0.95],
-    desc: 'Três cabines lado a lado, marcadas por quatro lâminas no formato do estabilizador vertical de um caça. Sem paredes laterais: o stand fica aberto para o corredor nos três lados e o jogo é visto de longe.',
-    specs: [['Vão livre por cabine', '1,28 m × 1,20 m'], ['Lâminas', '4 unidades, 2,40 m no fundo descendo a 0,85 m na frente'], ['Iluminação', 'Fita LED âmbar no bordo de ataque + spot no topo de cada lâmina'], ['Piso da cabine', 'Número 01/02/03 e zebrado na entrada']],
+  { id: 1, name: 'Cabines de jogo', tag: '5 cabines com carenagem', anchor: [CAB_X[0], 1.95, -0.9],
+    desc: 'Cinco cabines lado a lado, uma pessoa por vez, separadas por seis lâminas no formato do estabilizador vertical de um caça. As lâminas fazem a carenagem de privacidade: o jogador fica concentrado e quem está fora ainda vê o jogo.',
+    specs: [['Vão livre por cabine', '0,75 m × 1,10 m'], ['Lâminas', '6 unidades, 1,70 m no fundo descendo a 0,85 m na frente'], ['Iluminação', 'Fita LED âmbar no bordo de ataque + spot por cabine'], ['Numeração', '01 a 05 no piso e no totem']],
     mat: 'Lâminas em MDF 18 mm recortadas em CNC, laca PU grafite e adesivo de faixas. Fita LED 24 V em perfil de alumínio com difusor leitoso.',
-    view: { pos: [-1.6, 1.9, 2.4], tgt: [-0.3, 1.3, -0.6], fov: 48 } },
-  { id: 2, name: 'Totem TV 50" touch', tag: 'tela vertical com capuz de cockpit', anchor: [0.45, 2.2, -0.75],
-    desc: 'TV 50" na vertical com moldura touch, emoldurada como painel de cockpit: capuz superior que corta o reflexo dos spots, laterais em "entrada de ar" e LED âmbar contornando a tela.',
-    specs: [['Centro da tela', '1,42 m do piso'], ['Borda inferior / superior', '0,87 m / 1,97 m'], ['Corpo do totem', '0,80 × 0,30 × 2,20 m'], ['Eletrônica', 'Mini PC + nobreak dentro do corpo, porta de serviço lateral']],
-    mat: 'Estrutura em metalon 30×30 com fechamento em MDF 18 mm, pintura grafite metálico. Suporte VESA 400×400, moldura touch IR 50" (ou TV touch nativa). Grelhas de ventilação nas laterais.',
-    view: { pos: [0.35, 1.7, 0.75], tgt: [0, 1.3, -0.9], fov: 50 } },
-  { id: 3, name: 'Painel de ranking', tag: 'placar ao vivo acima das cabines', anchor: [1.05, 3.4, -1.0],
-    desc: 'Painel de LED acima das cabines, visível do corredor por cima de quem está jogando. Mostra o top do dia em tempo real e chama a próxima cabine livre.',
-    specs: [['Tamanho', '1,92 × 0,96 m (2 gabinetes de 0,96 m)'], ['Altura', 'De 2,47 m a 3,43 m do piso'], ['Pixel', 'P2.5 indoor'], ['Alternativa econômica', 'TV 75" na horizontal no mesmo vão']],
-    mat: 'Gabinetes de LED fixados em estrutura de metalon embutida na parede de fundo, com processadora e PC de controle no totem central.',
-    view: { pos: [0.6, 2.2, 2.6], tgt: [0, 2.9, -1.0], fov: 45 } },
-  { id: 4, name: 'Réplica do caça', tag: 'F/A-18F voando sobre o instagramável', anchor: null,
-    desc: 'Réplica de um F/A-18F Super Hornet com pintura de esquadrão, 2,6 m de comprimento, suspensa por cabos de aço por cima do instagramável e inclinada como se decolasse em direção ao corredor. Entra em todas as fotos e chama atenção de longe no pavilhão.',
-    specs: [['Comprimento / envergadura', '2,60 m / 1,96 m (escala ~1:7)'], ['Ponto mais alto', '3,95 m'], ['Peso estimado', '25 a 35 kg'], ['Fixação', '2 cabos de aço na estrutura do pavilhão (rigging)']],
-    mat: 'EPS esculpido em CNC, revestido de resina com fibra e pintura automotiva cinza naval com adesivos de marcação; LED laranja nos bocais. Elemento aéreo pede projeto de carga e ART, e aprovação da montadora oficial.',
-    view: { pos: [-0.6, 1.7, 4.0], tgt: [-3.0, 3.1, -0.2], fov: 48 } },
-  { id: 5, name: 'Balcão do promotor', tag: 'cadastro, produtos e brindes', anchor: [1.45, 1.38, 1.0],
-    desc: 'Balcão na esquina da frente, virado para o corredor. O promotor cadastra no tablet, expõe os produtos em cima e guarda os brindes no nicho de trás.',
-    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado'], ['Tampo', 'Branco, com tablet e produtos'], ['Nicho interno', 'Prateleira para brindes']],
+    view: { pos: [-1.6, 1.8, 2.6], tgt: [-0.4, 1.1, -0.8], fov: 48 } },
+  { id: 2, name: 'Totem TV 32" touch', tag: 'terminal de jogo, uma pessoa', anchor: [CAB_X[3], 1.85, -1.0],
+    desc: 'TV 32" na vertical com moldura touch, no formato de um terminal de autoatendimento: capuz superior contra o reflexo dos spots, laterais em "entrada de ar" e LED âmbar contornando a tela.',
+    specs: [['Centro da tela', '1,25 m do piso'], ['Borda inferior / superior', '0,89 m / 1,62 m'], ['Corpo do totem', '0,60 × 0,25 × 1,63 m'], ['Eletrônica', 'Mini PC + nobreak dentro do corpo, porta de serviço lateral']],
+    mat: 'Estrutura em metalon 30×30 com fechamento em MDF 18 mm, pintura grafite metálico. Suporte VESA 200×200, moldura touch IR 32" (ou TV touch nativa). Grelhas de ventilação nas laterais.',
+    view: { pos: [CAB_X[3] + 0.2, 1.5, 0.5], tgt: [CAB_X[3], 1.15, -1.1], fov: 50 } },
+  { id: 3, name: 'Ranking ao vivo', tag: 'TV 50" acima das cabines', anchor: [0.7, 2.3, -1.3],
+    desc: 'TV 50" na horizontal acima do totem central, com moldura de neon verde. Mostra o top do dia em tempo real e chama a próxima cabine livre. Fica visível do corredor por cima de quem está jogando.',
+    specs: [['Tela', '50" (1,11 × 0,62 m)'], ['Altura', 'De 1,74 m a 2,38 m do piso'], ['Moldura', 'Neon flex verde 12 V'], ['Controle', 'PC do totem central']],
+    mat: 'TV fixada em suporte VESA embutido na estrutura da parede de fundo; neon flex em perfil de acrílico.',
+    view: { pos: [0.5, 1.8, 2.2], tgt: [0, 2.1, -1.3], fov: 45 } },
+  { id: 4, name: 'Troféu do campeão', tag: 'capacete em case de acrílico', anchor: [BAL.x, 1.55, BAL.z + 0.22],
+    desc: 'O capacete de piloto vira troféu: fica exposto em um case de acrílico sobre o balcão durante a ativação e, no fim, vai para o vencedor, autografado, como lembrança da DPA.',
+    specs: [['Case', 'Acrílico cristal 4 mm, 0,34 × 0,36 × 0,32 m'], ['Base', 'MDF laqueado preto com plaqueta "Troféu do campeão"'], ['Capacete', 'Réplica de piloto de caça com viseira e máscara']],
+    mat: 'Case em acrílico cristal colado com quinas polidas, base em MDF laca preta, plaqueta impressa UV.',
+    view: { pos: [-2.9, 1.5, 1.9], tgt: [BAL.x, 1.2, BAL.z + 0.2], fov: 40 } },
+  { id: 5, name: 'Balcão de recepção', tag: 'na lateral, junto da entrada', anchor: [BAL.x - 0.1, 1.3, BAL.z - 0.35],
+    desc: 'Balcão saiu da frente e foi para a lateral esquerda, ao lado da entrada. O promotor recebe quem chega da fila, cadastra no tablet, orienta e indica a cabine livre. Os brindes ficam no nicho interno.',
+    specs: [['Medidas', '0,90 × 0,42 × 1,05 m'], ['Frente', 'Acrílico leitoso retroiluminado com a marca MIX + DPA'], ['Tampo', 'Branco, com tablet, produtos e o troféu'], ['Nicho interno', 'Prateleira para brindes']],
     mat: 'MDF 18 mm com laca grafite, frente em acrílico leitoso 3 mm com adesivo e LED interno, tampo em MDF laqueado branco. Produtos no modelo são ilustrativos.',
-    view: { pos: [0.4, 1.5, 3.0], tgt: [1.4, 0.9, 1.0], fov: 45 } },
-  { id: 6, name: 'Instagramável', tag: 'área de foto fora do stand, na lateral', anchor: [-3.0, 2.9, -0.95],
-    desc: 'Área de 2,00 × 2,50 m encostada na lateral esquerda, fora dos 10 m² do stand. Backdrop com o céu do KV e neon flex "Eu sou do Esquadrão · Acelera +DPA", o caça voando por cima e dois capacetes de piloto de caça, com máscara de oxigênio, para o visitante vestir na foto.',
-    specs: [['Área', '2,00 × 2,50 m (5 m² adicionais)'], ['Capacetes', '2 capacetes de piloto com viseira e máscara, sobre case de voo'], ['Higiene', 'Dispenser de touca descartável ao lado'], ['Backdrop', '2,00 × 3,00 m, tecido backlight com o céu do KV'], ['Neon flex', 'Cursivo branco e verde, sobre acrílico'], ['Fotógrafo', 'No corredor, de frente para o backdrop']],
-    mat: 'Tablado e piso adesivado iguais aos do stand. Backdrop em tecido tensionado sobre quadro de alumínio. Neon flex de silicone 12 V fixado em chapa de acrílico cristal 6 mm.',
-    view: { pos: [-1.4, 1.5, 3.9], tgt: [-3.0, 2.0, -0.6], fov: 50 } },
-  { id: 7, name: 'Piso porta-aviões', tag: 'tablado com marcação de convoo', anchor: [0.38, 0.25, 0.78],
-    desc: 'O piso vira o convés de um porta-aviões: faixas de convoo, setas de fila, números das cabines e zebrado de segurança na entrada de cada cabine e na borda do stand.',
-    specs: [['Tablado', '5 cm de altura'], ['Acesso', 'Rampa de alumínio em toda a frente'], ['Acabamento', 'Adesivo vinílico de piso antiderrapante']],
-    mat: 'Tablado em MDF 25 mm com sarrafo, revestido de carpete grafite e adesivo de piso laminado fosco antiderrapante. Rampa em chapa de alumínio xadrez.',
-    view: { pos: [0.01, 7.2, 1.2], tgt: [0, 0, 0.1], fov: 42 } },
-  { id: 8, name: 'Parede backlight', tag: 'KV fotográfico e neon no fundo', anchor: [1.62, 2.2, -1.05],
-    desc: 'Parede de fundo em tecido tensionado iluminado por trás, com o céu e a esquadrilha do KV da Convenção de Vendas 2027. No alto, neon flex cursivo "Esquadrão" (laranja) e "Potência para voar mais alto" (branco) sobre acrílico, e moldura de neon verde no ranking.',
-    specs: [['Parede de fundo', '4,00 × 3,50 m'], ['Laterais', 'Abertas'], ['Sistema', 'Perfil de alumínio 100 mm com LED interno']],
-    mat: 'Tecido SEG impresso em sublimação, perfil de alumínio para backlight, módulos de LED 6500 K. Neon flex 12 V em acrílico cristal afastado 2 cm do tecido.',
-    view: { pos: [-0.6, 1.8, 3.2], tgt: [0.6, 1.9, -0.4], fov: 52 } },
-  { id: 9, name: 'Letreiro ACELERA +DPA', tag: 'letra-caixa com as asas do KV', anchor: [0.0, 3.95, -1.1],
-    desc: 'A marca do KV no topo da parede: ACELERA +DPA em letra-caixa iluminada por dentro, com contorno em neon flex verde, e as asas em branco e verde sobre placa azul-marinho. É a peça que se vê de longe no pavilhão.',
-    specs: [['Altura das letras', '0,30 m'], ['Profundidade da caixa', '12 cm'], ['Largura total', '3,13 m com as asas'], ['Topo', '3,99 m (limite 4,00 m)'], ['Neon flex', 'Verde, contorno das letras']],
-    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde. Trocar pelo vetor oficial da marca antes de cortar.',
-    view: { pos: [0.8, 1.6, 3.4], tgt: [0, 3.5, -1.0], fov: 46 } },
-  { id: 10, name: 'Organizador de fila', tag: 'no corredor, fora do stand', anchor: [0.78, 1.55, 3.05],
-    desc: 'Corredor de fila no corredor do pavilhão, em frente ao centro do stand. Leva o visitante já cadastrado no balcão até a entrada das três cabines.',
-    specs: [['Corredor', '0,84 m de largura × 1,50 m (5 a 6 pessoas)'], ['Pedestais', '6 unidades de 0,99 m, base de 0,32 m'], ['Fita', 'Retrátil, impressa ACELERA +DPA'], ['Atenção', 'Confirmar com a organização se a fila pode ocupar o corredor']],
+    view: { pos: [-3.6, 1.5, 2.2], tgt: [BAL.x, 0.9, BAL.z], fov: 45 } },
+  { id: 6, name: 'Fila na lateral', tag: 'unifila do lado esquerdo', anchor: [-2.93, 1.5, 0.15],
+    desc: 'A fila saiu da frente e foi para a lateral esquerda, em unifila, chegando direto no balcão e na entrada. Usa até 2 m ao lado do espaço, na direção do túnel e do bistrô, sem avançar no corredor.',
+    specs: [['Corredor', '0,74 m livre × 1,50 m (6 a 8 pessoas)'], ['Pedestais', '6 unidades de 0,99 m, base de 0,32 m'], ['Fita', 'Retrátil, impressa MIX + DPA'], ['Atenção', 'Confirmar com a Oggi o uso dos 2 m laterais']],
     mat: 'Pedestais cromados com base de ferro fundido, cassete de fita retrátil, placa em PS com impressão UV.',
-    view: { pos: [1.8, 1.4, 5.2], tgt: [0, 0.8, 2.0], fov: 44 } },
-  { id: 12, name: 'Fila do instagramável', tag: 'no corredor, em frente à área de foto', anchor: [-2.22, 1.55, 3.05],
-    desc: 'Segundo organizador de fila, separado do das cabines, em frente ao instagramável. Assim quem quer só a foto não disputa espaço com quem vai jogar.',
-    specs: [['Corredor', '0,84 m de largura × 1,50 m (5 a 6 pessoas)'], ['Pedestais', '6 unidades de 0,99 m'], ['Placa', '"Fila da foto · vista o capacete e pose"'], ['Atenção', 'Confirmar com a organização o uso do corredor']],
-    mat: 'Mesmo sistema da fila das cabines: pedestais cromados com fita retrátil impressa e placa em PS.',
-    view: { pos: [-1.0, 1.4, 5.4], tgt: [-3.0, 0.8, 2.0], fov: 44 } },
-  { id: 11, name: 'Detalhes cenográficos', tag: 'tubulação, quadro de força e props de convés', anchor: [1.84, 2.62, -1.05],
-    desc: 'Camada de detalhe para imersão: tubulação industrial com flanges, curvas e válvulas de volante correndo acima dos totens e do instagramável, mangueiras umbilicais ligando cada totem ao fundo, quadro de força com eletrodutos, cabos pendurados, escada, caixote militar, galão, extintores, calços e luzes de borda de convés.',
-    specs: [['Tubulação', 'Tubo de 90 mm com flanges, pintura envelhecida com ferrugem'], ['Válvulas', 'Volante vermelho com manômetro, sem pressão'], ['Elétrica cenográfica', 'Quadro de força, eletrodutos e armário de energia'], ['Props', 'Escada, caixote militar, galão, extintores e case de voo']],
-    mat: 'Tudo cenográfico e leve, fixado na estrutura. Pintura com envelhecimento (pátina, ferrugem e desgaste) feita à mão para não parecer novo.',
-    view: { pos: [0.9, 1.4, 1.2], tgt: [1.5, 1.9, -1.1], fov: 52 } },
+    view: { pos: [-4.8, 1.6, 3.4], tgt: [-2.6, 0.8, 0.2], fov: 46 } },
+  { id: 7, name: 'Piso de hangar', tag: 'sobrepiso com adesivo de convés', anchor: [0.4, 0.25, 0.75],
+    desc: 'Sobrepiso com adesivo de convés: números 01 a 05 na frente de cada cabine, zebrado de segurança, setas do fluxo da esquerda para a direita, ENTRADA e SAÍDA nas laterais e a marca MIX + DPA no centro.',
+    specs: [['Tablado', '5 cm de altura, 4,00 × 2,90 m'], ['Acesso', 'Rampas de alumínio nas duas laterais'], ['Acabamento', 'Adesivo vinílico de piso antiderrapante']],
+    mat: 'Tablado em MDF 25 mm com sarrafo e adesivo de piso laminado fosco antiderrapante. Rampas em chapa de alumínio xadrez.',
+    view: { pos: [0.01, 6.6, 1.0], tgt: [0, 0, 0.05], fov: 42 } },
+  { id: 8, name: 'Parede backlight', tag: 'KV no fundo, com neon', anchor: [1.5, 1.95, -1.3],
+    desc: 'Parede de fundo em tecido tensionado iluminado por trás, com o céu e a esquadrilha do KV da Convenção. Na faixa acima das cabines, neon flex "Esquadrão" (laranja) e "Potência para voar mais alto" (branco), e a moldura verde do ranking.',
+    specs: [['Parede de fundo', '4,00 × 2,98 m'], ['Laterais', 'Abertas (entrada e saída)'], ['Sistema', 'Perfil de alumínio 100 mm com LED interno']],
+    mat: 'Tecido SEG impresso em sublimação, perfil de alumínio para backlight, módulos de LED 6500 K. Neon flex 12 V em acrílico cristal afastado 2 cm do tecido.',
+    view: { pos: [-0.6, 1.7, 2.6], tgt: [0.4, 1.8, -1.0], fov: 52 } },
+  { id: 9, name: 'Letreiro MIX + DPA', tag: 'letra-caixa com as asas do KV', anchor: [0.0, 2.8, -1.2],
+    desc: 'O nome da ativação no topo da parede: MIX + DPA em letra-caixa iluminada por dentro, com contorno em neon flex verde e as asas do KV em branco e verde. Fica na face da parede, abaixo do teto de 3,00 m.',
+    specs: [['Altura das letras', '0,27 m'], ['Profundidade da caixa', '12 cm'], ['Largura total', '2,28 m com as asas'], ['Topo', '2,97 m (limite 3,00 m)'], ['Neon flex', 'Verde, contorno das letras']],
+    mat: 'Letras em letra-caixa (fundo de ACM, lateral de alumínio azul-marinho, face de acrílico leitoso; o + em acrílico verde) com LED interno. Asas em ACM recortado com adesivo branco e verde. Trocar pelo vetor oficial da marca antes de cortar.',
+    view: { pos: [0.7, 1.6, 2.4], tgt: [0, 2.6, -1.3], fov: 46 } },
+  { id: 10, name: 'Fechamento da frente', tag: 'pedestais com fita', anchor: [0.3, 1.3, 1.4],
+    desc: 'A frente fica fechada com pedestais cromados e fita impressa, para o público ver o jogo sem entrar pela frente. O fluxo é sempre da esquerda para a direita.',
+    specs: [['Pedestais', '4 unidades de 0,99 m'], ['Fita', 'Retrátil, impressa MIX + DPA'], ['Vãos', 'Cerca de 1,10 m']],
+    mat: 'Mesmo sistema da fila: pedestais cromados com base de ferro fundido e fita retrátil impressa.',
+    view: { pos: [1.4, 1.4, 4.2], tgt: [0.2, 0.8, 1.2], fov: 44 } },
+  { id: 11, name: 'Detalhes de hangar', tag: 'tubulação enferrujada e extintor', anchor: [1.92, 2.3, -1.3],
+    desc: 'Tubulação industrial em U invertido emoldurando as cabines, com flanges, curvas e válvulas de volante, pintada à mão com ferrugem e desgaste para dar o clima de hangar. Extintor no canto da saída.',
+    specs: [['Tubulação', 'Tubo de 90 mm com flanges, pátina e ferrugem feitas por artesão'], ['Válvulas', 'Volante vermelho, sem pressão'], ['Altura', 'Trecho horizontal a 2,48 m, entre o ranking e o letreiro']],
+    mat: 'Tudo cenográfico e leve, fixado na estrutura da parede. Pintura de envelhecimento feita à mão para não parecer novo.',
+    view: { pos: [0.6, 1.4, 1.4], tgt: [1.6, 1.7, -1.3], fov: 52 } },
 ];
 ITEMS.sort((a, b) => a.id - b.id);
 const pins = new THREE.Group(); root.add(pins);
@@ -1290,8 +1202,7 @@ ITEMS.forEach(it => {
   el.setAttribute('aria-label', it.name);
   el.addEventListener('click', e => { e.stopPropagation(); select(it.id, true); });
   const o = new CSS2DObject(el);
-  if (it.anchor) o.position.set(...it.anchor);
-  else o.position.copy(new THREE.Vector3(0, 0.25, 0).applyMatrix4(jet.matrixWorld));
+  o.position.set(...it.anchor);
   pins.add(o); pinEls[it.id] = el;
 });
 
@@ -1331,15 +1242,13 @@ pt.addEventListener('click', () => setPanel(!panel.classList.contains('open')));
 
 /* ---------- vistas ---------- */
 const VIEWS = {
-  corredor: { pos: [3.8, 2.2, 7.2], tgt: [-0.9, 1.7, -0.1], fov: 42 },
-  frontal: { pos: [-1.0, 1.7, 8.4], tgt: [-1.0, 1.95, 0], fov: 40 },
-  aerea: { pos: [4.6, 7.0, 7.6], tgt: [-1.0, 1.2, 0.6], fov: 40 },
-  planta: { pos: [-1.0, 13.0, 0.81], tgt: [-1.0, 0, 0.8], fov: 30 },
-  cab2: { pos: [0, 1.62, -0.02], tgt: [0, 1.33, -0.85], fov: 58 },
-  cab1: { pos: [CAB_X[0], 1.62, -0.02], tgt: [CAB_X[0], 1.33, -0.85], fov: 58 },
-  cab3: { pos: [CAB_X[2], 1.62, -0.02], tgt: [CAB_X[2], 1.33, -0.85], fov: 58 },
-  foto: ITEMS[5].view,
+  corredor: { pos: [3.4, 1.9, 5.6], tgt: [-0.4, 1.5, -0.2], fov: 44 },
+  frontal: { pos: [-0.6, 1.6, 7.0], tgt: [-0.6, 1.5, 0], fov: 42 },
+  aerea: { pos: [4.0, 5.8, 6.2], tgt: [-0.8, 0.9, 0.2], fov: 42 },
+  planta: { pos: [-0.9, 11.0, 0.21], tgt: [-0.9, 0, 0.2], fov: 32 },
+  entrada: ITEMS[5].view,
 };
+CAB_X.forEach((cx, i) => VIEWS['cab' + (i + 1)] = { pos: [cx, 1.55, -0.1], tgt: [cx, 1.18, -0.95], fov: 58 });
 let fly = null;
 /* em tela retrato, mantém a mesma abertura horizontal de uma tela 4:3 */
 function fitFov(f){ const a = camera.aspect; if (a >= 1.3) return f; const h = 2 * Math.atan(Math.tan(f * Math.PI / 360) * 1.3); return Math.min(95, 2 * Math.atan(Math.tan(h / 2) / a) * 180 / Math.PI); }
@@ -1372,7 +1281,6 @@ function setMode(mode){
   hemi.intensity = ev ? 0.4 : 1.35; sun.intensity = ev ? 0.9 : 2.1;
   spots.forEach(s => s.intensity = ev ? 7 : 2.5);
   screenGlows.forEach(p => p.intensity = ev ? 0.6 : 0.15);
-  jetLight.intensity = ev ? 1.2 : 0.3;
   areaLights.forEach(l => l.intensity = l.userData.base * (ev ? 1 : 0.35));
   mirror.visible = true;
   backMat.emissiveIntensity = ev ? 0.9 : 0.35;
@@ -1390,12 +1298,12 @@ setMode('evento');
 let walk = false, yaw = 0, pitch = 0; const keys = {};
 const EYE = 1.62;
 const BLOCKS = [ // caixas de colisão no piso (x0, x1, z0, z1)
-  [-2.0, 2.0, -1.3, -0.72], [-4.0, -2.0, -1.3, -1.0], [0.95, 1.95, 0.72, 1.32], [-2.8, -2.02, 0.56, 1.14],
-  [-3.95, -3.45, -0.8, -0.1], [-3.95, -3.55, 0.55, 1.0],
-  [-0.46, -0.38, 1.42, 2.98], [0.38, 0.46, 1.42, 2.98], [-3.46, -3.38, 1.42, 2.98], [-2.62, -2.54, 1.42, 2.98],
+  [-2.0, 2.0, -1.6, -1.1], ...FIN_X.map(fx => [fx - 0.02, fx + 0.02, -1.4, -0.30]),
+  [BAL.x - 0.21, BAL.x + 0.21, BAL.z - 0.45, BAL.z + 0.45], [-1.45, 1.95, 1.38, 1.42],
+  [-3.68, -2.18, QZ[0] - 0.02, QZ[0] + 0.02], [-3.68, -2.18, QZ[1] - 0.02, QZ[1] + 0.02],
 ];
 function collide(p){
-  p.x = Math.min(5.5, Math.max(-7.5, p.x)); p.z = Math.min(9, Math.max(-1.0, p.z));
+  p.x = Math.min(5.5, Math.max(-6.5, p.x)); p.z = Math.min(9, Math.max(-0.95, p.z));
   for (const [x0, x1, z0, z1] of BLOCKS) {
     const r = 0.22;
     if (p.x > x0 - r && p.x < x1 + r && p.z > z0 - r && p.z < z1 + r) {
@@ -1412,7 +1320,7 @@ function setWalk(on){
   if (on) {
     document.querySelectorAll('.views button[data-view]').forEach(b => b.classList.remove('on'));
     closeCard(); setPanel(false);
-    camera.position.set(-0.6, EYE, 5.6); yaw = 0.12; pitch = -0.05;
+    camera.position.set(-4.4, EYE, 3.2); yaw = -0.55; pitch = -0.08;
     camera.fov = fitFov(68); camera.updateProjectionMatrix();
     camera.rotation.set(pitch, yaw, 0, 'YXZ');
     setVis(pins, false);
@@ -1488,9 +1396,8 @@ function frame(){
   if (acc > 1 / 30) {
     acc = 0;
     screens.forEach(s => { drawScreen(s.T.ctx, 576, 1024, t, s.n); s.T.tex.needsUpdate = true; });
-    drawRanking(rankT.ctx, 1024, 512, t); rankT.tex.needsUpdate = true;
+    drawRanking(rankT.ctx, 1024, 576, t); rankT.tex.needsUpdate = true;
   }
-  jetFlames.forEach((f, i) => { const k = 0.85 + 0.15 * Math.sin(t * 30 + i * 2) + 0.05 * Math.random(); f.scale.set(k, k, k); });
   if (flow.visible) arrows.forEach((a, i) => { const u = (i / arrows.length + t * 0.035) % 1; const p = flowCurve.getPointAt(u), tg = flowCurve.getTangentAt(u); a.position.copy(p); a.rotation.y = Math.atan2(-tg.x, -tg.z) + Math.PI; });
   if (fly) {
     const k = Math.min(1, (performance.now() - fly.s) / fly.d), e = ease(k);
@@ -1508,26 +1415,24 @@ function frame(){
 
 /* ---------- galeria de renders ---------- */
 const RENDERS = [
-  ['corredor', 'Vista do corredor', 'Chegando pelo corredor: letreiro ACELERA +DPA, as três cabines com TV vertical e o instagramável ao lado.'],
-  ['frontal', 'Frontal', 'Stand e instagramável lado a lado, sozinhos no galpão, com a fila no corredor.'],
-  ['fila', 'Organizador de fila', 'No corredor, fora do stand: pedestais cromados com fita impressa levam o visitante até as cabines.'],
-  ['cabine', 'Dentro da cabine', 'O que o jogador vê: TV 50" vertical touch emoldurada como painel de cockpit.'],
-  ['balcao', 'Balcão do promotor', 'Cadastro no tablet, produtos no tampo e frente retroiluminada com a arte do capacete.'],
-  ['insta', 'Instagramável', 'Na lateral, fora do stand: backdrop com neon flex, caça voando por cima e capacete no pedestal.'],
-  ['capacetes', 'Capacetes para foto', 'Dois capacetes de piloto de caça com viseira e máscara de oxigênio, sobre case de voo, com dispenser de touca higiênica.'],
-  ['letreiro', 'Letreiro', 'ACELERA +DPA em letra-caixa iluminada com as asas do KV e contorno em neon flex verde, no topo a 3,99 m.'],
-  ['aerea', 'Aérea', 'Implantação: 10 m² de stand, 5 m² de instagramável e a fila no corredor.'],
+  ['corredor', 'Vista do corredor', 'Chegando pelo corredor: letreiro MIX + DPA, as cinco cabines com TV 32" vertical e o ranking ao vivo.'],
+  ['frontal', 'Frontal', 'O espaço de 4 × 3 m encostado na parede do salão, abaixo do teto de 3,00 m da caixa do ar.'],
+  ['entrada', 'Entrada e fila', 'Unifila na lateral esquerda chegando no balcão de recepção, com o troféu no case de acrílico.'],
+  ['cabine', 'Dentro da cabine', 'O que o jogador vê: TV 32" vertical touch no formato de terminal, com carenagem dos dois lados.'],
+  ['balcao', 'Balcão e troféu', 'Cadastro no tablet e o capacete do campeão exposto no case de acrílico.'],
+  ['letreiro', 'Letreiro e ranking', 'MIX + DPA em letra-caixa com as asas do KV, tubulação de hangar e o ranking na TV 50".'],
+  ['aerea', 'Aérea', 'Implantação: entrada pela esquerda, cinco cabines, saída pela direita e frente fechada.'],
 ];
 const gal = $('#gallery'), gImg = $('#gImg'), gCap = $('#gCap'), gThumbs = $('#gThumbs');
 let gi = 0;
 RENDERS.forEach(([k, n], i) => {
   const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', n);
-  b.innerHTML = `<img src="renders/${k}.jpg?v=r01" alt="" loading="lazy">`;
+  b.innerHTML = `<img src="renders/${k}.jpg?v=r02" alt="" loading="lazy">`;
   b.onclick = () => showRender(i); gThumbs.appendChild(b);
 });
 function showRender(i){
   gi = (i + RENDERS.length) % RENDERS.length; const [k, n, d] = RENDERS[gi];
-  gImg.src = `renders/${k}.jpg?v=r01`; gImg.alt = n;
+  gImg.src = `renders/${k}.jpg?v=r02`; gImg.alt = n;
   gCap.innerHTML = `<b>${n}</b>${d}`;
   [...gThumbs.children].forEach((b, j) => b.classList.toggle('on', j === gi));
 }

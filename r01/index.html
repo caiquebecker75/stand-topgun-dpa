@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Lactalis DPA x 75 LAB: cenografia do stand Esquadrão Acelera +DPA, com key visual, renders e modelo 3D navegável.">
+<meta name="theme-color" content="#070b12">
+<style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<a href="../" style="position:fixed;z-index:9999;left:50%;bottom:14px;transform:translateX(-50%);background:#e8752a;color:#120c04;font:600 13px/1 'IBM Plex Mono',monospace;padding:9px 14px;border-radius:4px;text-decoration:none">Versão anterior (R01) · ver a versão atual (R02) →</a>
+<title>Stand Esquadrão Acelera +DPA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Anton&display=swap">
+<link rel="preload" as="image" href="arte/kv-wide.jpg?v=r01" media="(min-width:861px)">
+<style>
+/* Layout: apresentação em telas, no padrão 75 LAB. Capa em cinemascope (barras de cinema com as duas marcas), depois o key visual em tira de película e o projeto. Visual único, noturno, com o céu azul do KV da Convenção de Vendas 2027. */
+/* fonte TOP GUN estendida (acentos, números e sinais): "TopGun" em tamanho cheio para a capa, "TopGunUI" reduzida a 70% para títulos, botões e legendas */
+@font-face{font-family:"TopGun";src:url(topgun-pt.ttf) format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:"TopGunUI";src:url(topgun-pt.ttf) format("truetype");font-weight:100 900;size-adjust:70%;font-display:swap}
+:root{
+  --bg:#070b12;
+  --panel:#0e1620;
+  --line:#22303f;
+  --fg:#eef1f4;
+  --muted:#93a3b5;
+  --amber:#e8752a;
+  --amber-ink:#1a0d04;
+  --green:#7ac143;
+  --navy:#0a2a5e;
+  --red:#e2493b;
+  --f-tg:"Anton","Saira Condensed","Arial Narrow",sans-serif;
+  --f-display:"Saira Condensed","Arial Narrow","Roboto Condensed",sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  --gut:max(20px,env(safe-area-inset-left,0px));
+  --gutr:max(20px,env(safe-area-inset-right,0px));
+  --bar:clamp(44px,7.5vh,72px);
+  color-scheme:dark;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;font-synthesis:none}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.mono{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amber);color:var(--amber-ink);border:1px solid var(--amber);border-radius:2px;padding:13px 20px;font-family:var(--f-display);font-weight:800;font-size:17px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:rgba(7,11,18,.55);color:var(--fg);border-color:rgba(238,241,244,.45);backdrop-filter:blur(6px)}
+.btn.ghost:hover{border-color:var(--amber);color:var(--amber)}
+
+/* ---------- barra fixa ---------- */
+#nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;align-items:center;gap:18px;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px;padding-left:var(--gut);padding-right:var(--gutr);background:rgba(7,11,18,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .35s}
+#nav.on{transform:none}
+#nav img{height:26px;width:auto;display:block}
+#nav .t{font-family:var(--f-tg);font-size:19px;letter-spacing:.03em;white-space:nowrap}
+#nav .t i{font-family:var(--f-tg);font-style:normal;font-weight:400;color:var(--green);font-size:19px;margin-left:4px}
+#nav nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+#nav nav a{font-family:var(--f-display);font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:6px 10px;border-radius:2px;color:var(--muted)}
+#nav nav a:hover{color:var(--fg)}
+#nav nav a.go{background:var(--amber);color:var(--amber-ink)}
+
+/* ---------- capa ---------- */
+#capa{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;background:#000;isolation:isolate}
+#capa .bgimg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:68% 50%;transform:scale(1.12);filter:saturate(1.08) contrast(1.04);animation:push 26s cubic-bezier(.2,.6,.2,1) forwards}
+@keyframes push{to{transform:scale(1.0)}}
+#capa .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,14,.86) 0%,rgba(5,8,14,.55) 34%,rgba(5,8,14,0) 62%),linear-gradient(0deg,rgba(7,11,18,1) 0%,rgba(7,11,18,0) 34%)}
+#embers,#grain{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#grain{opacity:.09;mix-blend-mode:overlay;background-size:160px 160px;animation:gr .6s steps(4) infinite}
+@keyframes gr{0%{background-position:0 0}25%{background-position:-40px 30px}50%{background-position:25px -55px}75%{background-position:-60px -20px}100%{background-position:0 0}}
+.cbar{position:absolute;left:0;right:0;height:var(--bar);background:#000;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-left:var(--gut);padding-right:var(--gutr);transition:height 1.5s cubic-bezier(.7,0,.2,1)}
+.cbar.top{top:0;padding-top:env(safe-area-inset-top,0px);height:calc(var(--bar) + env(safe-area-inset-top,0px))}
+.cbar.bot{bottom:0}
+.intro .cbar{height:51%}
+.cbar > *{transition:opacity .8s 1.2s}
+.intro .cbar > *{opacity:0}
+.cbar img{height:clamp(22px,3.6vh,34px);width:auto;display:block}
+.cbar .mono{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.cbar .mono b{color:var(--fg);font-weight:600}
+.cbar.bot a{color:var(--amber);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.cbar.bot a span{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.hud{position:absolute;z-index:4;width:34px;height:34px;border:2px solid rgba(238,241,244,.55);transition:opacity .8s 1.6s}
+.hud.a{left:var(--gut);top:calc(var(--bar) + env(safe-area-inset-top,0px) + 16px);border-right:0;border-bottom:0}
+.hud.b{right:var(--gutr);top:calc(var(--bar) + env(safe-area-inset-top,0px) + 16px);border-left:0;border-bottom:0}
+.hud.c{left:var(--gut);bottom:calc(var(--bar) + 16px);border-right:0;border-top:0}
+.hud.d{right:var(--gutr);bottom:calc(var(--bar) + 16px);border-left:0;border-top:0}
+.intro .hud{opacity:0}
+.ladder{position:absolute;z-index:3;right:calc(var(--gutr) + 8px);top:34%;transform:translateY(-50%);display:flex;flex-direction:column;gap:22px;align-items:flex-end;color:rgba(156,247,207,.75);transition:opacity .8s 1.8s}
+.ladder i{display:block;height:2px;background:currentColor;width:46px}
+.ladder i:nth-child(odd){width:22px}
+.ladder span{position:absolute;right:58px;top:50%;transform:translateY(-50%);white-space:nowrap}
+.intro .ladder{opacity:0}
+.lock{position:absolute;z-index:4;left:var(--gut);right:var(--gutr);bottom:calc(var(--bar) + clamp(28px,7vh,72px));display:flex;flex-direction:column;gap:clamp(10px,1.8vh,18px);align-items:flex-start;max-width:1240px}
+.lock > *{transition:opacity 1s, transform 1.1s cubic-bezier(.2,.7,.2,1), letter-spacing 1.6s cubic-bezier(.2,.7,.2,1), filter 1.1s}
+.lock .eyebrow{color:var(--green);transition-delay:1.25s}
+.lock h1.marca{background:none;-webkit-text-fill-color:initial;filter:drop-shadow(0 10px 30px rgba(4,14,40,.55));line-height:0}
+.lock h1.marca img{display:block;width:clamp(260px,40vw,640px);height:auto}
+.lock h1.marca span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.lock h1{margin:0;font-family:var(--f-tg);font-weight:400;font-size:clamp(64px,13.2vw,210px);line-height:1.08;padding:0 .04em 0 0;margin:0;letter-spacing:.012em;color:#fff;background:linear-gradient(180deg,#fff8e6 8%,#ffd58a 38%,#f2a23a 62%,#c2531f 96%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 22px rgba(226,73,59,.45)) drop-shadow(0 2px 0 rgba(90,20,12,.9));transition-delay:1.45s;text-wrap:balance}
+.lock .x{margin:0;font-family:var(--f-display);font-size:clamp(30px,5.2vw,78px);line-height:1;letter-spacing:.01em;display:flex;align-items:baseline;gap:.28em;transition-delay:1.7s}
+.lock .x b{color:var(--amber);font-style:normal;font-weight:500}
+.lock .sub{margin:0;max-width:44ch;font-size:clamp(15px,1.5vw,19px);color:#dfe5ea;text-shadow:0 1px 14px rgba(0,0,0,.7);transition-delay:1.95s}
+.lock .cta{display:flex;gap:10px;flex-wrap:wrap;transition-delay:2.15s}
+.intro .lock > *{opacity:0;transform:translateY(18px)}
+.intro .lock h1{letter-spacing:.14em;filter:blur(10px)}
+
+/* ---------- seções ---------- */
+section.tela{padding-block:clamp(64px,10vh,120px);position:relative}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,5vh,56px)}
+.head .mono{color:var(--amber);display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.head .mono::before{content:"";width:34px;height:2px;background:var(--amber)}
+.head h2{margin:0;font-family:var(--f-display);font-weight:800;font-style:italic;font-size:clamp(40px,6.4vw,92px);line-height:.98;letter-spacing:.01em;text-transform:uppercase;text-wrap:balance}
+.head h2 em{font-style:normal;color:var(--amber)}
+.head p{margin:0;max-width:58ch;color:#cfd6dd;font-size:clamp(15.5px,1.25vw,18px)}
+
+/* key visual */
+#kv{background:linear-gradient(180deg,var(--bg) 0%,#0b1220 55%,var(--bg) 100%)}
+.kvframe{position:relative;margin:0;overflow:hidden;background:#000;aspect-ratio:21/9;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kvframe img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:var(--pan,60%) 50%;transform:scale(1.04)}
+.kvframe figcaption{position:absolute;left:var(--gut);right:var(--gutr);bottom:14px;display:flex;justify-content:space-between;gap:12px;color:rgba(238,241,244,.8);text-shadow:0 1px 8px #000;flex-wrap:wrap}
+.kvframe::before,.kvframe::after{content:"";position:absolute;z-index:2;width:28px;height:28px;border:2px solid rgba(238,241,244,.6);top:14px}
+.kvframe::before{left:var(--gut);border-right:0;border-bottom:0}
+.kvframe::after{right:var(--gutr);border-left:0;border-bottom:0}
+.kvnote{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(28px,5vh,52px)}
+.kvnote div{border-top:2px solid var(--amber);padding-top:14px}
+.kvnote h3{margin:0 0 6px;font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:.03em;text-transform:uppercase}
+.kvnote p{margin:0;color:var(--muted);font-size:15px}
+
+/* tira de película com os desdobramentos */
+.strip-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:clamp(40px,7vh,84px) 0 14px;flex-wrap:wrap}
+.strip-h h3{margin:0;font-family:var(--f-display);font-weight:800;font-style:italic;font-size:clamp(26px,3vw,40px);text-transform:uppercase;line-height:1}
+.strip-h .mono{color:var(--muted)}
+.film{overflow-x:auto;background:#030508;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scrollbar-color:var(--amber) #030508;scrollbar-width:thin}
+.film ul{list-style:none;margin:0;display:flex;gap:14px;width:max-content;padding:34px max(20px,calc((100vw - 1240px)/2 + 20px));background:
+  repeating-linear-gradient(90deg,transparent 0 14px,#1a2330 14px 34px,transparent 34px 48px) top 9px left/48px 14px repeat-x,
+  repeating-linear-gradient(90deg,transparent 0 14px,#1a2330 14px 34px,transparent 34px 48px) bottom 9px left/48px 14px repeat-x}
+.film li{display:flex;flex-direction:column;gap:8px}
+.film img{display:block;height:clamp(230px,38vh,400px);width:auto;max-width:none;border:1px solid #1a2330}
+.film .mono{color:var(--muted);display:flex;justify-content:space-between;gap:14px}
+.film .mono b{color:var(--amber);font-weight:600}
+.sys{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:clamp(36px,6vh,72px);align-items:start}
+.sw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0}
+.sw div{aspect-ratio:1/1.25;display:flex;flex-direction:column;justify-content:flex-end;padding:10px;font-family:var(--f-mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;line-height:1.35}
+.sw div b{font-weight:600;display:block}
+.type{display:flex;flex-direction:column;gap:14px}
+.type div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:12px}
+.type .mono{color:var(--muted)}
+.type .a{font-family:var(--f-tg);font-size:38px;line-height:1.1}
+.type .a b{color:var(--green);font-weight:400}
+.type .b{font-family:var(--f-display);font-size:30px;line-height:1.15;text-transform:uppercase;overflow-wrap:anywhere}
+.type .c{font-family:var(--f-mono);font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:rgba(156,247,207,.9)}
+.sys h4{margin:0 0 14px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+
+/* projeto */
+.hero{position:relative;margin:0;background:#000;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hero img{display:block;width:100%;height:auto;cursor:zoom-in}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.nums div{padding:22px 18px 24px;border-left:1px solid var(--line)}
+.nums div:first-child{border-left:0;padding-left:0}
+.nums b{display:block;font-family:var(--f-display);font-weight:800;font-style:italic;font-size:clamp(34px,4.4vw,60px);line-height:1;color:var(--amber);font-variant-numeric:tabular-nums}
+.nums span{display:block;margin-top:6px;color:#cfd6dd;font-size:14.5px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:clamp(28px,5vh,52px)}
+.grid button{position:relative;padding:0;border:1px solid var(--line);background:#000;cursor:zoom-in;overflow:hidden;color:inherit;font:inherit;text-align:left}
+.grid button:nth-child(1),.grid button:nth-child(6){grid-column:span 2;grid-row:span 2}
+.grid img{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.grid button:hover img{transform:scale(1.04)}
+.grid span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 9px;background:linear-gradient(0deg,rgba(3,5,8,.92),rgba(3,5,8,0));font-family:var(--f-display);font-weight:700;font-size:16px;letter-spacing:.05em;text-transform:uppercase}
+.enter{position:relative;margin-top:clamp(40px,7vh,84px);overflow:hidden;border:1px solid var(--line);isolation:isolate}
+.enter img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;z-index:-2;filter:saturate(1.1)}
+.enter::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,8,14,.94) 0%,rgba(5,8,14,.72) 46%,rgba(5,8,14,.2) 100%)}
+.enter .in{padding:clamp(28px,6vw,72px);display:flex;flex-direction:column;gap:16px;align-items:flex-start;max-width:720px}
+.enter h3{margin:0;font-family:var(--f-display);font-size:clamp(34px,5vw,68px);line-height:1;text-transform:uppercase;text-wrap:balance}
+.enter p{margin:0;color:#dfe5ea;max-width:52ch}
+.enter .cta{display:flex;gap:10px;flex-wrap:wrap}
+.enter .keys{display:flex;gap:6px;align-items:center;color:var(--muted);flex-wrap:wrap}
+.enter kbd{font-family:var(--f-mono);font-size:13px;border:1px solid var(--steel,#4a5a6b);border-bottom-width:3px;border-radius:4px;padding:3px 8px;color:var(--fg);background:rgba(7,11,18,.6)}
+.cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,6vw,84px);margin-top:clamp(40px,7vh,84px);align-items:start}
+.cols h3{margin:0 0 16px;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);font-weight:600}
+.els{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.els li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+.els li i{font-family:var(--f-mono);font-style:normal;font-size:12px;color:var(--amber);padding-top:3px}
+.els li b{display:block;font-family:var(--f-display);font-weight:700;font-size:18px;letter-spacing:.02em;line-height:1.1}
+.els li span{display:block;color:var(--muted);font-size:13.5px;line-height:1.35}
+dl.spec{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px}
+dl.spec dt,dl.spec dd{padding:10px 0;border-top:1px solid var(--line);margin:0;font-size:14.5px}
+dl.spec dt{color:var(--muted)}
+dl.spec dd{text-align:right;font-variant-numeric:tabular-nums}
+.small{color:var(--muted);font-size:12.5px;line-height:1.5;margin:14px 0 0}
+
+footer{border-top:1px solid var(--line);padding-block:36px calc(36px + env(safe-area-inset-bottom,0px));background:#04070c}
+footer .wrap{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer img{height:44px;width:auto;display:block}
+footer .mono{color:var(--muted)}
+footer .mono b{color:var(--fg);font-weight:600}
+
+/* imagens que ampliam */
+[data-lb]{cursor:zoom-in}
+.film img[data-lb]{transition:border-color .2s, transform .3s}
+.film img[data-lb]:hover,.film img[data-lb]:focus-visible{border-color:var(--amber)}
+.zoomtag{position:absolute;z-index:3;right:var(--gutr);top:14px;display:inline-flex;align-items:center;gap:8px;background:rgba(7,11,18,.72);border:1px solid rgba(238,241,244,.4);border-radius:2px;padding:6px 10px;color:var(--fg);pointer-events:none;backdrop-filter:blur(6px)}
+.zoomtag::before{content:"";width:11px;height:11px;border:2px solid currentColor;border-radius:50%;box-shadow:5px 5px 0 -3.5px currentColor}
+.kvframe::after{display:none}
+.hero .zoomtag{top:auto;bottom:14px}
+.grid button::after{content:"";position:absolute;right:10px;top:10px;width:11px;height:11px;border:2px solid #fff;border-radius:50%;box-shadow:5px 5px 0 -3.5px #fff;opacity:0;transition:opacity .2s}
+.grid button:hover::after,.grid button:focus-visible::after{opacity:.9}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:60;background:rgba(3,5,8,.97);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:calc(14px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#lb[hidden]{display:none}
+#lb .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#lb .top .mono{color:var(--muted)}
+#lb figure{margin:0;min-height:0;display:flex;align-items:center;justify-content:center;position:relative}
+#lb figure{overflow:auto;touch-action:pan-y}
+#lb figure img{max-width:100%;max-height:100%;min-height:0;object-fit:contain;cursor:zoom-in}
+#lb.real figure{align-items:flex-start;justify-content:flex-start}
+#lb.real figure img{max-width:none;max-height:none;cursor:zoom-out}
+#lb.real .nv{display:none}
+#lb p{margin:0;text-align:center;font-size:14.5px;color:#dfe5ea}
+#lb p b{font-family:var(--f-display);font-weight:800;font-size:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--amber);margin-right:8px}
+#lb button{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:2px;cursor:pointer;font:inherit}
+#lb .x{padding:8px 14px;font-family:var(--f-display);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#lb .nv{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:70px;font-size:24px}
+#lb .pv{left:0}#lb .nx{right:0}
+
+@media (max-width:860px){
+  .head{grid-template-columns:minmax(0,1fr);align-items:start}
+  .kvframe{aspect-ratio:4/3}
+  .kvnote{grid-template-columns:minmax(0,1fr)}
+  .sys,.cols{grid-template-columns:minmax(0,1fr)}
+  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .nums div:nth-child(3){border-left:0;padding-left:0}
+  .nums div:nth-child(n+3){border-top:1px solid var(--line)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .els{grid-template-columns:minmax(0,1fr)}
+  .ladder{display:none}
+  .cbar.top .mono{display:none}
+  #nav .t{display:none}
+  #capa{background:var(--bg)}
+  #capa .bgimg{top:calc(var(--bar) + env(safe-area-inset-top,0px));height:54%;object-position:80% 50%;transform-origin:70% 60%}
+  #capa .shade{background:linear-gradient(0deg,rgba(7,11,18,1) 0%,rgba(7,11,18,1) 40%,rgba(7,11,18,0) 62%)}
+  .lock .sub{display:none}
+  .lock{bottom:calc(var(--bar) + 22px)}
+  .type div{grid-template-columns:minmax(0,1fr);gap:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  #capa .bgimg{animation:none;transform:none}
+  #grain,.cbar.bot a span{animation:none}
+  .cbar,.cbar > *,.lock > *,.hud,.ladder{transition:none}
+}
+</style>
+
+<div id="nav">
+  <img src="marca/75lab-branco.svg?v=r01" alt="75 LAB" width="37" height="26">
+  <span class="t">ACELERA<i>+DPA</i></span>
+  <nav aria-label="Seções">
+    <a href="#capa">Capa</a>
+    <a href="#kv">Key visual</a>
+    <a href="#projeto">Stand completo</a>
+    <a href="#essencial">Versão Essencial</a>
+    <a class="go" href="3d.html">Entrar em 3D</a>
+  </nav>
+</div>
+
+<header id="capa" class="intro">
+  <picture><img class="bgimg" id="capaImg" src="arte/kv-wide.jpg?v=r01" alt="Piloto no cockpit com a esquadrilha em formação e fumaça branca sobre as nuvens" fetchpriority="high"></picture>
+  <div class="shade"></div>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div id="grain" aria-hidden="true"></div>
+  <div class="cbar top">
+    <span class="mono"><b>Lactalis DPA</b> × <b>75 LAB</b> · Proposta de cenografia</span>
+    <img src="marca/75lab-branco.svg?v=r01" alt="75 LAB" width="48" height="34">
+  </div>
+  <i class="hud a"></i><i class="hud b"></i><i class="hud c"></i><i class="hud d"></i>
+  <div class="ladder mono" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="lock">
+    <p class="mono eyebrow">Convenção de Vendas 2027 · stand gamificado</p>
+    <h1 class="marca"><img src="marca/acelera-kv.svg?v=r01" alt="" width="640" height="326"><span>Esquadrão Acelera +DPA</span></h1>
+    <p class="sub">O céu da convenção dentro do pavilhão: três cabines de jogo, o letreiro ACELERA +DPA iluminado, um caça voando sobre a área de foto e fila de decolagem no corredor.</p>
+    <div class="cta">
+      <a class="btn" href="#kv">Iniciar briefing</a>
+      <a class="btn ghost" href="3d.html">Entrar no stand em 3D</a>
+    </div>
+  </div>
+  <div class="cbar bot">
+    <span class="mono">Briefing 01 · Nov 2026</span>
+    <a class="mono" href="#kv">Role para decolar <span>↓</span></a>
+  </div>
+</header>
+
+<main>
+<section class="tela" id="kv">
+  <div class="wrap head">
+    <div>
+      <p class="mono">Key visual</p>
+      <h2>Potência para <em>voar mais alto</em></h2>
+    </div>
+    <p>O key visual é o da Convenção de Vendas 2027, enviado pela Lactalis: o Esquadrão Acelera +DPA em formação, com fumaça branca, sobre um céu azul profundo e nuvens acesas pelo sol, visto de dentro do cockpit. Tudo o que o visitante vê no stand sai dele: o letreiro com as asas, a parede, as telas, o balcão e o instagramável.</p>
+  </div>
+  <figure class="kvframe" id="kvFrame">
+    <img src="arte/kv.jpg?v=r01" alt="KV da Convenção de Vendas 2027: Esquadrão Acelera +DPA, potência para voar mais alto" loading="lazy" data-lb="kv:1" tabindex="0" role="button" aria-label="Ampliar o key visual expandido">
+    <span class="zoomtag mono">Ampliar</span>
+    <figcaption class="mono"><span>KV oficial · Convenção de Vendas 2027</span><span>Céu azul · esquadrilha · HUD verde</span></figcaption>
+  </figure>
+  <div class="wrap">
+    <div class="kvnote">
+      <div><h3>Luz</h3><p>Sempre a favor do sol. O azul do céu e o branco das nuvens viram o backlight; o verde do HUD e o laranja do Esquadrão viram os neons.</p></div>
+      <div><h3>Matéria</h3><p>Céu, metal de avião e HUD de cockpit sobre o convés: azul profundo, branco, verde-limão e laranja, com linhas finas de mira e cruzinhas como no KV.</p></div>
+      <div><h3>Tensão</h3><p>O instante antes de decolar. É o que o visitante sente na fila, com o ranking aceso e a cabine livre à frente.</p></div>
+    </div>
+  </div>
+
+  <div class="wrap strip-h">
+    <h3>Desdobramentos por peça</h3>
+    <span class="mono">Arraste a tira · clique para ampliar</span>
+  </div>
+  <div class="film" tabindex="0" aria-label="Desdobramentos do key visual">
+    <ul>
+      <li><img data-lb="kv:2" tabindex="0" role="button" aria-label="Ampliar a arte da parede de fundo" src="arte/parede.jpg?v=r01" alt="Arte da parede de fundo: esquadrilha em leque com fumaça branca sobre as nuvens" loading="lazy" width="1167" height="1167"><span class="mono"><b>Parede de fundo</b><span>4,00 × 3,50 m</span></span></li>
+      <li><img data-lb="kv:3" tabindex="0" role="button" aria-label="Ampliar a arte da tela das cabines" src="arte/tela.jpg?v=r01" alt="Arte da tela das cabines: vista de dentro do cockpit com a esquadrilha à frente" loading="lazy" width="876" height="1555"><span class="mono"><b>Tela das cabines</b><span>50" vertical</span></span></li>
+      <li><img data-lb="kv:4" tabindex="0" role="button" aria-label="Ampliar a arte do instagramável" src="arte/foto.jpg?v=r01" alt="Arte do instagramável: esquadrilha no alto com fumaça descendo até as nuvens" loading="lazy" width="876" height="1555"><span class="mono"><b>Instagramável</b><span>2,00 × 3,00 m</span></span></li>
+      <li><img data-lb="kv:5" tabindex="0" role="button" aria-label="Ampliar a arte do balcão" src="arte/balcao.jpg?v=r01" alt="Arte do balcão: capacete de piloto com máscara sobre a asa, esquadrilha ao fundo" loading="lazy" width="1347" height="1009"><span class="mono"><b>Frente do balcão</b><span>0,82 × 0,62 m</span></span></li>
+      <li><img data-lb="kv:6" tabindex="0" role="button" aria-label="Ampliar a arte do piso" src="arte/piso.jpg?v=r01" alt="Arte do piso: convés visto de cima com faixas gastas" loading="lazy" width="1586" height="992"><span class="mono"><b>Piso de convés</b><span>4,00 × 2,50 m</span></span></li>
+    </ul>
+  </div>
+
+  <div class="wrap sys">
+    <div>
+      <h4>Paleta</h4>
+      <div class="sw">
+        <div style="background:#0a2a5e;color:#cfd6dd"><b>Céu profundo</b>#0A2A5E</div>
+        <div style="background:#1d5fb4;color:#fff"><b>Céu</b>#1D5FB4</div>
+        <div style="background:#7ac143;color:#0a2a5e"><b>Verde Acelera</b>#7AC143</div>
+        <div style="background:#e8752a;color:#1a0d04"><b>Laranja Esquadrão</b>#E8752A</div>
+        <div style="background:#eef3f8;color:#0a2a5e"><b>Nuvem</b>#EEF3F8</div>
+      </div>
+    </div>
+    </div>
+    <div>
+      <h4>Tipografia</h4>
+      <div class="type">
+        <div><span class="mono">Marca e títulos</span><span class="a">ACELERA <b>+</b>DPA</span></div>
+        <div><span class="mono">Chamadas e números</span><span class="b">Decolagem às 19:45 · cabine 02</span></div>
+        <div><span class="mono">HUD e dados</span><span class="c">Cabine 02 · alt 12.400</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tela" id="projeto">
+  <div class="wrap head">
+    <div>
+      <p class="mono">Versão completa</p>
+      <h2>O stand, pronto para <em>decolar</em></h2>
+    </div>
+    <p>Dez metros quadrados abertos nos três lados, marcados por quatro lâminas em forma de estabilizador de caça. Ao lado, fora do stand, um instagramável com o caça suspenso e capacetes de piloto para a foto. As duas filas ficam no corredor.</p>
+  </div>
+  <figure class="hero"><img id="heroImg" src="renders/corredor.jpg?v=r01" alt="Render do stand visto do corredor" width="1920" height="1080" loading="lazy" data-lb="r:0" tabindex="0" role="button" aria-label="Ampliar o render do corredor"><span class="zoomtag mono">Ampliar</span></figure>
+  <div class="wrap">
+    <div class="nums">
+      <div><b>10 + 5 m²</b><span>stand de 4,00 × 2,50 m e instagramável de 2,00 × 2,50 m</span></div>
+      <div><b>3</b><span>cabines com TV 50" touch na vertical</span></div>
+      <div><b>4,00 m</b><span>topo do letreiro em letra-caixa com neon flex</span></div>
+      <div><b>~120</b><span>partidas por hora, com partidas de 90 s (estimativa)</span></div>
+    </div>
+    <div class="grid" id="grid"></div>
+
+    <div class="enter">
+      <img src="renders/fila.jpg?v=r01" alt="" loading="lazy">
+      <div class="in">
+        <p class="mono" style="color:var(--amber);margin:0">Modelo navegável</p>
+        <h3>Entre no stand</h3>
+        <p>Gire, aproxime e clique em cada elemento para ver medidas e materiais. Ou ande pelo stand em primeira pessoa, como um visitante chegando pelo corredor.</p>
+        <div class="cta">
+          <a class="btn" href="3d.html">Explorar em 3D</a>
+          <a class="btn ghost" href="3d.html#passear">Passear pelo stand</a>
+        </div>
+        <p class="keys mono"><kbd>↑</kbd><kbd>↓</kbd> andar <kbd>←</kbd><kbd>→</kbd> virar <kbd>Shift</kbd> correr</p>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h3>Elementos</h3>
+        <ol class="els" id="els"></ol>
+      </div>
+      <div>
+        <h3>Ficha técnica</h3>
+        <dl class="spec">
+          <dt>Stand</dt><dd>10,00 m² (4,00 × 2,50 m)</dd>
+          <dt>Instagramável</dt><dd>+5,00 m² (2,00 × 2,50 m)</dd>
+          <dt>Laterais</dt><dd>abertas, 4 lâminas</dd>
+          <dt>Parede de fundo</dt><dd>3,50 m, backlight</dd>
+          <dt>Altura máxima</dt><dd>4,00 m (letreiro)</dd>
+          <dt>Telas de jogo</dt><dd>3 TVs 50" touch verticais</dd>
+          <dt>Ranking</dt><dd>LED P2.5 de 1,92 × 0,96 m</dd>
+          <dt>Filas</dt><dd>2, no corredor</dd>
+          <dt>Carga elétrica</dt><dd>~3,5 kW (pedir 5 kVA)</dd>
+          <dt>Tablado</dt><dd>5 cm com rampa</dd>
+        </dl>
+        <p class="small">Capacidade e carga elétrica são estimativas para orçamento. As telas de jogo e o ranking mostram conteúdo ilustrativo: o game está sendo desenvolvido à parte. A marca Esquadrão Acelera +DPA foi redesenhada em vetor a partir do KV e o logo Lactalis DPA foi tirado do KV: substituir pelos arquivos oficiais da Lactalis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tela" id="essencial">
+  <div class="wrap head">
+    <div>
+      <p class="mono">Versão Essencial</p>
+      <h2>A mesma missão, em montagem <em>enxuta</em></h2>
+    </div>
+    <p>Os mesmos dez metros quadrados, as três cabines com TV 50" touch, o letreiro iluminado e o instagramável ao lado. Sai a cenografia pesada: a parede vira tecido impresso iluminado pela frente, os totens ficam lisos, o ranking vai para uma TV e o piso é carpete, no nível do corredor.</p>
+  </div>
+  <figure class="hero"><img src="renders-essencial/corredor.jpg?v=r01" alt="Render da versão Essencial vista do corredor" width="1920" height="1080" loading="lazy" data-lb="e:0" tabindex="0" role="button" aria-label="Ampliar o render do corredor da versão Essencial"><span class="zoomtag mono">Ampliar</span></figure>
+  <div class="wrap">
+    <div class="nums">
+      <div><b>10 + 5 m²</b><span>a mesma área: stand de 4,00 × 2,50 m e instagramável de 2,00 × 2,50 m</span></div>
+      <div><b>3</b><span>cabines com a mesma TV 50" touch na vertical</span></div>
+      <div><b>3,44 m</b><span>topo do letreiro em letra-caixa com neon flex</span></div>
+      <div><b>1 dia</b><span>de montagem no pavilhão (a versão completa leva 2)</span></div>
+    </div>
+    <div class="grid" id="gridE"></div>
+
+    <div class="enter">
+      <img src="renders-essencial/aerea.jpg?v=r01" alt="" loading="lazy">
+      <div class="in">
+        <p class="mono" style="color:var(--amber);margin:0">Modelo navegável</p>
+        <h3>Entre na versão Essencial</h3>
+        <p>O mesmo passeio em 3D, agora na montagem enxuta. Compare com a versão completa elemento por elemento.</p>
+        <div class="cta">
+          <a class="btn" href="essencial.html">Explorar em 3D</a>
+          <a class="btn ghost" href="essencial.html#passear">Passear pelo stand</a>
+        </div>
+        <p class="keys mono"><kbd>↑</kbd><kbd>↓</kbd> andar <kbd>←</kbd><kbd>→</kbd> virar <kbd>Shift</kbd> correr</p>
+      </div>
+    </div>
+
+    <div class="cols">
+      <div>
+        <h3>O que muda</h3>
+        <ol class="els" id="elsE"></ol>
+      </div>
+      <div>
+        <h3>Ficha técnica</h3>
+        <dl class="spec">
+          <dt>Stand</dt><dd>10,00 m² (4,00 × 2,50 m)</dd>
+          <dt>Instagramável</dt><dd>+5,00 m² (2,00 × 2,50 m)</dd>
+          <dt>Laterais</dt><dd>abertas, 4 divisórias</dd>
+          <dt>Parede de fundo</dt><dd>2,95 m, tecido impresso</dd>
+          <dt>Altura máxima</dt><dd>3,44 m (letreiro)</dd>
+          <dt>Telas de jogo</dt><dd>3 TVs 50" touch verticais</dd>
+          <dt>Ranking</dt><dd>TV de 55"</dd>
+          <dt>Fila</dt><dd>1, no corredor</dd>
+          <dt>Carga elétrica</dt><dd>~1,4 kW (pedir 3 kVA)</dd>
+          <dt>Piso</dt><dd>carpete, sem tablado</dd>
+        </dl>
+        <p class="small">Carga elétrica é estimativa para orçamento. As telas de jogo e o ranking mostram conteúdo ilustrativo: o game está sendo desenvolvido à parte. A marca Esquadrão Acelera +DPA foi redesenhada em vetor a partir do KV e o logo Lactalis DPA foi tirado do KV: substituir pelos arquivos oficiais da Lactalis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="marca/75lab-branco.svg?v=r01" alt="75 LAB" width="62" height="44">
+    <span class="mono"><b>Lactalis DPA × 75 LAB</b> · Stand Esquadrão Acelera +DPA · Nov 2026</span>
+    <span class="mono">Artes do KV criadas no ChatGPT · renders em Blender Cycles</span>
+  </div>
+  <div class="wrap"><p class="small" style="max-width:none">Modelos 3D de terceiros: capacete "Fighter pilot helmet with attached oxygen mask", de Chenzoss, e caça "Boeing F/A-18E/F Super Hornet", de andertan (Sketchfab, CC BY 4.0). Tubulação, quadro de força, escada, extintores, caixote, galão, texturas e HDRI do Poly Haven (CC0). KV da Convenção de Vendas 2027 fornecido pela Lactalis; marca redesenhada em vetor pela 75 LAB com as fontes Anton e Saira Condensed (SIL Open Font License); desdobramentos do KV gerados no ChatGPT.</p></div>
+</footer>
+
+<div id="lb" hidden role="dialog" aria-label="Render ampliado">
+  <div class="top"><span class="mono" id="lbN"></span><span style="display:flex;gap:8px"><button class="x" id="lbZ" type="button">Tamanho real</button><button class="x" id="lbX" type="button">Fechar</button></span></div>
+  <figure><img id="lbI" alt=""><button class="nv pv" id="lbP" type="button" aria-label="Anterior">‹</button><button class="nv nx" id="lbQ" type="button" aria-label="Próximo">›</button></figure>
+  <p id="lbC"></p>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- capa: abertura em cinemascope ---------- */
+const capa = $('#capa'), capaImg = $('#capaImg');
+const openCapa = () => capa.classList.remove('intro');
+capaImg.addEventListener('error', () => { capaImg.src = 'arte/kv.jpg?v=r01'; }, { once: true });
+if (reduced) capa.classList.remove('intro');
+else if (capaImg.complete && capaImg.naturalWidth) setTimeout(openCapa, 250);
+else { capaImg.addEventListener('load', () => setTimeout(openCapa, 250), { once: true }); setTimeout(openCapa, 3500); }
+
+/* grão de película */
+(() => {
+  const c = document.createElement('canvas'); c.width = c.height = 160; const x = c.getContext('2d'), d = x.createImageData(160, 160);
+  for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; }
+  x.putImageData(d, 0, 0); $('#grain').style.backgroundImage = `url(${c.toDataURL()})`;
+})();
+
+/* fagulhas do pós-combustor */
+(() => {
+  if (reduced) return;
+  const cv = $('#embers'), x = cv.getContext('2d'); let W, H, on = true;
+  const fit = () => { const r = Math.min(devicePixelRatio, 2); W = cv.width = capa.clientWidth * r; H = cv.height = capa.clientHeight * r; };
+  fit(); addEventListener('resize', fit);
+  const P = Array.from({ length: 46 }, () => ({ x: Math.random(), y: Math.random(), s: .4 + Math.random() * 1.8, v: .02 + Math.random() * .06, d: Math.random() * 6.28, l: Math.random() }));
+  new IntersectionObserver(e => { on = e[0].isIntersecting; if (on) requestAnimationFrame(tick); }).observe(capa);
+  let last = performance.now();
+  function tick(now){
+    if (!on) return; const dt = Math.min(.05, (now - last) / 1000); last = now;
+    x.clearRect(0, 0, W, H); x.globalCompositeOperation = 'lighter';
+    for (const p of P) {
+      p.x -= p.v * dt * 1.6; p.y -= p.v * dt * .7 + Math.sin(now / 900 + p.d) * .0004; p.l += dt * .25;
+      if (p.x < -.05 || p.y < -.05 || p.l > 1) { p.x = .55 + Math.random() * .5; p.y = .45 + Math.random() * .5; p.l = 0; }
+      const a = Math.sin(p.l * Math.PI) * .6, r = p.s * (W / 1400) * 1.1;
+      const g = x.createRadialGradient(p.x * W, p.y * H, 0, p.x * W, p.y * H, r * 4);
+      g.addColorStop(0, `rgba(236,245,255,${a})`); g.addColorStop(1, 'rgba(150,200,255,0)');
+      x.fillStyle = g; x.beginPath(); x.arc(p.x * W, p.y * H, r * 4, 0, 6.3); x.fill();
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+
+/* barra fixa e deslocamento do KV com a rolagem */
+const nav = $('#nav'), kvFrame = $('#kvFrame'), kvImg = kvFrame.querySelector('img');
+function onScroll(){
+  nav.classList.toggle('on', scrollY > innerHeight * .7);
+  if (reduced) return;
+  const r = kvFrame.getBoundingClientRect();
+  if (r.bottom > 0 && r.top < innerHeight) { const k = 1 - (r.top + r.height) / (innerHeight + r.height); kvImg.style.setProperty('--pan', (35 + k * 45).toFixed(1) + '%'); }
+}
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* ---------- renders ---------- */
+const RENDERS = [
+  ['corredor', 'Vista do corredor', 'Chegando pelo corredor: letreiro ACELERA +DPA, as três cabines com TV vertical e o instagramável ao lado.'],
+  ['frontal', 'Frontal', 'Stand e instagramável lado a lado, sozinhos no galpão, com as duas filas no corredor.'],
+  ['letreiro', 'Letreiro', 'ACELERA +DPA em letra-caixa iluminada com as asas do KV e contorno em neon flex verde, no topo a 3,99 m.'],
+  ['insta', 'Instagramável', 'Fora do stand, na lateral: backdrop com neon flex, F/A-18F suspenso e fila própria.'],
+  ['fila', 'Fila de decolagem', 'No corredor: pedestais cromados com fita impressa levam o visitante até as cabines.'],
+  ['cabine', 'Dentro da cabine', 'O que o jogador vê: TV 50" vertical touch emoldurada como painel de cockpit.'],
+  ['capacetes', 'Capacetes para foto', 'Capacetes de piloto com viseira e máscara de oxigênio sobre o case de voo.'],
+  ['balcao', 'Balcão do promotor', 'Cadastro no tablet, produtos no tampo e frente retroiluminada com a arte do capacete.'],
+  ['aerea', 'Aérea', 'Implantação: 10 m² de stand, 5 m² de instagramável e as filas no corredor.'],
+];
+const grid = $('#grid');
+RENDERS.slice(1).forEach(([k, n], i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ampliar: ' + n);
+  b.innerHTML = `<img src="renders/${k}.jpg?v=r01" alt="" loading="lazy" width="1920" height="1080"><span>${n}</span>`;
+  b.dataset.lb = 'r:' + (i + 1); grid.appendChild(b);
+});
+/* ---------- versão Essencial ---------- */
+const RENDERS_E = [
+  ['corredor', 'Vista do corredor', 'Versão Essencial: letreiro iluminado, três cabines com TV vertical e o instagramável ao lado.'],
+  ['frontal', 'Frontal', 'Stand e instagramável lado a lado, no nível do corredor, com a fila à frente.'],
+  ['letreiro', 'Letreiro e ranking', 'O mesmo letreiro em letra-caixa com neon flex vermelho e a TV de ranking logo abaixo.'],
+  ['insta', 'Instagramável', 'Backdrop impresso com o título e dois capacetes para a foto.'],
+  ['cabine', 'Dentro da cabine', 'A mesma TV 50" vertical touch, num totem liso preto.'],
+  ['balcao', 'Balcão do promotor', 'Cadastro no tablet, produtos no tampo e a arte do capacete na frente.'],
+  ['aerea', 'Aérea', 'Implantação: 10 m² de stand, 5 m² de instagramável e a fila no corredor.'],
+];
+const gridE = $('#gridE');
+RENDERS_E.slice(1, 6).forEach(([k, n], i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Ampliar: ' + n);
+  b.innerHTML = `<img src="renders-essencial/${k}.jpg?v=r01" alt="" loading="lazy" width="1920" height="1080"><span>${n}</span>`;
+  b.dataset.lb = 'e:' + (i + 1); gridE.appendChild(b);
+});
+$('#elsE').innerHTML = [
+  ['Parede de fundo', 'Tecido impresso com a arte do key visual, iluminado pela frente por spots. Sem luz por trás.'],
+  ['Totens', 'Corpo liso preto com a mesma TV 50" touch na vertical. Sem capuz, abas e neon.'],
+  ['Ranking', 'TV de 55" acima da cabine central, no lugar do painel de LED.'],
+  ['Letreiro', 'O mesmo: letra-caixa iluminada com neon flex vermelho no contorno.'],
+  ['Divisórias', 'A mesma forma de estabilizador de caça, em preto, com neon âmbar na borda.'],
+  ['Instagramável', 'Backdrop impresso com o título e os capacetes para a foto. Sem caça suspenso e sem neons.'],
+  ['Piso', 'Carpete grafite com fita zebrada na borda. Sem tablado e sem degrau.'],
+  ['Fila e detalhes', 'Uma fila no corredor. Sem tubulação, props e luzes de piso.'],
+].map(([a, b], i) => `<li><i>${String(i + 1).padStart(2, '0')}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('');
+
+/* ---------- ampliar imagens ---------- */
+const GROUPS = {
+  kv: { label: 'Key visual', tech: 'KV da convenção · desdobramentos no ChatGPT', items: [
+    ['arte/kv-wide.jpg?v=r01', 'Key visual expandido', 'Formato panorâmico 21:9, sem texto, usado na capa com a marca em vetor.'],
+    ['arte/kv.jpg?v=r01', 'KV oficial', 'Convenção de Vendas 2027: Esquadrão Acelera +DPA, potência para voar mais alto.'],
+    ['arte/parede.jpg?v=r01', 'Parede de fundo', '4,00 × 3,50 m, tecido backlight. A esquadrilha sobe à direita; o alto escurece para os neons.'],
+    ['arte/tela.jpg?v=r01', 'Tela das cabines', 'TV 50" na vertical: a vista de dentro do cockpit, por baixo do HUD do jogo.'],
+    ['arte/foto.jpg?v=r01', 'Instagramável', '2,00 × 3,00 m: a esquadrilha no alto, por trás do neon "Eu sou do Esquadrão".'],
+    ['arte/balcao.jpg?v=r01', 'Frente do balcão', '0,82 × 0,62 m, acrílico retroiluminado com o capacete do KV e a marca.'],
+    ['arte/piso.jpg?v=r01', 'Piso de convés', '4,00 × 2,50 m, adesivo de piso com as faixas gastas do porta-aviões.'],
+  ] },
+  r: { label: 'Render', tech: 'Cycles · 1920 × 1080', items: RENDERS.map(([k, n, d]) => [`renders/${k}.jpg?v=r01`, n, d]) },
+  e: { label: 'Versão Essencial', tech: 'Cycles · 1920 × 1080', items: RENDERS_E.map(([k, n, d]) => [`renders-essencial/${k}.jpg?v=r01`, n, d]) },
+};
+const lb = $('#lb'), lbI = $('#lbI'); let lg = 'r', li = 0, lastFocus = null;
+function openLb(i, g = 'r'){
+  if (lb.hidden) lastFocus = document.activeElement;
+  lg = g; const it = GROUPS[g].items; li = (i + it.length) % it.length; const [src, n, d] = it[li];
+  lb.classList.remove('real'); $('#lbZ').textContent = 'Tamanho real';
+  lbI.src = src; lbI.alt = n; $('#lbC').innerHTML = `<b>${n}</b>${d}`;
+  $('#lbN').textContent = `${GROUPS[g].label} ${String(li + 1).padStart(2, '0')} / ${String(it.length).padStart(2, '0')} · ${GROUPS[g].tech}`;
+  lb.hidden = false; document.documentElement.style.overflow = 'hidden'; $('#lbX').focus();
+}
+function closeLb(){ lb.hidden = true; document.documentElement.style.overflow = ''; if (lastFocus) lastFocus.focus({ preventScroll: true }); }
+function toggleReal(){ const on = lb.classList.toggle('real'); $('#lbZ').textContent = on ? 'Ajustar à tela' : 'Tamanho real'; }
+document.addEventListener('click', e => { const el = e.target.closest('[data-lb]'); if (!el) return; const [g, i] = el.dataset.lb.split(':'); openLb(+i, g); });
+document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); e.target.click(); } });
+$('#lbX').addEventListener('click', closeLb);
+$('#lbZ').addEventListener('click', toggleReal);
+lbI.addEventListener('click', toggleReal);
+$('#lbP').addEventListener('click', () => openLb(li - 1, lg));
+$('#lbQ').addEventListener('click', () => openLb(li + 1, lg));
+lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'FIGURE') closeLb(); });
+addEventListener('keydown', e => { if (lb.hidden) return; if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowRight') openLb(li + 1, lg); if (e.key === 'ArrowLeft') openLb(li - 1, lg); });
+let tx = null;
+lb.addEventListener('touchstart', e => { tx = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+lb.addEventListener('touchend', e => { if (tx === null || lb.classList.contains('real')) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 60) openLb(li + (dx < 0 ? 1 : -1), lg); tx = null; }, { passive: true });
+
+/* ---------- elementos ---------- */
+const ELS = [
+  ['Cabines de jogo', '3 cabines abertas, marcadas por lâminas de estabilizador'],
+  ['Totem TV 50" touch', 'tela vertical com capuz de cockpit e LED laranja'],
+  ['Painel de ranking', 'LED com o placar do dia, acima das cabines'],
+  ['Réplica do caça', 'F/A-18F de 2,60 m suspenso sobre o instagramável'],
+  ['Balcão do promotor', 'cadastro, produtos e brindes'],
+  ['Instagramável', 'backdrop com neon, capacetes de piloto e marcação no piso'],
+  ['Piso porta-aviões', 'tablado com arte de convés e luzes de borda'],
+  ['Parede backlight', 'céu e esquadrilha do KV iluminados por trás'],
+  ['Letreiro letra-caixa', 'ACELERA +DPA com as asas do KV e neon verde'],
+  ['Fila de decolagem', 'organizador no corredor, em frente às cabines'],
+  ['Detalhes cenográficos', 'tubulação, válvulas, quadro de força e props de convés'],
+  ['Fila da foto', 'organizador no corredor, em frente ao instagramável'],
+];
+$('#els').innerHTML = ELS.map(([a, b], i) => `<li><i>${String(i + 1).padStart(2, '0')}</i><div><b>${a}</b><span>${b}</span></div></li>`).join('');
+</script>
+
+</body>
+</html>
